@@ -180,8 +180,8 @@
 ﻿buf.ny.0194_02&0194_03,﻿free school,[Unnamed Institution],English,,﻿Church of the Immaculate Conception,,,,﻿Buffalo,,﻿NY,,42.886447,-78.878369,,,,,,,,,,,,﻿conducted by Sisters of St. Joseph,,1858,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0003_02&0003_03,﻿free school,﻿St. Patrick's Free School,English,,﻿St. Patrick's,,,,﻿Buffalo,,﻿NY,,42.877307,-78.84806,,,,,,,,,,,,﻿Daughters of Charity,,1858,﻿,﻿,﻿Buffalo,Buffalo
 ﻿roc.ny.0001_02,﻿free school,﻿St. Patrick's Free School,English,,,,,,﻿Rochester,,﻿NY,,42.927861,-78.851169,,,,,,,,,,,,﻿Daughters of Charity,,1858,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0002_02,﻿free school,﻿St. Bridget's,English,,,,,,﻿Buffalo,,﻿NY,,42.872779,-78.864231,,,,,﻿Sister,﻿Mary Angela McKey,,﻿Superior,,,,﻿Sisters of St. Bridget,,1858,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0002_02,﻿free school,﻿St. Bridget's,English,,,,,,﻿Buffalo,,﻿NY,,42.872779,-78.864231,,,,﻿m-angela_mckey_roc.ny_001,﻿Sister,﻿Mary Angela McKey,,﻿Superior,,,,﻿Sisters of St. Bridget,,1858,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0008_03&0008_02&0164,﻿free school,﻿St. Mary's School and Orphan Asylum,﻿German,,,,,,﻿Buffalo,,﻿NY,,42.887483,-78.864468,,,,,,,,,,,,﻿School Sisters of Notre Dame,,1858,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0160,﻿asylum,﻿St. Joseph's Male Orphan Asylum,English,,,,,,﻿Buffalo,,﻿NY,,42.886447,-78.878369,,,,,,,,,,,,,,1858,﻿,﻿,﻿Buffalo,Buffalo
 ﻿roc.ny.0002_02&0002_03,﻿free school,﻿St. Joseph's,English,,,,,,﻿Rochester,,﻿NY,,43.159434,-77.60657,,,,,,,,,,,,﻿Sisters of Notre Dame,,1858,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0165,"﻿asylum, convent",﻿Magdalen Asylum and Convent,English,,,,,,,,,,42.90264,-78.849117,,,,,﻿Mother,﻿Mary of St. Jerome,,﻿Superior,,,,﻿Sisters of Our Lady of the Good Shepherd of Refuge,,1858,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0165,"﻿asylum, convent",﻿Magdalen Asylum and Convent,English,,,,,,,,,,42.90264,-78.849117,,,,﻿m-of-st-jerome_roc.ny_001,﻿Mother,﻿Mary of St. Jerome,,﻿Superior,,,,﻿Sisters of Our Lady of the Good Shepherd of Refuge,,1858,﻿,﻿,﻿Buffalo,Buffalo
