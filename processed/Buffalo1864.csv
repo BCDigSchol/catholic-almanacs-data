@@ -207,8 +207,8 @@
 ﻿buf.ny.0229,﻿academy,[Unnamed Institution],English,,,,,,﻿Allegany,,﻿NY,,,,,,,,,,,,,﻿student,﻿50 pupils,﻿under the Franciscan Sisters,,1864,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0130,﻿academy,﻿St. Joseph's Academy of Our Lady of Mercy,English,,,,,,﻿Buffalo,,﻿NY,,42.886447,-78.878369,,,,﻿philomina_buf.ny_001,﻿Sister,﻿Philomina,,﻿Superior,,﻿student,"﻿pupils, 150",﻿under the Sisters of Mercy,,1864,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0133,﻿academy,﻿Academy of Gray Sisters,English,,,,,,,,﻿NY,,42.886447,-78.878369,,,,,,,,,,﻿student,﻿70 pupils,,,1864,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0136,﻿school,﻿St. Joseph's School,English,﻿for boys,﻿Cathedral,,,,,,,,42.895681,-78.872186,,,,,,,,,,﻿student,﻿350 pupils,﻿Under the Christian Brothers,,1864,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0137,﻿school,﻿St. Joseph's School for Girls,English,,,,,,﻿Buffalo,,﻿NY,,42.887483,-78.864468,,,,﻿robertina_lenahan_buf.ny_001,﻿Sister,﻿Robertina Lenahan,,﻿Sister-Servant,,﻿student,﻿150 pupils,﻿Under the Sisters of Charity,,1864,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001_02,﻿school,﻿St. Joseph's School for Boys,English,,﻿Cathedral,,,,,﻿Buffalo,,,42.882803,-78.878283,,,,,,,,,,﻿student,﻿350 pupils,﻿Under the Christian Brothers,,1864,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001_03,﻿school,﻿St. Joseph's School for Girls,English,,,,,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,﻿robertina_lenahan_buf.ny_001,﻿Sister,﻿Robertina Lenahan,,﻿Sister-Servant,,﻿student,﻿150 pupils,﻿Under the Sisters of Charity,,1864,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0006_02,﻿school,﻿St. Louis,﻿German,,,,,,﻿Buffalo,,﻿NY,,42.887483,-78.864468,,,,,,,,,,﻿student,﻿300 pupils,﻿under a secular teacher,,1864,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0008_02,﻿school,﻿St. Mary's,﻿German,﻿Male,,,,,﻿Buffalo,,﻿NY,,42.887483,-78.864468,,,,,,,,,,﻿student,﻿550 pupils,﻿Under secular teachers and Sisters of St. Frances,,1864,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0008_03,﻿school,﻿St. Mary's,﻿German,﻿Female,,,,,﻿Buffalo,,﻿NY,,42.887483,-78.864468,,,,,,,,,,﻿student,﻿540 pupils,﻿Under the Sisters of Notre Dame,,1864,﻿,﻿,﻿Buffalo,Buffalo

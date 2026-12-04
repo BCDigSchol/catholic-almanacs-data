@@ -195,9 +195,9 @@
 ﻿buf.ny.0127,﻿academy,﻿St. Mary's Academy,English,,,,,,﻿Dunkirk,,﻿NY,,42.896204,-78.876415,,,,,,,,,,﻿student,"﻿Pupils, 35",﻿under the Sisters of St. Joseph,,1861,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0203,﻿academy,﻿Academy of St. Vincent,English,,,,,,﻿Buffalo,,﻿NY,,,,,,,,,,,,,﻿student,"﻿Pupils, 75",﻿under the Sisters of Charity,,1861,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0130,﻿academy,﻿St. Joseph's Academy of Our Lady of Mercy,English,,,,,,﻿Buffalo,,﻿NY,,42.886447,-78.878369,,,,﻿philomena_buf.ny_001,﻿Sister,﻿Philomena,,﻿Superior,,﻿student,"﻿pupils, 250",﻿under the Sisters of Mercy,,1861,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0136,﻿free school,[Unnamed Institution],English,﻿for boys,﻿St. Joseph's Cathedral,,,,,,,,42.895681,-78.872186,,,,,,,,,,﻿teacher,﻿under three secular teachers,,,1861,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0136,﻿free school,[Unnamed Institution],English,﻿for boys,﻿St. Joseph's Cathedral,,,,,,,,42.895681,-78.872186,,,,,,,,,,﻿student,"﻿pupils, 300",,,1861,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0137,﻿free school,[Unnamed Institution],English,﻿for girls,﻿St. Joseph's Cathedral,,,,﻿Buffalo,,﻿NY,,42.887483,-78.864468,,,,﻿robertina_lenahan_buf.ny_001,﻿Sister,﻿Robertina Lenahan,,﻿Sister-Servant,,﻿student,"﻿pupils, 250",﻿Under the Sisters of Charity,,1861,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001_02,﻿free school,[Unnamed Institution],English,﻿for boys,﻿St. Joseph's Cathedral,,,,﻿Buffalo,﻿Buffalo,,,42.882803,-78.878283,,,,,,,,,,﻿teacher,﻿under three secular teachers,,,1861,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001_02,﻿free school,[Unnamed Institution],English,﻿for boys,﻿St. Joseph's Cathedral,,,,﻿Buffalo,﻿Buffalo,,,42.882803,-78.878283,,,,,,,,,,﻿student,"﻿pupils, 300",,,1861,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001_03,﻿free school,[Unnamed Institution],English,﻿for girls,﻿St. Joseph's Cathedral,,,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,﻿robertina_lenahan_buf.ny_001,﻿Sister,﻿Robertina Lenahan,,﻿Sister-Servant,,﻿student,"﻿pupils, 250",﻿Under the Sisters of Charity,,1861,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0006_02,﻿free school,﻿St. Louis,﻿German,,,,,,﻿Buffalo,,﻿NY,,42.887483,-78.864468,,,,,,,,,,﻿student,﻿300 pupils,﻿under a secular teacher,,1861,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0008_02,﻿free school,﻿St. Mary's,﻿German,﻿Male,,,,,﻿Buffalo,,﻿NY,,42.887483,-78.864468,,,,,,,,,,﻿student,﻿300 pupils,﻿Under secular teachers,,1861,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0008_03,﻿free school,﻿St. Mary's,﻿German,﻿Female,,,,,﻿Buffalo,,﻿NY,,42.887483,-78.864468,,,,,,,,,,﻿student,"﻿pupils, 400",﻿Under the Sisters of Notre Dame,,1861,﻿,﻿,﻿Buffalo,Buffalo
