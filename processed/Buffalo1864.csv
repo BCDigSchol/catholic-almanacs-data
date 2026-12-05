@@ -1,10 +1,10 @@
 ﻿instID,church_type,instName,language,instNote,placeName,region,county_orig,county_reg,city_orig,city_reg,state_orig,state_reg,latitude,longitude,attendingInstID,attendingChurch,attendingChurchFrequency,persID,persTitle,persName,persSuffix,persRole,persNote,memberType,member,affiliated,order,year,attendingPersID,attendingChurchNote,diocese,diocese_reg
-﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,﻿joh_timon_001,﻿Rt. Rev.,﻿John Timon,﻿D.D.,,,,,,,1864,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,﻿f_ofarrell_002,﻿Very Rev.,﻿F. O'Farrell,﻿V.G.,,,,,,,1864,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,﻿b_barker_001,﻿Rev.,﻿P. Parker,﻿D.D.,,,,,,,1864,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,﻿jam_h_leddy_001,﻿Rev.,﻿J. H. Leddy,,,,,,,,1864,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,﻿j_mcevoy_001,﻿Rev.,﻿John M'Evoy,,,,,,,,1864,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,﻿jos_m_long_001,﻿Rev.,﻿Joseph M. Long,,,,,,,,1864,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,﻿joh_timon_001,﻿Rt. Rev.,﻿John Timon,﻿D.D.,,,,,,,1864,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,﻿f_ofarrell_002,﻿Very Rev.,﻿F. O'Farrell,﻿V.G.,,,,,,,1864,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,﻿b_barker_001,﻿Rev.,﻿P. Parker,﻿D.D.,,,,,,,1864,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,﻿jam_h_leddy_001,﻿Rev.,﻿J. H. Leddy,,,,,,,,1864,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,﻿j_mcevoy_001,﻿Rev.,﻿John M'Evoy,,,,,,,,1864,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,﻿jos_m_long_001,﻿Rev.,﻿Joseph M. Long,,,,,,,,1864,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0006,﻿church,﻿St. Lewis',﻿German,﻿There are schools attatched to all the German and most of the other churches in the diocese,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.887483,-78.864468,,,,﻿f_a_gerber_001,﻿Rev.,﻿F. A. Gerber,,,,,,,,1864,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0008,﻿church,﻿St. Mary's,﻿German,﻿There are schools attatched to all the German and most of the other churches in the diocese,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.887483,-78.864468,,,,﻿lew_claessens_001,﻿Rev.,﻿Louis Claessens,﻿C.SS.R.,﻿Sup.,,,,,,1864,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0008,﻿church,﻿St. Mary's,﻿German,﻿There are schools attatched to all the German and most of the other churches in the diocese,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.887483,-78.864468,,,,﻿cha_kuenzer_002,﻿Rev.,﻿Charles Kuenzer,﻿C.SS.R.,,,,,,,1864,﻿,﻿,﻿Buffalo,Buffalo
@@ -207,8 +207,8 @@
 ﻿buf.ny.0229,﻿academy,[Unnamed Institution],English,,,,,,﻿Allegany,,﻿NY,,,,,,,,,,,,,﻿student,﻿50 pupils,﻿under the Franciscan Sisters,,1864,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0130,﻿academy,﻿St. Joseph's Academy of Our Lady of Mercy,English,,,,,,﻿Buffalo,,﻿NY,,42.886447,-78.878369,,,,﻿philomina_buf.ny_001,﻿Sister,﻿Philomina,,﻿Superior,,﻿student,"﻿pupils, 150",﻿under the Sisters of Mercy,,1864,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0133,﻿academy,﻿Academy of Gray Sisters,English,,,,,,,,﻿NY,,42.886447,-78.878369,,,,,,,,,,﻿student,﻿70 pupils,,,1864,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0001_02,﻿school,﻿St. Joseph's School for Boys,English,,﻿Cathedral,,,,,﻿Buffalo,,,42.882803,-78.878283,,,,,,,,,,﻿student,﻿350 pupils,﻿Under the Christian Brothers,,1864,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0001_03,﻿school,﻿St. Joseph's School for Girls,English,,,,,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,﻿robertina_lenahan_buf.ny_001,﻿Sister,﻿Robertina Lenahan,,﻿Sister-Servant,,﻿student,﻿150 pupils,﻿Under the Sisters of Charity,,1864,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001_02,﻿school,﻿St. Joseph's School for Boys,English,,﻿Cathedral,,,,,﻿Buffalo,,,42.895681,-78.872186,,,,,,,,,,﻿student,﻿350 pupils,﻿Under the Christian Brothers,,1864,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001_03,﻿school,﻿St. Joseph's School for Girls,English,,,,,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,﻿robertina_lenahan_buf.ny_001,﻿Sister,﻿Robertina Lenahan,,﻿Sister-Servant,,﻿student,﻿150 pupils,﻿Under the Sisters of Charity,,1864,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0006_02,﻿school,﻿St. Louis,﻿German,,,,,,﻿Buffalo,,﻿NY,,42.887483,-78.864468,,,,,,,,,,﻿student,﻿300 pupils,﻿under a secular teacher,,1864,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0008_02,﻿school,﻿St. Mary's,﻿German,﻿Male,,,,,﻿Buffalo,,﻿NY,,42.887483,-78.864468,,,,,,,,,,﻿student,﻿550 pupils,﻿Under secular teachers and Sisters of St. Frances,,1864,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0008_03,﻿school,﻿St. Mary's,﻿German,﻿Female,,,,,﻿Buffalo,,﻿NY,,42.887483,-78.864468,,,,,,,,,,﻿student,﻿540 pupils,﻿Under the Sisters of Notre Dame,,1864,﻿,﻿,﻿Buffalo,Buffalo

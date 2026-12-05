@@ -1,9 +1,9 @@
 ﻿instID,church_type,instName,language,instNote,placeName,region,county_orig,county_reg,city_orig,city_reg,state_orig,state_reg,latitude,longitude,attendingInstID,attendingChurch,attendingChurchFrequency,persID,persTitle,persName,persSuffix,persRole,persNote,memberType,member,affiliated,order,year,attendingPersID,attendingChurchNote,diocese,diocese_reg
-﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,﻿joh_timon_001,﻿Rt. Rev.,﻿John Timon,﻿D.D.,,,,,,,1858,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,﻿f_ofarrell_002,﻿Very Rev.,﻿Francis O'Farrell,,,,,,,,1858,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,﻿mar_kavanagh_001,﻿Rev.,﻿M. Kavanagh,,,,,,,,1858,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,﻿p_burns_001,﻿Rev.,﻿P. Burns,,,,,,,,1858,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,﻿f_payne_001,﻿Rev.,﻿- Payne,,,,,,,,1858,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,﻿joh_timon_001,﻿Rt. Rev.,﻿John Timon,﻿D.D.,,,,,,,1858,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,﻿f_ofarrell_002,﻿Very Rev.,﻿Francis O'Farrell,,,,,,,,1858,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,﻿mar_kavanagh_001,﻿Rev.,﻿M. Kavanagh,,,,,,,,1858,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,﻿p_burns_001,﻿Rev.,﻿P. Burns,,,,,,,,1858,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,﻿f_payne_001,﻿Rev.,﻿- Payne,,,,,,,,1858,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0006,﻿church,﻿St. Louis,﻿German,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.887483,-78.864468,,,,﻿wm_dieters_001,﻿Rev.,﻿Wm. Dieters,,,,,,,,1858,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0008,﻿church,﻿St. Mary's,﻿German,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.887483,-78.864468,,,,﻿m_smoulders_001,﻿Rev.,﻿M. Smoulders,﻿C.SS.R.,,,,,,,1858,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0008,﻿church,﻿St. Mary's,﻿German,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.887483,-78.864468,,,,﻿jam_nagel_002,﻿Rev.,﻿James Nagel,﻿C.SS.R.,,,,,,,1858,﻿,﻿,﻿Buffalo,Buffalo
@@ -175,8 +175,8 @@
 ﻿buf.ny.0162_03,﻿hospital,﻿Lying-In Hospital,English,,,,,,﻿Buffalo,,﻿NY,,42.89599,-78.87687,,,,,,,,,,,,﻿Daughters of Charity,,1858,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0161,﻿asylum,﻿St. Vincent's Female Asylum,English,,,,,,﻿Buffalo,,﻿NY,,42.886447,-78.878369,,,,,,,,,,,,﻿Daughters of Charity,,1858,﻿,﻿,﻿Buffalo,Buffalo
 ﻿roc.ny.0001_04,﻿asylum,﻿St. Patrick's Female Asylum,English,,,,,,﻿Rochester,,﻿NY,,42.927861,-78.851169,,,,,,,,,,,,﻿Daughters of Charity,,1858,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0001_02&0001_03,﻿free school,﻿Cathedral Free School,English,,﻿St. Joseph's Cathedral,,,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,,,,,,,﻿student,"﻿boys, 200",,,1858,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0001_02&0001_03,﻿free school,﻿Cathedral Free School,English,,﻿St. Joseph's Cathedral,,,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,,,,,,,﻿student,"﻿girls, 300",,,1858,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001_02&0001_03,﻿free school,﻿Cathedral Free School,English,,﻿St. Joseph's Cathedral,,,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,,,,,,,﻿student,"﻿boys, 200",,,1858,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001_02&0001_03,﻿free school,﻿Cathedral Free School,English,,﻿St. Joseph's Cathedral,,,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,,,,,,,﻿student,"﻿girls, 300",,,1858,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0194_02&0194_03,﻿free school,[Unnamed Institution],English,,﻿Church of the Immaculate Conception,,,,﻿Buffalo,,﻿NY,,42.886447,-78.878369,,,,,,,,,,,,﻿conducted by Sisters of St. Joseph,,1858,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0003_02&0003_03,﻿free school,﻿St. Patrick's Free School,English,,﻿St. Patrick's,,,,﻿Buffalo,,﻿NY,,42.877307,-78.84806,,,,,,,,,,,,﻿Daughters of Charity,,1858,﻿,﻿,﻿Buffalo,Buffalo
 ﻿roc.ny.0001_02,﻿free school,﻿St. Patrick's Free School,English,,,,,,﻿Rochester,,﻿NY,,42.927861,-78.851169,,,,,,,,,,,,﻿Daughters of Charity,,1858,﻿,﻿,﻿Buffalo,Buffalo

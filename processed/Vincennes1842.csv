@@ -31,7 +31,7 @@
 ﻿vin.in.0125,﻿station,[Unnamed Institution],English,,,,﻿Jefferson County,,﻿Scipio,,﻿IN,,,,,,﻿visited once a month by Rev. Stephen Chartier,﻿ste_chartier_901,﻿Rev.,﻿Stephen Chartier,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9065,﻿station,[Unnamed Institution],English,,,,﻿Jefferson County,,﻿Rokford,,﻿IN,,,,,,﻿visited once a month by Rev. Stephen Chartier,﻿ste_chartier_901,﻿Rev.,﻿Stephen Chartier,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9011,﻿church,[Unnamed Institution],English,,,,﻿Floyd County,,﻿New Albany,,﻿IN,,38.324167,-85.873889,,,,﻿lou_t_neyron_901,﻿Rev.,﻿Louis Neyron,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
-﻿vin.in.0217,﻿church,﻿Assumption,English,,,,﻿Floyd County,,﻿the Knobs,﻿Floyds Knobs,﻿IN,,,,,,,﻿lou_t_neyron_901,﻿Rev.,﻿Louis Neyron,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
+﻿vin.in.0217,﻿church,﻿Assumption,English,,,,﻿Floyd County,,﻿the Knobs,﻿Floyds Knobs,﻿IN,,38.324167,-85.873889,,,,﻿lou_t_neyron_901,﻿Rev.,﻿Louis Neyron,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.9006,﻿church,[Unnamed Institution],English,,,,﻿Floyd County,,﻿Jeffersonville,,﻿IN,,,,,,﻿visited occasionally by Rev. Louis Neyron,﻿lou_t_neyron_901,﻿Rev.,﻿Louis Neyron,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9066,﻿station,[Unnamed Institution],English,,,,﻿Floyd County,,﻿Clarke,,﻿IN,,,,,,﻿visited occasionally by Rev. Louis Neyron,﻿lou_t_neyron_901,﻿Rev.,﻿Louis Neyron,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9033,﻿church,[Unnamed Institution],English,,,,﻿Floyd County,,﻿Charlestown,,﻿IN,,,,,,﻿visited occasionally by Rev. Louis Neyron,﻿lou_t_neyron_901,﻿Rev.,﻿Louis Neyron,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
@@ -39,8 +39,8 @@
 ﻿vin.in.9039,﻿church,[Unnamed Institution],English,,,,﻿Floyd County,,﻿Corydon,,﻿IN,,,,,,﻿visited occasionally by Rev. Louis Neyron,﻿lou_t_neyron_901,﻿Rev.,﻿Louis Neyron,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9043,﻿church,﻿St. John's,English,,,,﻿Dearborn County,,,,﻿IN,,,,,,,﻿jos_ferneding_001,﻿Rev.,﻿Joseph Ferneding,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9043,﻿church,﻿St. John's,English,,,,﻿Dearborn County,,,,﻿IN,,,,,,,﻿mic_ororke_901,﻿Rev.,﻿Michael O'Rorke,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
-﻿vin.in.0100,﻿church,﻿St. Paul's,English,,,,﻿Dearborn County,,,,﻿IN,,,,,,,﻿jos_ferneding_001,﻿Rev.,﻿Joseph Ferneding,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
-﻿vin.in.0100,﻿church,﻿St. Paul's,English,,,,﻿Dearborn County,,,,﻿IN,,,,,,,﻿mic_ororke_901,﻿Rev.,﻿Michael O'Rorke,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
+﻿vin.in.0100,﻿church,﻿St. Paul's,English,,,,﻿Dearborn County,,,,﻿IN,,39.234335,-84.999105,,,,﻿jos_ferneding_001,﻿Rev.,﻿Joseph Ferneding,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
+﻿vin.in.0100,﻿church,﻿St. Paul's,English,,,,﻿Dearborn County,,,,﻿IN,,39.234335,-84.999105,,,,﻿mic_ororke_901,﻿Rev.,﻿Michael O'Rorke,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0075,﻿church,[Unnamed Institution],English,,,,﻿Dearborn County,,﻿Laurenceburg,,﻿IN,,,,,,﻿visited by Rev. Michael O'Rorke,﻿mic_ororke_901,﻿Rev.,﻿Michael O'Rorke,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0119,﻿church,[Unnamed Institution],English,,,,﻿Dearborn County,,﻿Richmond,,﻿IN,,,,,,﻿visited by Rev. Michael O'Rorke,﻿mic_ororke_901,﻿Rev.,﻿Michael O'Rorke,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9048,﻿church,[Unnamed Institution],English,,,,﻿Dearborn County,,﻿Greenburg,,﻿IN,,,,,,﻿visited by Rev. Michael O'Rorke,﻿mic_ororke_901,﻿Rev.,﻿Michael O'Rorke,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes

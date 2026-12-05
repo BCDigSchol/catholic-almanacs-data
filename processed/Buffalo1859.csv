@@ -1,11 +1,11 @@
 ﻿instID,church_type,instName,language,instNote,placeName,region,county_orig,county_reg,city_orig,city_reg,state_orig,state_reg,latitude,longitude,attendingInstID,attendingChurch,attendingChurchFrequency,persID,persTitle,persName,persSuffix,persRole,persNote,memberType,member,affiliated,order,year,attendingPersID,attendingChurchNote,diocese,diocese_reg
-﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,﻿joh_timon_001,﻿Rt. Rev.,﻿John Timon,﻿D.D.,,,,,,,1859,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,﻿f_ofarrell_002,﻿Very Rev.,﻿Francis O'Farrell,,,,,,,,1859,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,﻿mar_kavanagh_002,﻿Rev.,﻿Martin Kavanagh,,﻿Chancellor,,,,,,1859,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,﻿f_payne_001,﻿Rev.,﻿Wm. Payne,,,,,,,,1859,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,﻿p_lee_002,﻿Rev.,﻿Patrick Lee,,,,,,,,1859,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,﻿tho_hynes_001,﻿Rev.,﻿Thomas Hines,,,,,,,,1859,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,﻿jam_touhey_001,﻿Rev.,﻿James Touhey,,﻿Deacon,,,,,,1859,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,﻿joh_timon_001,﻿Rt. Rev.,﻿John Timon,﻿D.D.,,,,,,,1859,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,﻿f_ofarrell_002,﻿Very Rev.,﻿Francis O'Farrell,,,,,,,,1859,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,﻿mar_kavanagh_002,﻿Rev.,﻿Martin Kavanagh,,﻿Chancellor,,,,,,1859,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,﻿f_payne_001,﻿Rev.,﻿Wm. Payne,,,,,,,,1859,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,﻿p_lee_002,﻿Rev.,﻿Patrick Lee,,,,,,,,1859,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,﻿tho_hynes_001,﻿Rev.,﻿Thomas Hines,,,,,,,,1859,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001,﻿cathedral,﻿St. Joseph's Cathedral,English,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,﻿jam_touhey_001,﻿Rev.,﻿James Touhey,,﻿Deacon,,,,,,1859,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0006,﻿church,﻿St. Louis,﻿German,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.887483,-78.864468,,,,﻿wm_dieters_001,﻿Rev.,﻿William Dieters,,,,,,,,1859,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0008,﻿church,﻿St. Mary's,﻿German,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.887483,-78.864468,,,,﻿ant_schmid_001,﻿Rev.,﻿Anthony Schmid,﻿C.SS.R.,﻿Sup.,,,,,,1859,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0008,﻿church,﻿St. Mary's,﻿German,,,,﻿Erie County,,﻿Buffalo,﻿Buffalo,﻿NY,,42.887483,-78.864468,,,,﻿hen_giesen_001,﻿Rev.,﻿Henry Giesen,﻿C.SS.R.,,,,,,,1859,﻿,﻿,﻿Buffalo,Buffalo
@@ -190,9 +190,9 @@
 ﻿buf.ny.0127,﻿academy,﻿St. Mary's Academy,English,,,,,,﻿Dunkirk,,﻿NY,,42.896204,-78.876415,,,,,,,,,,﻿student,"﻿pupils, 35",﻿under the Sisters of St. Joseph,,1859,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0203,﻿academy,﻿Academy of St. Vincent,English,,,,,,﻿Buffalo,,﻿NY,,,,,,,,,,,,,﻿student,"﻿pupils, 75",﻿under the Sisters of Charity,,1859,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0130,﻿academy,﻿St. Joseph's Academy of Our Lady of Mercy,English,,,,,,﻿Buffalo,,﻿NY,,42.886447,-78.878369,,,,﻿m-regis_madden_buf.ny_001,﻿Sister,﻿Mary Regis Madden,,﻿Superior,,﻿student,"﻿pupils, 30",﻿under the Sisters of Mercy,,1859,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0001_02,﻿free school,[Unnamed Institution],English,﻿for boys,﻿St. Joseph's Cathedral,,,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,,,,,,,﻿teacher,﻿under three secular teachers,,,1859,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0001_02,﻿free school,[Unnamed Institution],English,﻿for boys,﻿St. Joseph's Cathedral,,,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,,,,,,,﻿student,"﻿pupils, 300",,,1859,﻿,﻿,﻿Buffalo,Buffalo
-﻿buf.ny.0001_03,﻿free school,[Unnamed Institution],English,﻿for girls,﻿St. Joseph's Cathedral,,,,﻿Buffalo,﻿Buffalo,﻿NY,,42.882803,-78.878283,,,,﻿felicia_fenwick_buf.ny_001,﻿Sister,﻿Felicia Fenwick,,﻿Sister-Servant,,﻿student,"﻿pupils, 150",﻿Under the Sisters of Charity,,1859,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001_02,﻿free school,[Unnamed Institution],English,﻿for boys,﻿St. Joseph's Cathedral,,,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,,,,,,,﻿teacher,﻿under three secular teachers,,,1859,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001_02,﻿free school,[Unnamed Institution],English,﻿for boys,﻿St. Joseph's Cathedral,,,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,,,,,,,﻿student,"﻿pupils, 300",,,1859,﻿,﻿,﻿Buffalo,Buffalo
+﻿buf.ny.0001_03,﻿free school,[Unnamed Institution],English,﻿for girls,﻿St. Joseph's Cathedral,,,,﻿Buffalo,﻿Buffalo,﻿NY,,42.895681,-78.872186,,,,﻿felicia_fenwick_buf.ny_001,﻿Sister,﻿Felicia Fenwick,,﻿Sister-Servant,,﻿student,"﻿pupils, 150",﻿Under the Sisters of Charity,,1859,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0006_02,﻿free school,﻿St. Louis,﻿German,,,,,,﻿Buffalo,,﻿NY,,42.887483,-78.864468,,,,,,,,,,﻿student,﻿300 pupils,﻿under a secular teacher,,1859,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0008_02,﻿free school,﻿St. Mary's,﻿German,﻿Male,,,,,﻿Buffalo,,﻿NY,,42.887483,-78.864468,,,,,,,,,,﻿student,﻿300 pupils,﻿Under secular teachers,,1859,﻿,﻿,﻿Buffalo,Buffalo
 ﻿buf.ny.0008_03,﻿free school,﻿St. Mary's,﻿German,﻿Female,,,,,﻿Buffalo,,﻿NY,,42.887483,-78.864468,,,,,,,,,,﻿student,"﻿pupils, 300",﻿Under the Sisters of Notre Dame,,1859,﻿,﻿,﻿Buffalo,Buffalo

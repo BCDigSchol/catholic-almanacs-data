@@ -30,8 +30,8 @@
 ﻿nes.wa.0039,﻿mission,﻿Sacred Heart,English,﻿Coeur d'Alène Mission,,,,﻿Kootenai County,﻿Coeur d'Alène,﻿Coeur d'Alène,﻿WA,,47.550091,-116.357675,,,,﻿j_m_caruana_001,﻿Rev.,﻿J.M. Caruana,,,,,,,,1865,﻿,﻿,﻿Nesqualy,Nesqualy
 ﻿nes.wa.0023,﻿church,﻿St. Paul's,English,﻿Indian Mission,,,,﻿Stevens County,﻿Colville,﻿Colville,﻿WA,,48.540372,-117.90323,,,,﻿jos_joset_001,﻿Rev.,﻿Jos. Joset,﻿S.J.,,,,,,,1865,﻿,﻿,﻿Nesqualy,Nesqualy
 ﻿nes.wa.0023,﻿church,﻿St. Paul's,English,﻿Indian Mission,,,,﻿Stevens County,﻿Colville,﻿Colville,﻿WA,,48.540372,-117.90323,,,,﻿am_menotrey_001,﻿Rev.,﻿A.M. Menetrey,﻿S.J.,,,,,,,1865,﻿,﻿,﻿Nesqualy,Nesqualy
-﻿nes.wa.0041,﻿mission,﻿St. Ignatius',English,﻿Pend'Oreille Mission,,,,﻿Lake County,,﻿St. Ignatius,,﻿MT,47.315309,-114.102262,,,,﻿wj_grassi_001,﻿Very Rev.,﻿Jos. Grassi,,,,,,,,1865,﻿,﻿,﻿Nesqualy,Nesqualy
-﻿nes.wa.0041,﻿mission,﻿St. Ignatius',English,﻿Pend'Oreille Mission,,,,﻿Lake County,,﻿St. Ignatius,,,47.315309,-114.102262,,,,﻿jl_vanzina_001,﻿Rev.,﻿Jos. Vanzina,﻿S.J.,,,,,,,1865,﻿,﻿,﻿Nesqualy,Nesqualy
+﻿nes.wa.0041,﻿mission,﻿St. Ignatius',English,﻿Pend'Oreille Mission,,,,﻿Lake County,,﻿St. Ignatius,,﻿MT,47.314404,-114.102866,,,,﻿wj_grassi_001,﻿Very Rev.,﻿Jos. Grassi,,,,,,,,1865,﻿,﻿,﻿Nesqualy,Nesqualy
+﻿nes.wa.0041,﻿mission,﻿St. Ignatius',English,﻿Pend'Oreille Mission,,,,﻿Lake County,,﻿St. Ignatius,,,47.314404,-114.102866,,,,﻿jl_vanzina_001,﻿Rev.,﻿Jos. Vanzina,﻿S.J.,,,,,,,1865,﻿,﻿,﻿Nesqualy,Nesqualy
 ﻿nes.wa.0040,﻿mission,[Unnamed Institution],English,,,,,,﻿Spokan,﻿Spokane,,,47.731533,-117.339641,,﻿attended from Coeur d'Alène,,,,,,,,,,,,1865,﻿,﻿,﻿Nesqualy,Nesqualy
 ﻿nes.wa.0025,﻿mission,﻿Old Mission,English,,,,,﻿Flathead County,﻿Kalispels,﻿Kalispell,﻿WA,﻿MT,47.314605,-114.103023,﻿nes.wa.0024,﻿attended from Colville,,,,,,,,,,,,1865,﻿,﻿,﻿Nesqualy,Nesqualy
 ﻿nes.wa.0042,﻿mission,[Unnamed Institution],English,,,,,﻿Boundary County,﻿Coutenay,﻿Bonners Ferry,,﻿ID,48.692778,-116.319167,﻿nes.wa.0025,﻿attended from St. Ignatius,,,,,,,,,,,,1865,﻿,﻿,﻿Nesqualy,Nesqualy
@@ -46,6 +46,6 @@
 ﻿nes.wa.0030,﻿asylum,﻿St. Vincent's Male Orphan Asylum,English,,,,,﻿Clark County,﻿Vancouver,﻿Vancouver,﻿WA,,45.628028,-122.673865,,,,,,,,,,,,﻿Conducted by the Sisters of Charity,,1865,﻿,﻿,﻿Nesqualy,Nesqualy
 ﻿nes.wa.0051,﻿asylum,﻿St. John's Lunatic Asylum,English,,,,,,,,,,,,,,,,,,,,,,,﻿Conducted by the Sisters of Charity,,1865,﻿,﻿,﻿Nesqualy,Nesqualy
 ﻿nes.wa.0031,﻿academy,﻿St. Vincent's Academy,English,,,,,﻿Walla Walla County,﻿Walla Walla,﻿Walla Walla,﻿WA,,46.064581,-118.343021,,,,,,,,,,,,﻿Conducted by the Sisters of Charity,,1865,﻿,﻿,﻿Nesqualy,Nesqualy
-﻿nes.wa.0041_02,﻿school,﻿Providence School,English,,,,,﻿Lake County,,﻿St. Ignatius,,﻿MT,47.314404,-114.102262,,,,,,,,,,,,﻿Conducted by the Sisters of Charity,,1865,﻿,﻿,﻿Nesqualy,Nesqualy
+﻿nes.wa.0041_02,﻿school,﻿Providence School,English,,,,,﻿Lake County,,﻿St. Ignatius,,﻿MT,47.314404,-114.102866,,,,,,,,,,,,﻿Conducted by the Sisters of Charity,,1865,﻿,﻿,﻿Nesqualy,Nesqualy
 ﻿nes.wa.0032,﻿academy,﻿Providence School,English,,,,,﻿Pierce County,﻿Steilacoom,﻿Steilacoom,﻿WA,,47.16982,-122.602627,,,,,,,,,,,,﻿Conducted by the Sisters of Charity,,1865,﻿,﻿,﻿Nesqualy,Nesqualy
 ﻿nes.wa.0033,﻿school,[Unnamed Institution],English,﻿House is commenced,,,,﻿Snohomish County,﻿Tulalip,﻿Tulalip Bay,﻿WA,,48.065556,-122.286944,,,,,,,,,,,,﻿Conducted by the Sisters of Charity,,1865,﻿,﻿,﻿Nesqualy,Nesqualy

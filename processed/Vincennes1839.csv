@@ -15,7 +15,7 @@
 ﻿vin.in.9038,﻿station,[Unnamed Institution],English,,,,,,﻿Paoli,,,,,,,,﻿monthly or occasionally visited,﻿#REF!,,,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0069,﻿station,[Unnamed Institution],English,,,,,,﻿Jasper,,﻿IN,,,,,,,﻿#REF!,﻿Rev.,﻿Joseph Kundek,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9011,﻿church,[Unnamed Institution],English,,,,﻿Floyd County,,﻿New Albany,,﻿IN,,38.324167,-85.873889,,,,﻿#REF!,﻿Rev.,﻿Louis T. Neyron,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
-﻿vin.in.0217,﻿church,﻿Assumption,English,,,,﻿Floyd County,,﻿the Knobs,﻿Floyds Knobs,﻿IN,,,,,,,﻿#REF!,﻿Rev.,﻿Louis T. Neyron,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
+﻿vin.in.0217,﻿church,﻿Assumption,English,,,,﻿Floyd County,,﻿the Knobs,﻿Floyds Knobs,﻿IN,,38.324167,-85.873889,,,,﻿#REF!,﻿Rev.,﻿Louis T. Neyron,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.9006,﻿church,[Unnamed Institution],English,,,,,,﻿Jefferson,,﻿IN,,,,,,﻿occasionally,﻿#REF!,﻿Rev.,﻿Louis T. Neyron,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9033,﻿church,[Unnamed Institution],English,,,,,,﻿Charleston,﻿Charlestown,﻿IN,,,,,,﻿occasionally,﻿#REF!,﻿Rev.,﻿Louis T. Neyron,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9039,﻿church,[Unnamed Institution],English,,,,,,﻿Corydon,,﻿IN,,,,,,﻿occasionally,﻿#REF!,﻿Rev.,﻿Louis T. Neyron,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
@@ -35,8 +35,8 @@
 ﻿vin.in.0168,﻿church,[Unnamed Institution],English,,,,,,﻿Vevay,,﻿IN,,,,,,,﻿#REF!,﻿Rev.,﻿John Plunkett,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9043,﻿church,﻿St. John's,English,,,,,,﻿New Alsace,,﻿IN,,,,,,,﻿jos_ferneding_001,﻿Rev.,﻿Joseph Ferneding,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9043,﻿church,﻿St. John's,English,,,,,,﻿New Alsace,,﻿IN,,,,,,,﻿con_schniederjans_901,﻿Rev.,﻿N. Schniederjans,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
-﻿vin.in.0100,﻿church,﻿St. Paul's,English,,,,,,﻿New Alsace,,﻿IN,,,,,,,﻿jos_ferneding_001,﻿Rev.,﻿Joseph Ferneding,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
-﻿vin.in.0100,﻿church,﻿St. Paul's,English,,,,,,﻿New Alsace,,﻿IN,,,,,,,﻿con_schniederjans_901,﻿Rev.,﻿N. Schniederjans,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
+﻿vin.in.0100,﻿church,﻿St. Paul's,English,,,,,,﻿New Alsace,,﻿IN,,39.234335,-84.999105,,,,﻿jos_ferneding_001,﻿Rev.,﻿Joseph Ferneding,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
+﻿vin.in.0100,﻿church,﻿St. Paul's,English,,,,,,﻿New Alsace,,﻿IN,,39.234335,-84.999105,,,,﻿con_schniederjans_901,﻿Rev.,﻿N. Schniederjans,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9044,﻿church,[Unnamed Institution],English,,﻿Blue Creek's,,,,﻿New Alsace,,﻿IN,,,,,,,﻿jos_ferneding_001,﻿Rev.,﻿Joseph Ferneding,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9044,﻿church,[Unnamed Institution],English,,﻿Blue Creek's,,,,﻿New Alsace,,﻿IN,,,,,,,﻿con_schniederjans_901,﻿Rev.,﻿N. Schniederjans,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9045,﻿church,[Unnamed Institution],English,,﻿Salt Creek's,,,,﻿New Alsace,,﻿IN,,,,,,,﻿jos_ferneding_001,﻿Rev.,﻿Joseph Ferneding,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
