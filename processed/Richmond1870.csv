@@ -19,7 +19,7 @@
 ﻿ric.va.0011,﻿church,﻿St. Peter's,English,,,,﻿Jefferson County,﻿Jefferson County,﻿Harper's Ferry,﻿Harper's Ferry,﻿WV,,39.3235474,-77.7324501,,,,﻿#REF!,﻿Rev.,﻿Thomas Kelly,,﻿Assistant,,,,,,1870,﻿,﻿,﻿Richmond,Richmond
 ﻿ric.va.0012,﻿church,﻿St. Patrick's,English,"﻿This church was destroyed during the war, chiefly by Federal soldiers, who stabled their horses in it. It has not been rebuilt yet, for want of resources. There are here about 200 Catholics, but generally without means. A new church has been commenced.",,,﻿Frederick County,,﻿Winchester,﻿Winchester,﻿VA,,39.1856597,-78.1633341,﻿ric.va.0011,﻿visited from Harper's Ferry,﻿every month,﻿#REF!,,,,,,,,,,1870,﻿,﻿,﻿Richmond,Richmond
 ﻿ric.va.0013,﻿church,﻿St. Francis Xavier's,English,,,,﻿Campbell County,﻿Campbell County,﻿Lynchburgh,﻿Lynchburgh,﻿VA,,37.41495047,-79.14619906,,,,﻿#REF!,﻿Rev.,﻿James J. McGurk,,,﻿also visits Lexington,,,,,1870,﻿,﻿,﻿Richmond,Richmond
-﻿ric.va.0014,﻿church,﻿St. Francis of Assisium,English,,,,﻿Augusta County,,﻿Stanton,﻿Staunton,﻿VA,,38.1514185,-79.0725932,,,,﻿#REF!,﻿Rev.,﻿J. A. Weed,,,,,,,,1870,﻿,﻿,﻿Richmond,Richmond
+﻿ric.va.0014,﻿church,﻿St. Francis of Assisium,English,,,,﻿Augusta County,,﻿Stanton,﻿Staunton,﻿VA,,38.15146858,-79.07242443,,,,﻿#REF!,﻿Rev.,﻿J. A. Weed,,,,,,,,1870,﻿,﻿,﻿Richmond,Richmond
 ﻿ric.va.0015,﻿church,﻿St. Mary's of the Immaculate Conception,English,﻿Residence next to the church,,,﻿Norfolk County,,﻿Norfolk,﻿Norfolk,﻿VA,,36.8471276,-76.2824413,,,,﻿#REF!,﻿Rev.,﻿M. O'Keefe,,﻿Pastor,,,,,,1870,﻿,﻿,﻿Richmond,Richmond
 ﻿ric.va.0015,﻿church,﻿St. Mary's of the Immaculate Conception,English,﻿Residence next to the church,,,﻿Norfolk County,,﻿Norfolk,﻿Norfolk,﻿VA,,36.8471276,-76.2824413,,,,﻿#REF!,﻿Rev.,﻿M. Dogherty,,﻿Assistant,,,,,,1870,﻿,﻿,﻿Richmond,Richmond
 ﻿ric.va.0016,﻿church,"﻿St. Mary, Star of the Sea",English,﻿church erected in 1861,,,,,﻿Old Point Comfort,﻿Fort Monroe,﻿VA,,37.0039535,-76.3122343,﻿ric.va.0015,﻿visited from Norfolk,﻿every Sunday,﻿#REF!,,,,,,,,,,1870,﻿,﻿,﻿Richmond,Richmond
@@ -29,8 +29,8 @@
 ﻿ric.va.0019,﻿church,[Unnamed Institution],English,,,,﻿Northampton County,,﻿Cherrystone,﻿Cherrystone,﻿VA,,37.3062485,-76.0016001,﻿ric.va.0015,﻿visited from Norfolk,﻿every two weeks,﻿#REF!,,,,,,,,,,1870,﻿,﻿,﻿Richmond,Richmond
 ﻿ric.va.0020,﻿church,[Unnamed Institution],English,,,,﻿Gloucester County,,,,﻿VA,,37.4128281,-76.5025742,﻿ric.va.0015,﻿visited from Norfolk,﻿once a month,﻿#REF!,,,,,,,,,,1870,﻿,﻿,﻿Richmond,Richmond
 ﻿ric.va.0021,﻿church,[Unnamed Institution],English,,,,﻿Hanover County,,﻿Ashland,﻿Ashland,﻿VA,,37.7590318,-77.4799837,﻿ric.va.0029,﻿visited from Richmond,﻿occasionally,﻿#REF!,,,,,,,,,,1870,﻿,﻿,﻿Richmond,Richmond
-﻿ric.va.0022,﻿church,[Unnamed Institution],English,,,,,,﻿Harrisonburgh,﻿Harrisonburg,﻿VA,,38.4495688,-78.8689155,﻿ric.va.0041,﻿visited from Staunton,﻿monthly,﻿#REF!,,,,,,,,,,1870,﻿,﻿,﻿Richmond,Richmond
-﻿ric.va.0023,﻿church,﻿could possibly be Holy Comforter,English,,,,,,﻿Charlottesville,﻿Charlottesville,﻿VA,,38.0316738,-78.4795234,﻿ric.va.0041,﻿visited from Staunton,﻿monthly,﻿#REF!,,,,,,,,,,1870,﻿,﻿,﻿Richmond,Richmond
+﻿ric.va.0022,﻿church,[Unnamed Institution],English,,,,,,﻿Harrisonburgh,﻿Harrisonburg,﻿VA,,38.4495688,-78.8689155,﻿ric.va.0014,﻿visited from Staunton,﻿monthly,﻿#REF!,,,,,,,,,,1870,﻿,﻿,﻿Richmond,Richmond
+﻿ric.va.0023,﻿church,﻿could possibly be Holy Comforter,English,,,,,,﻿Charlottesville,﻿Charlottesville,﻿VA,,38.0316738,-78.4795234,﻿ric.va.0014,﻿visited from Staunton,﻿monthly,﻿#REF!,,,,,,,,,,1870,﻿,﻿,﻿Richmond,Richmond
 ﻿ric.va.0024,﻿church,[Unnamed Institution],English,,,,,,﻿Lexington,﻿Lexington,﻿VA,,37.7840208,-79.4428157,﻿ric.va.0013,﻿visited from Lynchburgh,﻿monthly,﻿#REF!,,,,,,,,,,1870,﻿,﻿,﻿Richmond,Richmond
 ﻿ric.va.0025,﻿church,﻿could possibly be St. Mark's Church,English,,,,,,﻿Gordonsville,﻿Gordonsville,﻿VA,,38.1373577,-78.187781,﻿ric.va.0001,﻿visited by Rev. F. Jansens,,﻿#REF!,,,,,,,,,,1870,﻿,﻿,﻿Richmond,Richmond
 ﻿ric.va.0026,﻿church,﻿Church of the Precious Blood,English,"﻿A church is about to be erected at this station, which has a Catholic population of about 200 persons",,,,,﻿Culpepper,﻿Culpepper,﻿VA,,38.4753419,-77.9951209,﻿ric.va.0001,﻿visited by Rev. F. Jansens,﻿monthly,﻿#REF!,,,,,,,,,,1870,﻿,﻿,﻿Richmond,Richmond
@@ -53,7 +53,7 @@
 ﻿ric.va.0038,﻿school,﻿St. Mary's High School,﻿German,,,,,,﻿Richmond,﻿Richmond,﻿VA,,37.5407246,-77.4360481,,,,﻿#REF!,,,,,,﻿student,﻿30 pupils,,,1870,﻿,﻿,﻿Richmond,Richmond
 ﻿ric.va.0039,﻿academy,[Unnamed Institution],﻿German,﻿Female academy for Germans,,,,,﻿Richmond,﻿Richmond,﻿VA,,37.5407246,-77.4360481,﻿ric.va.0002,"﻿Under supervision of pastor of St. Mary's, Richmond",,﻿#REF!,,,,,,﻿student,﻿40 pupils,﻿By the Sisters of St. Benedict,,1870,﻿,﻿,﻿Richmond,Richmond
 ﻿ric.va.0040,﻿school,[Unnamed Institution],English,﻿for boys,,,,,﻿Norfolk,﻿Norfolk,﻿VA,,,,,,,﻿#REF!,,,,,,﻿child,﻿80 boys,,,1870,﻿,﻿,﻿Richmond,Richmond
-﻿ric.va.0041,﻿school,[Unnamed Institution],English,﻿for boys,,,,,﻿Staunton,﻿Staunton,﻿VA,,36.8507689,-76.2858726,,,,﻿#REF!,,,,,,﻿child,﻿80 boys,,,1870,﻿,﻿,﻿Richmond,Richmond
+﻿ric.va.0041,﻿school,[Unnamed Institution],English,﻿for boys,,,,,﻿Staunton,﻿Staunton,﻿VA,,38.15146858,-79.07242443,,,,﻿#REF!,,,,,,﻿child,﻿80 boys,,,1870,﻿,﻿,﻿Richmond,Richmond
 ﻿ric.va.0042,﻿hospital,﻿Hospital of St. Vincent de Paul,English,,,,,,﻿Norfolk,﻿Norfolk,﻿VA,,38.149576,-79.0716958,,,,﻿#REF!,﻿Sister,﻿Isadore,,﻿Sister-Superior,,,,,,1870,﻿,﻿,﻿Richmond,Richmond
 ﻿ric.va.0042,﻿hospital,﻿Hospital of St. Vincent de Paul,English,,,,,,﻿Norfolk,﻿Norfolk,﻿VA,,36.8511741,-76.2817494,,,,﻿#REF!,,,,,,,,,,1870,﻿,﻿,﻿Richmond,Richmond
 ﻿ric.va.0042,﻿hospital,﻿Hospital of St. Vincent de Paul,English,,,,,,﻿Norfolk,﻿Norfolk,﻿VA,,36.8511741,-76.2817494,,,,﻿#REF!,,,,,,,,,,1870,﻿,﻿,﻿Richmond,Richmond
