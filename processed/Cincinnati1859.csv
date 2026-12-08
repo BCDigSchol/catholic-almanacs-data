@@ -92,11 +92,11 @@
 ﻿cin.oh.0103,﻿church,[Unnamed Institution],English,,,,﻿Hardin County,,﻿Kenton,,﻿OH,,40.646998,-83.609652,﻿cin.oh.0112,﻿Attended from Marion,,,,,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
 ﻿col.oh.0040,﻿church,﻿St. Mary's,English,,,,﻿Fairfield County,,﻿Lancaster,,﻿OH,,39.712928,-82.598869,,,,﻿hen_lange_001,﻿Rev.,﻿Henry Langé,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
 ﻿cin.oh.0105,﻿church,[Unnamed Institution],English,,,,,,﻿Lebanon,,﻿OH,,39.435337,-84.202992,,,,﻿pet_perry_002,﻿Rev.,﻿Peter Perry,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
-﻿cin.oh.0328,﻿church,[Unnamed Institution],English,﻿Church building,,,﻿Allen County,,﻿Lima,,﻿OH,,,,﻿cin.oh.0177,﻿Attended from Wapakoneta,,,,,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
+﻿cin.oh.0328,﻿church,[Unnamed Institution],English,﻿Church building,,,﻿Allen County,,﻿Lima,,﻿OH,,40.743974,-84.107358,﻿cin.oh.0177,﻿Attended from Wapakoneta,,,,,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
 ﻿col.oh.0044,﻿church,﻿St. Francis Xavier's,English,,,,﻿Carroll County,,﻿Lodi,,﻿OH,,40.688105,-81.172938,﻿col.oh.0047,﻿Attended from Marges,,,,,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
 ﻿col.oh.0045,﻿church,﻿St. John Baptist,English,,,,﻿Hocking County,,﻿Logan,,﻿OH,,39.540067,-82.407099,﻿col.oh.0040,﻿Attended from Lancaster,,,,,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
 ﻿cin.oh.0107,﻿church,﻿St. John the Evangelist,English,,,,﻿Madison County,,﻿London,,﻿OH,,39.885708,-83.446371,,﻿Attended from Springfield,,,,,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
-﻿cin.oh.0329,﻿church,﻿St. John's,English,,,,﻿Monroe County,,﻿Malaga,,﻿OH,,,,,,,﻿j_w_brummer_002,﻿Rev.,﻿J. W. Brummer,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
+﻿cin.oh.0329,﻿church,﻿St. John's,English,,,,﻿Monroe County,,﻿Malaga,,﻿OH,,41.068949,-80.558663,,,,﻿j_w_brummer_002,﻿Rev.,﻿J. W. Brummer,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
 ﻿col.oh.0047,﻿church,﻿St. Mary's of the Immaculate Conception,English,,,,﻿Carroll County,,﻿Marges,,﻿OH,,40.532833,-81.075466,,,,﻿oth_borgess_001,﻿Rev.,﻿Otho Borgess,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
 ﻿cin.oh.0304,﻿church,﻿St. John's,English,,,,,,﻿Mariastein,,﻿OH,,40.4075,-84.493333,,,,﻿f_d_brummer_001,﻿Very Rev.,﻿F. De Sales Brummer,﻿C.PP.S.,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
 ﻿cin.oh.0304,﻿church,﻿St. John's,English,,,,,,﻿Mariastein,,﻿OH,,40.4075,-84.493333,,,,﻿pet_wilhelmi_002,﻿Rev.,﻿Peter Wilhelmy,﻿C.PP.S.,,﻿who also attends St. Sebastian's and St. John's,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
@@ -131,8 +131,8 @@
 ﻿cin.oh.0138,﻿church,﻿St. Peter and St. Paul,English,,,,,,﻿Petersburg,,﻿OH,,40.497197,-84.162994,﻿cin.oh.0090,﻿Attended from Freyburg,,,,,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
 ﻿cin.oh.0140,﻿church,﻿St. Mary's,English,,,,﻿Miami County,,﻿Piqua,,﻿OH,,40.151355,-84.245746,,,,﻿mic_kennedy_001,﻿Rev.,﻿Michael Kennedy,,,﻿Both attend several other stations,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
 ﻿cin.oh.0331,﻿church,﻿St. Joseph,﻿German,,,,﻿Miami County,,﻿Piqua,,﻿OH,,40.141667,-84.252778,,,,﻿b_hemsteger_001,﻿Rev.,﻿B. Hemsteger,,,﻿Both attend several other stations,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
-﻿cin.oh.0332,﻿church,﻿St. Luke's,English,,,,﻿Butler County,,﻿Pisgah,,﻿OH,,,,,﻿Attended from Hamilton and Cumminsville,,,,,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
-﻿cin.oh.0332,﻿church,﻿St. Luke's,English,,,,﻿Butler County,,﻿Pisgah,,﻿OH,,,,﻿cin.oh.0027,,,,,,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
+﻿cin.oh.0332,﻿church,﻿St. Luke's,English,,,,﻿Butler County,,﻿Pisgah,,﻿OH,,39.319452,-84.366426,,﻿Attended from Hamilton and Cumminsville,,,,,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
+﻿cin.oh.0332,﻿church,﻿St. Luke's,English,,,,﻿Butler County,,﻿Pisgah,,﻿OH,,39.319452,-84.366426,﻿cin.oh.0027,,,,,,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
 ﻿cin.oh.0142,﻿church,[Unnamed Institution],English,,,,,,﻿Plattsburgh,,﻿OH,,39.896171,-83.61159,﻿cin.oh.0153,﻿Attended from Springfield,,,,,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
 ﻿col.oh.0059,﻿church,﻿Sacred Heart,English,,,,﻿Meigs County,,﻿Pomeroy,,﻿OH,,39.029761,-82.03718,,,,﻿b_gelss_001,﻿Rev.,﻿B. Gelss,,,"﻿who also attends the Germans of Marietta, and the Church of St. John the Baptist, twenty miles from Coalport",,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
 ﻿col.oh.0061,﻿church,﻿Church of the Nativity,English,,,,﻿Scioto County,,﻿Portsmouth,,﻿OH,,38.861065,-82.993161,,,,﻿f_karge_001,﻿Rev.,﻿F. Karge,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
@@ -146,9 +146,9 @@
 ﻿col.oh.0064,﻿church,﻿St. Peter's,English,,,,﻿Jefferson County,,﻿Steubenville,,﻿OH,,40.365511,-80.61279,,,,﻿e_thienpont_002,﻿Rev.,﻿Em. Thienpont,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
 ﻿col.oh.0066,﻿church,[Unnamed Institution],English,,,,﻿Perry County,,﻿St. Joseph's,,﻿OH,,39.764135,-82.25833,,,,﻿c_d_bowling_002,﻿Rev.,﻿C. D. Bowling,﻿O.S.D.,,,﻿religious,﻿and other Dominican Fathers,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
 ﻿col.oh.0063,﻿church,﻿Holy Trinity,English,,,,﻿Perry County,,﻿Somerset,,﻿OH,,39.807012,-82.297094,,﻿Attended by the Dominican Fathers,,,,,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
-﻿cin.oh.0333,﻿church,﻿St. Mary's,English,,,,﻿Perry County,,﻿Somerset,,﻿OH,,,,,﻿Attended by the Dominican Fathers,,,,,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
-﻿cin.oh.0334,﻿church,﻿St. Mary's,English,,,,﻿Mercer County,,﻿St. Mary's,,﻿OH,,,,﻿cin.oh.0121,﻿Attended from Minster,,,,,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
-﻿cin.oh.0335,﻿church,﻿St. Mary's,English,,,,﻿Noble County,,﻿St. Mary's,,﻿OH,,,,,,,﻿i_m_jacquet_001,﻿Rev.,﻿J. M. Jacquet,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
+﻿cin.oh.0333,﻿church,﻿St. Mary's,English,,,,﻿Perry County,,﻿Somerset,,﻿OH,,39.803465,-82.297055,,﻿Attended by the Dominican Fathers,,,,,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
+﻿cin.oh.0334,﻿church,﻿St. Mary's,English,,,,﻿Mercer County,,﻿St. Mary's,,﻿OH,,40.543513,-84.387015,﻿cin.oh.0121,﻿Attended from Minster,,,,,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
+﻿cin.oh.0335,﻿church,﻿St. Mary's,English,,,,﻿Noble County,,﻿St. Mary's,,﻿OH,,39.906481,-81.229603,,,,﻿i_m_jacquet_001,﻿Rev.,﻿J. M. Jacquet,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
 ﻿cin.oh.0310,﻿church,﻿St. Xavier's,English,,,﻿8 miles from Chillicothe,,,,,,,39.229761,-82.984531,,﻿Attended from Chillicothe,,,,,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
 ﻿col.oh.0065,﻿church,﻿St. James,English,,,,,,﻿Stockport,,﻿OH,,39.548406,-81.792912,﻿col.oh.0049,﻿Attended from Marietta,,,,,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
 ﻿cin.oh.0171,﻿church,[Unnamed Institution],English,﻿church building,,,﻿Montgomery County,,﻿Tippecanoe,,﻿OH,,39.951143,-84.176091,,,,,,,,,,,,,,1859,﻿,﻿,﻿Cincinnati,Cincinnati
