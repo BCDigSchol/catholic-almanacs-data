@@ -1,0 +1,12 @@
+﻿instID,church_type,instName,language,instNote,placeName,region,county_orig,county_reg,city_orig,city_reg,state_orig,state_reg,latitude,longitude,attendingInstID,attendingChurch,attendingChurchFrequency,persID,persTitle,persName,persSuffix,persRole,persNote,memberType,member,affiliated,order,year,attendingPersID,attendingChurchNote,diocese,diocese_reg
+,﻿cathedral,,English,,,,,,,,,,,,,,,﻿#REF!,﻿Rev.,﻿Thadeus J. Butler,﻿D.D.,,,,,,,1859,﻿,﻿,Chicago,Chicago
+,﻿cathedral,,English,,,,,,,,,,,,,,,,﻿Rev.,﻿J. McMullen,﻿D.D.,,,,,,,1859,﻿,﻿,Chicago,Chicago
+,﻿cathedral,,English,,,,,,,,,,,,,,,,﻿Rev.,﻿John Higginbotham,,,,,,,,1859,﻿,﻿,Chicago,Chicago
+,﻿cathedral,,English,,,,,,,,,,,,,,,,﻿Rev.,﻿J. Moran,,,,,,,,1859,﻿,﻿,Chicago,Chicago
+,﻿church,﻿St. Patrick's,English,,,,,,,,,,,,,,,,﻿Rev.,﻿Denis Dunn,,,,,,,,1859,﻿,﻿,Chicago,Chicago
+,﻿church,﻿St. Patrick's,English,,,,,,,,,,,,,,,,﻿Rev.,﻿John McGann,,,,,,,,1859,﻿,﻿,Chicago,Chicago
+,﻿church,"﻿Church of the ""Holy Name""",English,,,,,,,,,,,,,,,,﻿Rev.,﻿Michael Lyons,,,,,,,,1859,﻿,﻿,Chicago,Chicago
+,﻿church,"﻿Church of the ""Holy Name""",English,,,,,,,,,,,,,,,,﻿Rev.,﻿Wm. Edwards,,,,,,,,1859,﻿,﻿,Chicago,Chicago
+,﻿church,﻿St. Louis,English,,,,,,,,,,,,,,,,﻿Rev.,﻿J. Waldron,,,,,,,,1859,﻿,﻿,Chicago,Chicago
+,﻿church,﻿St. Bridget's,English,,,,,,,,,,,,,,,,﻿Rev.,﻿Thomas Kelly,,,,,,,,1859,﻿,﻿,Chicago,Chicago
+﻿chi.il.0005,﻿church,﻿St. Peter's,English,"﻿Residence, Clark Street. High Mass at 10; Vespers, 2 1/2",﻿Clark street,,,,﻿Chicago,﻿Chicago,﻿IL,,﻿41.872239,﻿-87.630605,,,,﻿#REF!,﻿Rev.,﻿Hermann Liermann,,,,,,,,1859,﻿,﻿,Chicago,Chicago

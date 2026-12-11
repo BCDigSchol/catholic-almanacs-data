@@ -4,7 +4,7 @@
 ﻿vin.in.0001,﻿cathedral,﻿Cathderal of St. Frances Xavier,English,,,,,﻿Knox County,﻿Vincennes,,﻿IN,,38.679024,-87.53415,,,,﻿n_omeara_901,﻿Rev.,﻿N. O'Meara,,,,,,,,1838,,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0001,﻿cathedral,﻿Cathderal of St. Frances Xavier,English,,,,,﻿Knox County,﻿Vincennes,,﻿IN,,38.679024,-87.53415,,,,﻿a_deydier_001,﻿Rev.,﻿A. Deydier,,,,,,,,1838,,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9005,﻿church,[Unnamed Institution],English,,﻿Duchee River,,,,,,﻿IN,,,,﻿vin.in.0001,﻿attended from Vincennes,,,,,,,,,,,,1838,,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0022,﻿church,[Unnamed Institution],English,,,,,,﻿Carlisle,,﻿IN,,,,﻿vin.in.0001,﻿attended from Vincennes,,,,,,,,,,,,1838,,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0022,﻿church,[Unnamed Institution],English,,,,,,﻿Carlisle,,﻿IN,,38.963,-87.3997,﻿vin.in.0001,﻿attended from Vincennes,,,,,,,,,,,,1838,,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9024,﻿church,[Unnamed Institution],English,,,,,,﻿Merom,,﻿IN,,39.056944,-87.566667,﻿vin.in.0001,﻿attended from Vincennes,,,,,,,,,,,,1838,﻿https://wvcf.org/sullivan-community-tour-1/,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9026,﻿church,[Unnamed Institution],English,,,,,,﻿Shaker's Prairie,,﻿IN,,,,﻿vin.in.0001,﻿attended from Vincennes,,,,,,,,,,,,1838,,﻿,﻿,﻿Vincennes,Vincennes
 ﻿alt.il.9011,﻿church,[Unnamed Institution],English,,,,,,﻿Lawrenceville,,﻿IL,,37.735639,-88.138151,﻿vin.in.0001,﻿attended from Vincennes,,,,,,,,,,,,1838,,﻿,﻿,﻿Vincennes,Vincennes
@@ -17,8 +17,8 @@
 ﻿vin.in.0069,﻿station,[Unnamed Institution],English,,,,,,﻿Jasper,,﻿IN,,,,,,﻿occasionally visited,,,,,,,,,,,1838,﻿https://saintjosephjasper.org/connect/parish-history,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.0081,﻿church,[Unnamed Institution],English,,,,,,﻿Logansport,,﻿IN,,40.752475,-86.375266,,,,﻿cla_françois_901,﻿Rev.,﻿Claude François,,,,,,,,1838,,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.0066,﻿church,[Unnamed Institution],English,,,,,,﻿Lafayette,,﻿IN,,40.400556,-86.878611,,,,﻿cla_françois_901,﻿Rev.,﻿Claude François,,,,,,,,1838,,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0109,﻿church,[Unnamed Institution],English,,,,,,﻿Peru,,﻿IN,,40.757778,-86.071667,,,,﻿cla_françois_901,﻿Rev.,﻿Claude François,,,,,,,,1838,,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0155,﻿church,[Unnamed Institution],English,,,,,,﻿Williamsport,,﻿IN,,,,,,,﻿cla_françois_901,﻿Rev.,﻿Claude François,,,,,,,,1838,,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0109,﻿church,[Unnamed Institution],English,,,,,,﻿Peru,,﻿IN,,40.7578,-86.0717,,,,﻿cla_françois_901,﻿Rev.,﻿Claude François,,,,,,,,1838,,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0155,﻿church,[Unnamed Institution],English,,,,,,﻿Williamsport,,﻿IN,,40.2884,-87.2939,,,,﻿cla_françois_901,﻿Rev.,﻿Claude François,,,,,,,,1838,,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.0089,﻿church,[Unnamed Institution],English,,,,,,﻿Miami,,﻿IN,,,,,,,﻿cla_françois_901,﻿Rev.,﻿Claude François,,,,,,,,1838,,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0081,﻿church,[Unnamed Institution],English,"﻿This mission embraces Shelbyville, Columbus, Indianapolis, &c.",,,,,﻿Madison,,﻿IN,,,,,,,﻿mic_e_e_shaw_901,﻿Rev.,﻿Michael E. Shaw,,,,,,,,1838,﻿https://sites.google.com/view/historicmadisoninc/hmi-properties/st-michael-the-archangel,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9047,﻿church,[Unnamed Institution],English,,,,,,﻿Shelby,,﻿IN,,,,﻿vin.in.0081,﻿embraced by Madison,,﻿lou_t_neyron_901,﻿Rev.,﻿Vincent Baquelin,,,,,,,,1838,,﻿,﻿,﻿Vincennes,Vincennes
@@ -41,9 +41,9 @@
 ﻿vin.in.0148,﻿church,[Unnamed Institution],English,,﻿Thrall's Church,,,,,,﻿IN,,,,,,﻿attend[ed] by Rev. S. Buteux,﻿lou_s_m_buteux_001,﻿Rev.,﻿S. Buteux,,,,,,,,1838,﻿https://spsmw.org/about/history/ ; https://www.archindy.org/criterion/local/2012/10-05/history.html,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.9007,﻿church,[Unnamed Institution],English,,﻿Yellow River,,,,﻿Plymouth,,﻿IN,,,,,,,,,,,,,,,,,1838,,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.9008,﻿church,[Unnamed Institution],English,,,,﻿St. Joseph County,,﻿South Bend,﻿South Bend,﻿IN,,,,,,,,,,,,,,,,,1838,﻿https://babel.hathitrust.org/cgi/pt?id=innd.00000008066185&seq=23,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.9009,﻿church,﻿St. Mary's of the Lake,English,,,,,,,﻿Culver,﻿IN,,41.217222,-86.421667,,,,,,,,,,,,,,1838,﻿https://stmaryculver.org/about-us/history/,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.9009,﻿church,﻿St. Mary's of the Lake,English,,,,,,,﻿Culver,﻿IN,,41.2172,-86.4217,,,,,,,,,,,,,,1838,﻿https://stmaryculver.org/about-us/history/,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9034,﻿church,﻿St. Mary's,English,,,,﻿Perry County,,﻿Rome,,﻿IN,,,,,,,﻿jul_benoit_001,﻿Rev.,﻿Juliam Benoit,,,,,,,,1838,﻿https://www.findagrave.com/cemetery/84708/connor-cemetery - perhaps somewhere around here? there's an unincorporated community named Rome nearby,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0001,﻿church,﻿St. Mary's,English,,,,﻿Allen County,,﻿Fort Wayne,,﻿IN,,41.080556,-85.139167,,,,﻿lou_muller_901,﻿Rev.,﻿Louis Muller,,,"﻿also visits Huntingdon, Gros and Wabashtown",,,,,1838,,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0001,﻿church,﻿St. Mary's,English,,,,﻿Allen County,,﻿Fort Wayne,,﻿IN,,41.0806,-85.1392,,,,﻿lou_muller_901,﻿Rev.,﻿Louis Muller,,,"﻿also visits Huntingdon, Gros and Wabashtown",,,,,1838,,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9007,﻿church,[Unnamed Institution],English,,,,,,﻿Huntingdon,,﻿IN,,40.880556,-85.506389,,,﻿visit[ed] [by] Rev. Louis Muller,﻿lou_muller_901,﻿Rev.,﻿Louis Muller,,,,,,,,1838,,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9016,﻿church,[Unnamed Institution],English,,,,,,﻿Gros,,﻿IN,,40.839167,-85.7275,,,﻿visit[ed] [by] Rev. Louis Muller,﻿lou_muller_901,﻿Rev.,﻿Louis Muller,,,,,,,,1838,,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9014,﻿church,[Unnamed Institution],English,,,,,,﻿Wabashtown,,﻿IN,,40.800833,-85.827222,,,﻿visit[ed] [by] Rev. Louis Muller,﻿lou_muller_901,﻿Rev.,﻿Louis Muller,,,,,,,,1838,,﻿,﻿,﻿Vincennes,Vincennes

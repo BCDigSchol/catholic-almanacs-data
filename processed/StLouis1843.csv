@@ -24,7 +24,7 @@
 ﻿stl.mo.0142,﻿station,[Unnamed Institution],English,,﻿Towapity Bottom,,﻿Scott County,,,,﻿MO,,,,﻿stl.mo.0046,﻿visited from Cape Girardeau,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
 ﻿stl.mo.9083,﻿station,[Unnamed Institution],English,,,,,,﻿Benton,,﻿MO,,,,﻿stl.mo.0046,﻿visited from Cape Girardeau,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
 ﻿stl.mo.9083,﻿station,[Unnamed Institution],English,,,,﻿Cape Girardeau County,,﻿Jackson,,﻿MO,,,,﻿stl.mo.0046,﻿visited from Cape Girardeau,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
-﻿alt.il.0021,﻿station,[Unnamed Institution],English,,,,﻿Alexander County,,﻿Cairo,,﻿IL,,,,﻿stl.mo.0046,﻿visited from Cape Girardeau,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
+﻿alt.il.0021,﻿station,[Unnamed Institution],English,,,,﻿Alexander County,,﻿Cairo,,﻿IL,,36.9998,-89.1687,﻿stl.mo.0046,﻿visited from Cape Girardeau,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
 ﻿stl.mo.9000,﻿church,﻿Our Lady of Mt. Carmel,"﻿Sermon in French, and occasionally English",,,,﻿St. Louis County,﻿St. Louis County,﻿Carondelet,﻿St. Louis,﻿MO,﻿MO,38.557901,-90.249981,,,,﻿jam_fontbonne_901,﻿Rev.,﻿James Fontbonne,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
 ﻿stl.mo.0062,﻿church,﻿St. Ferdinand's,﻿Sermon in English and French,,,,,﻿St. Louis County,﻿Florissant,﻿Florissant,﻿MO,﻿MO,38.806726,-90.354443,,,,﻿jud_f_van-assche_001,﻿Rev.,﻿Judochus Van Assche,﻿S.J.,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
 ﻿stl.mo.0149_02,﻿chapel,﻿Chapel of St. Stanislas,﻿Sermon in English,,﻿attached to the Novitiate of the Society of Jesus,﻿near Florissant,,,,﻿Florissant,﻿MO,﻿MO,,,,,,﻿p_devos_902,﻿Rev.,﻿P. Devos,﻿S.J.,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
@@ -127,12 +127,12 @@
 ﻿alt.il.0116,﻿station,[Unnamed Institution],English,,,,﻿Shelby County,,﻿Shelbyville,,﻿IL,,,,﻿alt.il.9000,﻿visited from Springfield,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
 ﻿alt.il.0057,﻿station,[Unnamed Institution],English,,,,﻿Morgan County,,﻿Jacksonville,,﻿IL,,,,﻿alt.il.9000,﻿visited from Springfield,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
 ﻿alt.il.9009,﻿station,[Unnamed Institution],English,,,,﻿Morgan County,,﻿Beardstown,,﻿IL,,38.376667,-88.058056,﻿alt.il.9000,﻿visited from Springfield,,,,,,,﻿of Lasalle,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
-﻿alt.il.0133,﻿station,[Unnamed Institution],English,,,,,,﻿Virginia,,﻿IL,,,,﻿alt.il.9000,﻿visited from Springfield,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
+﻿alt.il.0133,﻿station,[Unnamed Institution],English,,,,,,﻿Virginia,,﻿IL,,39.951,-90.2075,﻿alt.il.9000,﻿visited from Springfield,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
 ﻿alt.il.9018,﻿station,[Unnamed Institution],English,,,,,,﻿Jersey Prairie,,﻿IL,,,,﻿alt.il.9000,﻿visited from Springfield,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
-﻿alt.il.0144,﻿station,[Unnamed Institution],English,,,,,,﻿Versailles,,﻿IL,,,,﻿alt.il.9000,﻿visited from Springfield,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
+﻿alt.il.0144,﻿station,[Unnamed Institution],English,,,,,,﻿Versailles,,﻿IL,,39.885,-90.656,﻿alt.il.9000,﻿visited from Springfield,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
 ﻿chi.il.0166,﻿station,[Unnamed Institution],English,,,,,,﻿Havana,,﻿IL,,,,﻿alt.il.9000,﻿visited from Springfield,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
-﻿alt.il.0073,﻿station,[Unnamed Institution],English,,,,,,﻿Mount Sterling,,﻿IL,,,,﻿alt.il.9000,﻿visited from Springfield,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
-﻿alt.il.0089,﻿station,[Unnamed Institution],English,,,,,,﻿Pittsfield,,﻿IL,,,,﻿alt.il.9000,﻿visited from Springfield,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
+﻿alt.il.0073,﻿station,[Unnamed Institution],English,,,,,,﻿Mount Sterling,,﻿IL,,39.9873,-90.7635,﻿alt.il.9000,﻿visited from Springfield,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
+﻿alt.il.0089,﻿station,[Unnamed Institution],English,,,,,,﻿Pittsfield,,﻿IL,,39.6078,90.8051,﻿alt.il.9000,﻿visited from Springfield,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
 ﻿alt.il.9013,﻿church,﻿St. Boniface,English,,﻿Shoal Creek,,﻿St. Clair County,,,,﻿IL,,,,,,,﻿hen_fortman_901,﻿Rev.,﻿H. Fortman,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
 ﻿alt.il.9005,﻿church,﻿St. Andrew's,English,,,,﻿St. Clair's County,,﻿Teutonia,,﻿IL,,,,,,,﻿cha_mejer_901,﻿Rev.,﻿Charles Meyer,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
 ﻿alt.il.9011,﻿station,[Unnamed Institution],English,,﻿Johnson Settlement,,﻿St. Clair's County,,,,﻿IL,,37.735639,-88.138151,,,﻿visited by Rev. Charles Meyer,﻿cha_mejer_901,﻿Rev.,﻿Charles Meyer,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
