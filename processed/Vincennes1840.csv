@@ -5,7 +5,7 @@
 ﻿vin.in.0001,﻿cathedral,﻿Cathderal of St. Frances Xavier,English,,,,,﻿Knox County,﻿Vincennes,,﻿IN,,38.679024,-87.53415,,,,﻿#REF!,﻿Rev.,﻿A. Parret,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9005,﻿church,[Unnamed Institution],English,,﻿Duchee River,,,,,,﻿IN,,,,﻿vin.in.0001,﻿attended from Vincennes,,﻿#REF!,,,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0115,﻿church,[Unnamed Institution],English,,﻿Queret Prairie,,,,,,﻿IN,,,,﻿vin.in.0001,﻿attended from Vincennes,,﻿#REF!,,,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0022,﻿church,[Unnamed Institution],English,,,,,,﻿Carlisle,,﻿IN,,,,﻿vin.in.0001,﻿attended from Vincennes,,﻿#REF!,,,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0022,﻿church,[Unnamed Institution],English,,,,,,﻿Carlisle,,﻿IN,,38.963,-87.3997,﻿vin.in.0001,﻿attended from Vincennes,,﻿#REF!,,,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9026,﻿church,[Unnamed Institution],English,,,,,,﻿Shaker's Prairie,,﻿IN,,,,﻿vin.in.0001,﻿attended from Vincennes,,﻿#REF!,,,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
 ﻿alt.il.9011,﻿church,[Unnamed Institution],English,,,,,,﻿Lawrenceville,,﻿IL,,37.735639,-88.138151,﻿vin.in.0001,﻿attended from Vincennes,,﻿#REF!,,,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0171,﻿church,[Unnamed Institution],English,,,,﻿Davies County,,﻿Washington,,﻿IN,,38.658611,-87.159167,,,,﻿#REF!,﻿Rev.,﻿Simon Salumiere,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
@@ -59,21 +59,21 @@
 ﻿for.in.0081,﻿church,[Unnamed Institution],English,,,,,,﻿Logansport,,﻿IN,,40.7525,-86.3753,,,,﻿cla_françois_901,﻿Rev.,﻿Claude Francais,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.0066,﻿church,[Unnamed Institution],English,,,,,,﻿Lafayette,,﻿IN,,40.4006,-86.8786,,,,﻿cla_françois_901,﻿Rev.,﻿Claude Francais,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.0055,﻿church,[Unnamed Institution],English,,,,,﻿,﻿Independence,,﻿IN,,40.3378,-87.1717,,,,﻿cla_françois_901,﻿Rev.,﻿Claude Francais,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0155,﻿church,[Unnamed Institution],English,,,,,,﻿Williamsport,,﻿IN,,,,,,,﻿cla_françois_901,﻿Rev.,﻿Claude Francais,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0035,﻿church,[Unnamed Institution],English,,,,,,﻿Delphi,,﻿IN,,,,,,,﻿cla_françois_901,﻿Rev.,﻿Claude Francais,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0155,﻿church,[Unnamed Institution],English,,,,,,﻿Williamsport,,﻿IN,,40.2884,-87.2939,,,,﻿cla_françois_901,﻿Rev.,﻿Claude Francais,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0035,﻿church,[Unnamed Institution],English,,,,,,﻿Delphi,,﻿IN,,40.5875,-86.675,,,,﻿cla_françois_901,﻿Rev.,﻿Claude Francais,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.0109,﻿church,[Unnamed Institution],English,,,,,,﻿Peru,,﻿IN,,40.757778,-86.071667,,,,﻿cla_françois_901,﻿Rev.,﻿Claude Francais,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9014,﻿church,[Unnamed Institution],English,,,,,,﻿Wabashtown,,﻿IN,,40.800833,-85.827222,,,,﻿cla_françois_901,﻿Rev.,﻿Claude Francais,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.0107,﻿church,[Unnamed Institution],English,,,,,,﻿Nobleville,,﻿IN,,,,,,,﻿cla_françois_901,﻿Rev.,﻿Claude Francais,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0001,﻿church,[Unnamed Institution],English,,,,,,﻿Fort Wayne,,﻿IN,,41.080556,-85.139167,,,,﻿lou_muller_901,﻿Rev.,﻿Lewis Muller,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0001,﻿church,[Unnamed Institution],English,,,,,,﻿Fort Wayne,,﻿IN,,41.0806,-85.1392,,,,﻿lou_muller_901,﻿Rev.,﻿Lewis Muller,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.0079,﻿church,[Unnamed Institution],English,,,,,,﻿Legros,,﻿IN,,,,,,,﻿lou_muller_901,﻿Rev.,﻿Lewis Muller,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9007,﻿church,[Unnamed Institution],English,,,,,,﻿Huntingdon,,﻿IN,,40.880556,-85.506389,,,,﻿lou_muller_901,﻿Rev.,﻿Lewis Muller,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0045,﻿church,[Unnamed Institution],English,,,,,,﻿Goshen,,﻿IN,,,,,,,﻿lou_muller_901,﻿Rev.,﻿Lewis Muller,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0045,﻿church,[Unnamed Institution],English,,,,,,﻿Goshen,,﻿IN,,41.5804,-85.906,,,,﻿lou_muller_901,﻿Rev.,﻿Lewis Muller,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.9008,﻿church,[Unnamed Institution],English,,,,,,﻿Southbend,﻿South Bend,﻿IN,,,,,,,﻿s_a_bernier_901,﻿Rev. Mr.,﻿Bernier,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.9009,﻿church,﻿St. Mary's of the Lake,English,,,,,,,﻿Culver,﻿IN,,41.217222,-86.421667,,,,﻿s_a_bernier_901,﻿Rev. Mr.,﻿Bernier,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.0069,﻿church,[Unnamed Institution],English,,,,,,﻿Laporte,,﻿IN,,,,,,,﻿s_a_bernier_901,﻿Rev. Mr.,﻿Bernier,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0037,﻿church,[Unnamed Institution],English,,,,,,﻿Elkhart,,﻿IN,,,,,,,﻿s_a_bernier_901,﻿Rev. Mr.,﻿Bernier,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0037,﻿church,[Unnamed Institution],English,,,,,,﻿Elkhart,,﻿IN,,41.6779,-85.9652,,,,﻿s_a_bernier_901,﻿Rev. Mr.,﻿Bernier,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9050,﻿station,[Unnamed Institution],English,,﻿Indian station of Pokagon,,,,,,﻿IN,,,,,,,﻿s_a_bernier_901,﻿Rev. Mr.,﻿Bernier,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0086,﻿church,[Unnamed Institution],English,,,,,,﻿Michigan City,,﻿IN,,,,,,,﻿s_a_bernier_901,﻿Rev. Mr.,﻿Bernier,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0086,﻿church,[Unnamed Institution],English,,,,,,﻿Michigan City,,﻿IN,,41.6969,-86.905,,,,﻿s_a_bernier_901,﻿Rev. Mr.,﻿Bernier,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0164,﻿church,[Unnamed Institution],English,,,,,,﻿Terrehaute,﻿Terre Haute,﻿IN,,39.479722,-87.375,,,,﻿lou_s_m_buteux_001,﻿Rev.,﻿Stanislaus Buteux,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9051,﻿church,﻿St. Mary's,English,,﻿Thrall's Settlement,,,,,,﻿IN,,,,,,,﻿lou_s_m_buteux_001,﻿Rev.,﻿Stanislaus Buteux,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0089,﻿church,[Unnamed Institution],English,,,,,,﻿Montezuma,,﻿IN,,,,,,,﻿lou_s_m_buteux_001,﻿Rev.,﻿Stanislaus Buteux,,,,,,,,1840,﻿,﻿,﻿Vincennes,Vincennes

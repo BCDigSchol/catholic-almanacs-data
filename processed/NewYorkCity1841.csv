@@ -29,7 +29,7 @@
 ﻿nyc.ny.0193,﻿church,[Unnamed Institution],English,,﻿Throg's Point,,,,,,﻿NY,,,,,,﻿2d Sun. in month,﻿mic_curran_001,﻿Rev.,﻿Michael Curran,,,﻿dwelling at Harlaem,,,,,1841,,,﻿,﻿,﻿New York,NewYorkCity
 ﻿nyc.ny.0173,﻿church,[Unnamed Institution],English,,﻿Saw Pit,,,,,,﻿NY,,,,,,﻿occasionally,﻿mic_curran_001,﻿Rev.,﻿Michael Curran,,,﻿dwelling at Harlaem,,,,,1841,,,﻿,﻿,﻿New York,NewYorkCity
 ﻿nyc.ny.9028,﻿chapel,﻿Chapel of St. Ignatius,English,,,,,,﻿Asylum,,﻿NY,,,,,,,﻿joh_maginnis_901,﻿Rev.,﻿John Maginnis,,,,,,,,1841,,,﻿,﻿,﻿New York,NewYorkCity
-﻿alb.ny.9001,﻿church,﻿St. Peter's,English,,,,,,﻿Troy,,﻿NY,,42.731667,-73.6925,,,,﻿joh_shanahan_001,﻿Rev.,﻿John Shanahan,,,,,,,,1841,﻿Hard to identify which one - there are too many in Troy in later years,,﻿,﻿,﻿New York,NewYorkCity
+﻿alb.ny.9001,﻿church,﻿St. Peter's,English,,,,,,﻿Troy,,﻿NY,,42.7317,-73.6925,,,,﻿joh_shanahan_001,﻿Rev.,﻿John Shanahan,,,,,,,,1841,﻿Hard to identify which one - there are too many in Troy in later years,,﻿,﻿,﻿New York,NewYorkCity
 ﻿alb.ny.0244,﻿church,[Unnamed Institution],English,﻿church not dedicated,,,,,﻿Sandy Hill,,﻿NY,,43.3006,-73.586,﻿alb.ny.9001,﻿attended from Troy,﻿occasionally,,,,,,,,,,,1841,,,﻿,﻿,﻿New York,NewYorkCity
 ﻿alb.ny.0284,﻿church,[Unnamed Institution],English,,,,,﻿Rensselaer County,﻿Lansingburgh,﻿Troy,﻿NY,﻿NY,42.7815,-73.6641,﻿alb.ny.9001,﻿attended from Troy,﻿occasionally,,,,,,,,,,,1841,,,﻿,﻿,﻿New York,NewYorkCity
 ﻿alb.ny.0303,﻿church,[Unnamed Institution],English,,,,,,﻿Waterford,,﻿NY,,42.7926,-73.6812,﻿alb.ny.9001,﻿attended from Troy,﻿occasionally,,,,,,,,,,,1841,,,﻿,﻿,﻿New York,NewYorkCity
@@ -40,7 +40,7 @@
 ﻿alb.ny.0182,﻿church,[Unnamed Institution],English,,,,,,﻿Mechanicsville,,﻿NY,,,,﻿alb.ny.0286,﻿attended from West Troy,﻿occasionally,,,,,,,,,,,1841,,,﻿,﻿,﻿New York,NewYorkCity
 ﻿alb.ny.0143,﻿church,[Unnamed Institution],English,,,,,,﻿Hoosicksfalls,,﻿NY,,,,﻿alb.ny.0286,﻿attended from West Troy,﻿occasionally,,,,,,,,,,,1841,,,﻿,﻿,﻿New York,NewYorkCity
 ﻿alb.ny.0246,﻿church,[Unnamed Institution],English,,,,,,﻿Shahaticoque,,﻿NY,,,,﻿alb.ny.0286,﻿attended from West Troy,﻿occasionally,,,,,,,,,,,1841,,,﻿,﻿,﻿New York,NewYorkCity
-﻿alb.ny.0295,﻿church,﻿St. John's,English,,,,,,﻿Utica,,﻿NY,,43.10105,-75.22747,,,,﻿fra_farrell_902,﻿Rev.,﻿Francis Farrell,,,,,,,,1841,,,﻿,﻿,﻿New York,NewYorkCity
+﻿alb.ny.0295,﻿church,﻿St. John's,English,,,,,,﻿Utica,,﻿NY,,43.1011,-75.2275,,,,﻿fra_farrell_902,﻿Rev.,﻿Francis Farrell,,,,,,,,1841,,,﻿,﻿,﻿New York,NewYorkCity
 ﻿alb.ny.0039,﻿church,[Unnamed Institution],English,﻿church not dedicated,,,,,﻿Binghampton,,﻿NY,,,,﻿alb.ny.0295,﻿attended from Utica,﻿occasionally,,,,,,,,,,,1841,,,﻿,﻿,﻿New York,NewYorkCity
 ﻿alb.ny.0095,﻿church,[Unnamed Institution],English,,,,,,﻿Deerfield,,﻿NY,,43.1895,-75.1429,,,,﻿jos_m_burke_901,﻿Rev.,﻿Joseph M. Burke,,,﻿dwelling at L. Falls,,,,,1841,,,﻿,﻿,﻿New York,NewYorkCity
 ﻿alb.ny.0166,﻿church,[Unnamed Institution],English,,,,,,﻿Littlefalls,,﻿NY,,43.0434,-74.8596,,,,﻿jos_m_burke_901,﻿Rev.,﻿Joseph M. Burke,,,﻿dwelling at L. Falls,,,,,1841,,,﻿,﻿,﻿New York,NewYorkCity
@@ -99,7 +99,7 @@
 ﻿bro.ny.0035,﻿church,[Unnamed Institution],English,,,,,,﻿Flushing,,﻿NY,,40.7584,-73.8275,,,﻿occasionally,﻿mic_curran_001,﻿Rev.,﻿Michael Curran,,,,,,,,1841,﻿https://stmichaelsflushing.org/about/history,,﻿,﻿,﻿New York,NewYorkCity
 ﻿bro.ny.0043,﻿church,[Unnamed Institution],English,,,,,,﻿Jamaica,,﻿NY,,40.7037,-73.7992,,,﻿occasionally,﻿mic_curran_001,﻿Rev.,﻿Michael Curran,,,,,,,,1841,,,﻿,﻿,﻿New York,NewYorkCity
 ﻿bro.ny.0007,﻿church,[Unnamed Institution],English,,,,,,﻿Williamsburgh,﻿Brooklyn,﻿NY,,,,,,﻿occasionally,﻿jam_odonnell_901,﻿Rev.,﻿James O'Donnell,,,,,,,,1841,﻿https://www.trinity-stmary.org/our-historic-church,,﻿,﻿,﻿New York,NewYorkCity
-﻿alb.ny.0145,﻿church,[Unnamed Institution],English,,,,,,﻿Hunter,,﻿NY,,,,,,,,,,,,﻿Vacant,,,,,1841,,,﻿,﻿,﻿New York,NewYorkCity
+﻿alb.ny.0145,﻿church,[Unnamed Institution],English,,,,,,﻿Hunter,,﻿NY,,42.2086,-74.2139,,,,,,,,,﻿Vacant,,,,,1841,,,﻿,﻿,﻿New York,NewYorkCity
 ﻿nyc.ny.0186,﻿church,[Unnamed Institution],English,﻿church not dedicated,﻿Sing Sing,,,,,,﻿NY,,,,,,,﻿jam_cummiskey_901,﻿Rev.,﻿J. Cummiskey,,,,,,,,1841,,﻿https://en.wikipedia.org/wiki/Sing_Sing,﻿,﻿,﻿New York,NewYorkCity
 ﻿nyc.ny.0203,﻿church,[Unnamed Institution],English,﻿church not dedicated,,,,,﻿Yonkers,,﻿NY,,40.758,-73.9913,,,,﻿jam_cummiskey_901,﻿Rev.,﻿J. Cummiskey,,,,,,,,1841,,,﻿,﻿,﻿New York,NewYorkCity
 ﻿nyc.ny.0162,﻿church,[Unnamed Institution],English,﻿church not finished,﻿Staten Island,,,,,,﻿NY,,,,,,,﻿madranno_901,﻿Rev. Mr.,﻿Madranno,,,,,,,,1841,,﻿https://en.wikipedia.org/wiki/St._Peter%27s_Church_(Staten_Island) ; https://stpetersi.com/,﻿,﻿,﻿New York,NewYorkCity
@@ -127,8 +127,8 @@
 ﻿nyc.ny.9011,﻿asylum,﻿Roman Catholic Half-Orphan Asylum,English,,,,,,﻿New York,,﻿NY,,,,,,,,,,,,,﻿child,﻿60 orphans,﻿Sisters of Charity,,1841,,,﻿,﻿,﻿New York,NewYorkCity
 ﻿nyc.ny.0041_02&_03,﻿free school,﻿St. Patrick's Free School,English,,,,,,﻿New York,,﻿NY,,40.7585,-73.9762,,,,﻿m-teresa_nyc.ny_901,﻿Sister,﻿Mary Teresa,,"﻿Sr, Servant",,﻿religious,﻿three sisters,﻿Sisters of Charity,,1841,,,﻿,﻿,﻿New York,NewYorkCity
 ﻿nyc.ny.0041_02&_03,﻿free school,﻿St. Patrick's Free School,English,,,,,,﻿New York,,﻿NY,,40.7585,-73.9762,,,,,,,,,,﻿student,﻿800 to 1000 children,﻿Sisters of Charity,,1841,,,﻿,﻿,﻿New York,NewYorkCity
-﻿nyc.ny.0042_92,﻿free school,﻿St. Peter's Free School,English,,,,,,﻿New York,,﻿NY,,40.712432,-74.009544,,,,﻿m-jerome_nyc.ny_901,﻿Sister,﻿Mary Jerome,,﻿Sr. Servant,,﻿religious,﻿three sisters,﻿Sisters of Charity,,1841,,,﻿,﻿,﻿New York,NewYorkCity
-﻿nyc.ny.0042_92,﻿free school,﻿St. Peter's Free School,English,,,,,,﻿New York,,﻿NY,,40.712432,-74.009544,,,,,,,,,,﻿student,﻿five to seven hundred children,﻿Sisters of Charity,,1841,,,﻿,﻿,﻿New York,NewYorkCity
+﻿nyc.ny.0042_92,﻿free school,﻿St. Peter's Free School,English,,,,,,﻿New York,,﻿NY,,40.7124,-74.0095,,,,﻿m-jerome_nyc.ny_901,﻿Sister,﻿Mary Jerome,,﻿Sr. Servant,,﻿religious,﻿three sisters,﻿Sisters of Charity,,1841,,,﻿,﻿,﻿New York,NewYorkCity
+﻿nyc.ny.0042_92,﻿free school,﻿St. Peter's Free School,English,,,,,,﻿New York,,﻿NY,,40.7124,-74.0095,,,,,,,,,,﻿student,﻿five to seven hundred children,﻿Sisters of Charity,,1841,,,﻿,﻿,﻿New York,NewYorkCity
 ﻿nyc.ny.0044_02,﻿free school,﻿St. James' Free School,English,,,,,,﻿New York,,﻿NY,,,,,,,﻿ann_louise_nyc.ny_901,﻿Sister,﻿Ann Louise,,﻿Sr. Servant,,﻿child,﻿about five to seven hundred children,﻿Sisters of Charity,,1841,,,﻿,﻿,﻿New York,NewYorkCity
 ﻿nyc.ny.0044_02,﻿free school,﻿St. James' Free School,English,,,,,,﻿New York,,﻿NY,,,,,,,,,,,,,﻿religious,﻿two Sisters,﻿Sisters of Charity,,1841,,,﻿,﻿,﻿New York,NewYorkCity
 ﻿nyc.ny.9024,﻿free school,﻿St. Nicholas' German Free School,English,,,,,,,,﻿NY,,,,,,,,,,,,,﻿child,﻿between 80 and 100 German children,,,1841,,,﻿,﻿,﻿New York,NewYorkCity
@@ -139,10 +139,10 @@
 ﻿nyc.ny.9023,﻿free school,﻿St. James' Free School,English,,,,,,﻿Brooklyn,,﻿NY,,,,,,,﻿ursula_bro.ny_901,﻿Sister,﻿Ursula,,﻿Sr. Servant,,﻿religious,﻿three Sisters of Charity,,,1841,,,﻿,﻿,﻿New York,NewYorkCity
 ﻿nyc.ny.9023,﻿free school,﻿St. James' Free School,English,,,,,,﻿Brooklyn,,﻿NY,,,,,,,,,,,,,﻿student,﻿two to four hundred children,,,1841,,,﻿,﻿,﻿New York,NewYorkCity
 ﻿nyc.ny.9022,﻿free school,﻿St. Paul's Free School,English,,,,,,﻿Brooklyn,,﻿NY,,,,,,,,,,,,,﻿child,﻿about 150 children,,,1841,,,﻿,﻿,﻿New York,NewYorkCity
-﻿alb.ny.0336_91,﻿asylum,﻿St. Joseph's Orphan Asylum,English,,,,,,﻿Albany,,﻿NY,,42.652579,-73.756232,,,,﻿m-desales_nyc.ny_901,﻿Sister,﻿Mary DeSales,,﻿Sr. Servant,,﻿religious,﻿4 sisters,﻿Sisters of Charity,,1841,,,﻿,﻿,﻿New York,NewYorkCity
-﻿alb.ny.0336_91,﻿asylum,﻿St. Joseph's Orphan Asylum,English,,,,,,﻿Albany,,﻿NY,,42.652579,-73.756232,,,,,,,,,,﻿child,﻿25 orphans,﻿Sisters of Charity,,1841,,,﻿,﻿,﻿New York,NewYorkCity
-﻿alb.ny.0336_02,﻿day school,﻿St. Joseph's Free School,English,,,,,,﻿Albany,,﻿NY,,42.652579,-73.756232,,,,﻿m-desales_alb.ny_901,﻿Sister,﻿Mary DeSales,,﻿Sr. Servant,,﻿religious,﻿4 sisters,﻿Sisters of Charity,,1841,,,﻿,﻿,﻿New York,NewYorkCity
-﻿alb.ny.0336_02,﻿day school,﻿St. Joseph's Free School,English,,,,,,﻿Albany,,﻿NY,,42.652579,-73.756232,,,,,,,,,,﻿student,﻿from 180 to 200 pupils,﻿Sisters of Charity,,1841,,,﻿,﻿,﻿New York,NewYorkCity
+﻿alb.ny.0336_91,﻿asylum,﻿St. Joseph's Orphan Asylum,English,,,,,,﻿Albany,,﻿NY,,42.6526,-73.7562,,,,﻿m-desales_nyc.ny_901,﻿Sister,﻿Mary DeSales,,﻿Sr. Servant,,﻿religious,﻿4 sisters,﻿Sisters of Charity,,1841,,,﻿,﻿,﻿New York,NewYorkCity
+﻿alb.ny.0336_91,﻿asylum,﻿St. Joseph's Orphan Asylum,English,,,,,,﻿Albany,,﻿NY,,42.6526,-73.7562,,,,,,,,,,﻿child,﻿25 orphans,﻿Sisters of Charity,,1841,,,﻿,﻿,﻿New York,NewYorkCity
+﻿alb.ny.0336_02,﻿day school,﻿St. Joseph's Free School,English,,,,,,﻿Albany,,﻿NY,,42.6526,-73.7562,,,,﻿m-desales_alb.ny_901,﻿Sister,﻿Mary DeSales,,﻿Sr. Servant,,﻿religious,﻿4 sisters,﻿Sisters of Charity,,1841,,,﻿,﻿,﻿New York,NewYorkCity
+﻿alb.ny.0336_02,﻿day school,﻿St. Joseph's Free School,English,,,,,,﻿Albany,,﻿NY,,42.6526,-73.7562,,,,,,,,,,﻿student,﻿from 180 to 200 pupils,﻿Sisters of Charity,,1841,,,﻿,﻿,﻿New York,NewYorkCity
 ﻿alb.ny.0343,﻿female orphan asylum,﻿St. John's Female Orphan Asylum,English,,,,,,﻿Utica,,﻿NY,,43.100833,-75.2325,,,,,,,,,,﻿religious,﻿three Sisters of Charity,﻿Sisters of Charity,,1841,,,﻿,﻿,﻿New York,NewYorkCity
 ﻿alb.ny.0343,﻿female orphan asylum,﻿St. John's Female Orphan Asylum,English,,,,,,﻿Utica,,﻿NY,,43.100833,-75.2325,,,,,,,,,,﻿child,﻿13 orphans,﻿Sisters of Charity,,1841,,,﻿,﻿,﻿New York,NewYorkCity
 ﻿alb.ny.0330,﻿free school,﻿St. John's Free School,English,,,,,,﻿Utica,,﻿NY,,43.1039,-75.2129,,,,,,,,,,﻿religious,﻿three Sisters of Charity,﻿Sisters of Charity,,1841,,,﻿,﻿,﻿New York,NewYorkCity

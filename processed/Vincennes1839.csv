@@ -5,7 +5,7 @@
 ﻿vin.in.0001,﻿cathedral,﻿Cathderal of St. Frances Xavier,English,,,,,﻿Knox County,﻿Vincennes,,﻿IN,,38.679024,-87.53415,,,,﻿pet_berel_901,﻿Rev.,﻿Peter Berel,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9005,﻿church,[Unnamed Institution],English,,﻿Duchee River,,,,,,﻿IN,,,,﻿vin.in.0001,﻿attended from Vincennes,,,,,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0115,﻿church,[Unnamed Institution],English,,﻿Queret Prairie,,,,,,﻿IN,,,,﻿vin.in.0001,﻿attended from Vincennes,,,,,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0022,﻿church,[Unnamed Institution],English,,,,,,﻿Carlisle,,﻿IN,,,,﻿vin.in.0001,﻿attended from Vincennes,,,,,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0022,﻿church,[Unnamed Institution],English,,,,,,﻿Carlisle,,﻿IN,,38.963,-87.3997,﻿vin.in.0001,﻿attended from Vincennes,,,,,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9026,﻿church,[Unnamed Institution],English,,,,,,﻿Shaker's Prairie,,﻿IN,,,,﻿vin.in.0001,﻿attended from Vincennes,,,,,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿alt.il.9011,﻿church,[Unnamed Institution],English,,,,,,﻿Lawrenceville,,﻿IL,,37.735639,-88.138151,﻿vin.in.0001,﻿attended from Vincennes,,,,,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0171,﻿church,[Unnamed Institution],English,,,,﻿Davies County,,﻿Washington,,﻿IN,,38.658611,-87.159167,,,,﻿sim_lalumiere_901,﻿Rev.,﻿Simon Salumiére,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
@@ -60,12 +60,12 @@
 ﻿for.in.0081,﻿church,[Unnamed Institution],English,,,,,,﻿Logansport,,﻿IN,,40.752475,-86.375266,,,,﻿cla_françois_901,﻿Rev.,﻿Claude Français,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.0066,﻿church,[Unnamed Institution],English,,,,,,﻿Lafayette,,﻿IN,,40.400556,-86.878611,,,,﻿cla_françois_901,﻿Rev.,﻿Claude Français,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.0055,﻿church,[Unnamed Institution],English,,,,,﻿,﻿Independence,,﻿IN,,40.337778,-87.171667,,,,﻿cla_françois_901,﻿Rev.,﻿Claude Français,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0155,﻿church,[Unnamed Institution],English,,,,,,﻿Williamsport,,﻿IN,,,,,,,﻿cla_françois_901,﻿Rev.,﻿Claude Français,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0155,﻿church,[Unnamed Institution],English,,,,,,﻿Williamsport,,﻿IN,,40.2884,-87.2939,,,,﻿cla_françois_901,﻿Rev.,﻿Claude Français,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.0035,﻿church,[Unnamed Institution],English,,,,,,﻿Delphi,,﻿IN,,40.5875,-86.675,,,,﻿cla_françois_901,﻿Rev.,﻿Claude Français,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.0109,﻿church,[Unnamed Institution],English,,,,,,﻿Peru,,﻿IN,,40.757778,-86.071667,,,,﻿cla_françois_901,﻿Rev.,﻿Claude Français,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9014,﻿church,[Unnamed Institution],English,,,,,,﻿Wabashtown,,﻿IN,,40.800833,-85.827222,,,,﻿cla_françois_901,﻿Rev.,﻿Claude Français,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.0107,﻿church,[Unnamed Institution],English,,,,,,﻿Nobleville,,﻿IN,,,,,,,﻿cla_françois_901,﻿Rev.,﻿Claude Français,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0001,﻿church,[Unnamed Institution],English,,,,,,﻿Fort Wayne,,﻿IN,,41.080556,-85.139167,,,,﻿lou_muller_901,﻿Rev.,﻿Lewis Muller,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0001,﻿church,[Unnamed Institution],English,,,,,,﻿Fort Wayne,,﻿IN,,41.0806,-85.1392,,,,﻿lou_muller_901,﻿Rev.,﻿Lewis Muller,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.0079,﻿church,[Unnamed Institution],English,,,,,,﻿Legros,,﻿IN,,,,,,,﻿lou_muller_901,﻿Rev.,﻿Lewis Muller,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9007,﻿church,[Unnamed Institution],English,,,,,,﻿Huntingdon,,﻿IN,,40.880556,-85.506389,,,,﻿lou_muller_901,﻿Rev.,﻿Lewis Muller,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.0045,﻿church,[Unnamed Institution],English,,,,,,﻿Goshen,,﻿IN,,41.5804,-85.906,,,,﻿lou_muller_901,﻿Rev.,﻿Lewis Muller,,,,,,,,1839,﻿,﻿,﻿Vincennes,Vincennes

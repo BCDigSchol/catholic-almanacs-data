@@ -4,7 +4,7 @@
 ﻿vin.in.0001,﻿cathedral,﻿Cathderal of St. Frances Xavier,English,,,,,﻿Knox County,﻿Vincennes,,﻿IN,,38.679024,-87.53415,,,,﻿mic_e_e_shaw_901,﻿Rev.,﻿Michael Shawe,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0115,﻿church,[Unnamed Institution],English,,﻿Queret's Prairie,,﻿Knox County,,,,﻿IN,,,,﻿vin.in.0001,"﻿attended from Vincennes, by the Rev. John Baptist Chassè",,﻿joh_corbe_901,﻿Rev.,﻿John Corbe,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9063,﻿church,﻿Ste. Gèneviève,English,,﻿Faux-Chenal,,﻿Knox County,,,,﻿IN,,,,,,﻿visited every other Sunday by Rev. Lewis Ducoudray,﻿lew_ducoudray_901,﻿Rev.,﻿Lewis Ducoudray,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0022,﻿church,[Unnamed Institution],English,,,,﻿Knox County,,﻿Carlisle,,﻿IN,,,,﻿vin.in.0001,﻿sometimes attended from Vincennes,,,,,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0022,﻿church,[Unnamed Institution],English,,,,﻿Knox County,,﻿Carlisle,,﻿IN,,38.963,-87.3997,﻿vin.in.0001,﻿sometimes attended from Vincennes,,,,,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9026,﻿church,[Unnamed Institution],English,,,,﻿Knox County,,﻿Shaker's Prairie,,﻿IN,,,,﻿vin.in.0001,﻿sometimes attended from Vincennes,,,,,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0171,﻿church,[Unnamed Institution],English,,,,﻿Davies County,,﻿Washington,,﻿IN,,38.658611,-87.159167,,,,﻿sim_salumiere_901,﻿Rev.,﻿Simon Salumière,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0145,﻿church,﻿St. Mary's,English,,,,﻿Davies County,,,,﻿IN,,,,,,,﻿cla_françois_901,﻿Rev.,﻿Claudius François,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
@@ -50,13 +50,13 @@
 ﻿vin.in.0127,﻿church,﻿St. Vincent's,English,,,,﻿Shelby County,,﻿Shelbyville,,﻿IN,,39.516667,-85.759722,,,,﻿vin_baquelin_901,﻿Rev.,﻿Vincent Baquelin,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0064,﻿church,[Unnamed Institution],English,,,,,,﻿Indianapolis,,﻿IN,,39.768611,-86.158056,,,,﻿vin_baquelin_901,﻿Rev.,﻿Vincent Baquelin,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0030,﻿church,[Unnamed Institution],English,,,,﻿Jefferson County,,﻿Columbus,,﻿IN,,,,,,﻿visited by Rev. Vincent Baquelin,﻿vin_baquelin_901,﻿Rev.,﻿Vincent Baquelin,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0081,﻿church,﻿St. Vincent of Paul,English,,,,﻿Cass County,,﻿Logansport,,﻿IN,,40.752475,-86.375266,,,,﻿aug_m_martin_001,﻿Very Rev.,﻿Aug. Martin,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0035,﻿church,[Unnamed Institution],English,,,,﻿Cass County,,﻿Delphy,,﻿IN,,,,,,﻿visited by Very Rev. Aug. Martin,﻿aug_m_martin_001,﻿Very Rev.,﻿Aug. Martin,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0081,﻿church,﻿St. Vincent of Paul,English,,,,﻿Cass County,,﻿Logansport,,﻿IN,,40.7525,-86.3753,,,,﻿aug_m_martin_001,﻿Very Rev.,﻿Aug. Martin,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0035,﻿church,[Unnamed Institution],English,,,,﻿Cass County,,﻿Delphy,,﻿IN,,40.5875,-86.675,,,﻿visited by Very Rev. Aug. Martin,﻿aug_m_martin_001,﻿Very Rev.,﻿Aug. Martin,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.0109,﻿church,[Unnamed Institution],English,,,,﻿Miami County,,﻿Peru,,﻿IN,,40.757778,-86.071667,,,﻿visited by Rev. Michael Clarke,﻿m_j_clarke_001,﻿Rev.,﻿Michael Clarke,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.0079,﻿church,[Unnamed Institution],English,,,,﻿Miami County,,﻿Legros,,﻿IN,,,,,,﻿visited by Rev. Michael Clarke,﻿m_j_clarke_001,﻿Rev.,﻿Michael Clarke,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9014,﻿church,[Unnamed Institution],English,,,,﻿Miami County,,﻿Wabashtown,,﻿IN,,40.800833,-85.827222,,,﻿visited by Rev. Michael Clarke,﻿m_j_clarke_001,﻿Rev.,﻿Michael Clarke,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0001,﻿church,﻿St. Augustus,English,,,,﻿Allen County,,﻿Fort Wayne,,﻿IN,,41.080556,-85.139167,,,,﻿jul_benoit_001,﻿Rev.,﻿Julian Benoit,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0001,﻿church,﻿St. Augustus,English,,,,﻿Allen County,,﻿Fort Wayne,,﻿IN,,41.080556,-85.139167,,,,﻿jos_hamion_901,﻿Rev.,﻿Joseph Hamion,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0001,﻿church,﻿St. Augustus,English,,,,﻿Allen County,,﻿Fort Wayne,,﻿IN,,41.0806,-85.1392,,,,﻿jul_benoit_001,﻿Rev.,﻿Julian Benoit,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0001,﻿church,﻿St. Augustus,English,,,,﻿Allen County,,﻿Fort Wayne,,﻿IN,,41.0806,-85.1392,,,,﻿jos_hamion_901,﻿Rev.,﻿Joseph Hamion,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9007,﻿church,[Unnamed Institution],English,,,,﻿Allen County,,﻿Huntingdon,,﻿IN,,40.880556,-85.506389,,,﻿visited by Rev. Julian Benoit and Rev. Joseph Hamion,﻿jul_benoit_001,﻿Rev.,﻿Julian Benoit,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9007,﻿church,[Unnamed Institution],English,,,,﻿Allen County,,﻿Huntingdon,,﻿IN,,40.880556,-85.506389,,,﻿visited by Rev. Julian Benoit and Rev. Joseph Hamion,﻿jos_hamion_901,﻿Rev.,﻿Joseph Hamion,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9067,﻿station,[Unnamed Institution],English,,﻿german settlement,,﻿Allen County,,,,﻿IN,,,,,,﻿visited by Rev. Julian Benoit and Rev. Joseph Hamion,﻿jul_benoit_001,﻿Rev.,﻿Julian Benoit,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
@@ -66,7 +66,7 @@
 ﻿for.in.9008,﻿church,[Unnamed Institution],English,,,,﻿St. Joseph's County,,﻿Southbend,﻿South Bend,﻿IN,,,,,,,﻿s_a_bernier_901,﻿Rev.,﻿S. A. Bernier,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.9009,﻿church,﻿St. Mary's of the Lake,English,,,,﻿St. Joseph's County,,,﻿Culver,﻿IN,,41.217222,-86.421667,,,﻿attended by Rev. S. A. Bernier,﻿s_a_bernier_901,﻿Rev.,﻿S. A. Bernier,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.0069,﻿church,[Unnamed Institution],English,,,,﻿St. Joseph's County,,﻿Laporte,,﻿IN,,,,,,﻿attended by Rev. S. A. Bernier,﻿s_a_bernier_901,﻿Rev.,﻿S. A. Bernier,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0086,﻿church,[Unnamed Institution],English,,,,﻿St. Joseph's County,,﻿Michigan City,,﻿IN,,,,,,﻿attended by Rev. S. A. Bernier,﻿s_a_bernier_901,﻿Rev.,﻿S. A. Bernier,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0086,﻿church,[Unnamed Institution],English,,,,﻿St. Joseph's County,,﻿Michigan City,,﻿IN,,41.6969,-86.905,,,﻿attended by Rev. S. A. Bernier,﻿s_a_bernier_901,﻿Rev.,﻿S. A. Bernier,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0164,﻿church,﻿St. Joseph,English,,,,﻿Vigo County,,﻿Terrehaute,﻿Terre Haute,﻿IN,,39.479722,-87.375,,,,﻿lou_s_m_buteux_001,﻿Rev.,﻿Stanislaus Buteux,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0164,﻿church,﻿St. Joseph,English,,,,﻿Vigo County,,﻿Terrehaute,﻿Terre Haute,﻿IN,,39.479722,-87.375,,,,﻿a_parret_901,﻿Rev.,﻿Anthony Parret,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9051,﻿church,﻿St. Mary's in the woods,English,,,,﻿Vigo County,,,,﻿IN,,,,,,﻿attended by Rev. Stanislaus Buteux and Rev. Anthony Parret,﻿lou_s_m_buteux_001,﻿Rev.,﻿Stanislaus Buteux,,,,,,,,1842,﻿,﻿,﻿Vincennes,Vincennes

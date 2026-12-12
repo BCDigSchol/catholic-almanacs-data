@@ -5,8 +5,8 @@
 ﻿bos.ma.0001,﻿cathedral,﻿Cathedral of the Holy Cross,English,,,,,,﻿Boston,﻿Boston,﻿MA,,42.360083,-71.05888,,,,,﻿Rev.,﻿C. Lyonnet,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0001,﻿cathedral,﻿Cathedral of the Holy Cross,English,,,,,,﻿Boston,﻿Boston,﻿MA,,42.360083,-71.05888,,,,,﻿Rev.,﻿C. Lynch,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0001,﻿cathedral,﻿Cathedral of the Holy Cross,English,,,,,,﻿Boston,﻿Boston,﻿MA,,42.360083,-71.05888,,,,,﻿Rev.,﻿J. A. Healey,,﻿Chancellor and Secretary,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0001,﻿chapel,﻿Chapel of the Holy Cross,English,,,,,,﻿Boston,﻿Boston,﻿MA,,42.360083,-71.05888,,,,,﻿Rev.,﻿Charles Lynch,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0001,﻿chapel,﻿Chapel of the Guardian Angels,English,,,,,,﻿Boston,﻿Boston,﻿MA,,42.360083,-71.05888,,,,,﻿Rev.,﻿H. Tucker,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0001_03,﻿chapel,﻿Chapel of the Holy Cross,English,,,,,,﻿Boston,﻿Boston,﻿MA,,42.360083,-71.05888,,,,,﻿Rev.,﻿Charles Lynch,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0024,﻿chapel,﻿Chapel of the Guardian Angels,English,,,,,,﻿Boston,﻿Boston,﻿MA,,42.360083,-71.05888,,,,,﻿Rev.,﻿H. Tucker,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0006,﻿church,﻿Church of St. Vincent de Paul,English,,,,,,﻿Boston,﻿Boston,﻿MA,,42.367662,-71.091123,﻿bos.ma.0001,﻿Cathedral of the Holy Cross,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0004,﻿church,﻿St. James Church,English,,,,,,﻿Boston,﻿Boston,﻿MA,,42.32683,-71.086812,,,,,﻿Very Rev.,﻿John J. Williams,﻿V.G.,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0004,﻿church,﻿St. James Church,English,,,,,,﻿Boston,﻿Boston,﻿MA,,42.32683,-71.086812,,,,,﻿Rev.,﻿John McCarthy,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
@@ -16,32 +16,32 @@
 ﻿bos.ma.0009,﻿chapel,﻿St. Joseph's Chapel,English,,,,,,﻿Boston,﻿Boston,﻿MA,,42.366566,-71.052568,﻿bos.ma.0002,﻿attended from St. Mary's Church,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0003,﻿church,﻿St. Patrick's,English,,,,,,﻿Boston,﻿Boston,﻿MA,,42.360083,-71.05888,,,,﻿tho_lynch_001,﻿Rev.,﻿Thomas Lynch,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0005,﻿church,﻿Holy Trinity,﻿German,,,,,,﻿Boston,﻿Boston,﻿MA,,42.360083,-71.05888,,,,﻿ern_reiter_001,﻿Rev.,﻿Ernst Reiter,﻿S.J.,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0005,﻿church,﻿St. John the Baptist's Church,﻿German,,,,,,﻿Boston,﻿Boston,﻿MA,,42.360083,-71.05888,,,,﻿geo_f_haskins_001,﻿Rev.,﻿George F. Haskins,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0005,﻿church,﻿St. John the Baptist's Church,﻿German,,,,,,﻿Boston,﻿Boston,﻿MA,,42.360083,-71.05888,,,,﻿joh_w_donahue_001,﻿Rev.,﻿John W. Donahue,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0005,﻿church,﻿St. John the Baptist's Church,﻿German,,,,,,﻿Boston,﻿Boston,﻿MA,,42.360083,-71.05888,,,,﻿cha_renoni_001,﻿Rev.,﻿Charles Renoni,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0005,﻿chapel,﻿Chapel of Our Lady Star of the Sea,﻿German,﻿same,,,,,﻿Boston,﻿Boston,﻿MA,,42.360083,-71.05888,,,,﻿geo_f_haskins_001,﻿Rev.,﻿George F. Haskins,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0005,﻿chapel,﻿Chapel of Our Lady Star of the Sea,﻿German,﻿same,,,,,﻿Boston,﻿Boston,﻿MA,,42.360083,-71.05888,,,,﻿joh_w_donahue_001,﻿Rev.,﻿John W. Donahue,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0005,﻿chapel,﻿Chapel of Our Lady Star of the Sea,﻿German,﻿same,,,,,﻿Boston,﻿Boston,﻿MA,,42.360083,-71.05888,,,,﻿cha_renoni_001,﻿Rev.,﻿Charles Renoni,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0005,﻿chapel,﻿Chapel in the College,﻿German,﻿same,,,,,﻿Boston,﻿Boston,﻿MA,,42.360083,-71.05888,,,,﻿joh_mcelroy_003,﻿Rev.,﻿John McElroy,﻿S.J.,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0005,﻿chapel,﻿Chapel in the College,﻿German,﻿same,,,,,﻿Boston,﻿Boston,﻿MA,,42.360083,-71.05888,,,,﻿nic_steinbacher_001,﻿Rev.,﻿Nicholas Steinbacher,﻿S.J.,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0259,﻿church,﻿St. John the Baptist's Church,English,,,,,,﻿Boston,﻿Boston,﻿MA,,,,,,,﻿geo_f_haskins_001,﻿Rev.,﻿George F. Haskins,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0259,﻿church,﻿St. John the Baptist's Church,English,,,,,,﻿Boston,﻿Boston,﻿MA,,,,,,,﻿joh_w_donahue_001,﻿Rev.,﻿John W. Donahue,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0259,﻿church,﻿St. John the Baptist's Church,English,,,,,,﻿Boston,﻿Boston,﻿MA,,,,,,,﻿cha_renoni_001,﻿Rev.,﻿Charles Renoni,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0018,﻿chapel,﻿Chapel of Our Lady Star of the Sea,English,,,,,,﻿Boston,,,,42.380008,-71.025424,,,,﻿geo_f_haskins_001,﻿Rev.,﻿George F. Haskins,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0018,﻿chapel,﻿Chapel of Our Lady Star of the Sea,English,,,,,,﻿Boston,,,,42.380008,-71.025424,,,,﻿joh_w_donahue_001,﻿Rev.,﻿John W. Donahue,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0018,﻿chapel,﻿Chapel of Our Lady Star of the Sea,English,,,,,,﻿Boston,,,,42.380008,-71.025424,,,,﻿cha_renoni_001,﻿Rev.,﻿Charles Renoni,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0198_02,﻿chapel,﻿Chapel in the College,English,,,,,,﻿Boston,,,,42.336818,-71.073175,,,,﻿joh_mcelroy_003,﻿Rev.,﻿John McElroy,﻿S.J.,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0198_02,﻿chapel,﻿Chapel in the College,English,,,,,,﻿Boston,,,,42.336818,-71.073175,,,,﻿nic_steinbacher_001,﻿Rev.,﻿Nicholas Steinbacher,﻿S.J.,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0010,﻿church,﻿SS. Peter and Paul's,English,﻿(S. B.),,,,,﻿Boston,﻿Boston,﻿MA,,42.125295,-71.108017,,,,﻿p_f_lyndon_001,﻿Rev.,﻿P. F. Lyndon,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0010,﻿church,﻿SS. Peter and Paul's,English,﻿(S. B.),,,,,﻿Boston,﻿Boston,﻿MA,,42.125295,-71.108017,,,,﻿joh_flattely_001,﻿Rev.,﻿J. Flattely,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0010,﻿church,﻿SS. Peter and Paul's,English,﻿(S. B.),,,,,﻿Boston,﻿Boston,﻿MA,,42.125295,-71.108017,,,,﻿t_mcnulty_001,﻿Rev.,﻿T. McNulty,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0010,﻿church,﻿Augustine's,English,﻿same,,,,,﻿Boston,﻿Boston,﻿MA,,42.125295,-71.108017,,,,﻿p_f_lyndon_001,﻿Rev.,﻿P. F. Lyndon,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0010,﻿church,﻿Augustine's,English,﻿same,,,,,﻿Boston,﻿Boston,﻿MA,,42.125295,-71.108017,,,,﻿joh_flattely_001,﻿Rev.,﻿J. Flattely,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0010,﻿church,﻿Augustine's,English,﻿same,,,,,﻿Boston,﻿Boston,﻿MA,,42.125295,-71.108017,,,,﻿t_mcnulty_001,﻿Rev.,﻿T. McNulty,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0010,﻿church,﻿Church of Immaculate Conception,English,﻿Building,﻿Stoughton,,,,﻿Stoughton,﻿Boston,﻿MA,,42.125295,-71.108017,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0012,﻿church,﻿Augustine's,English,,,,,,,,,,42.335484,-71.030494,,,,﻿p_f_lyndon_001,﻿Rev.,﻿P. F. Lyndon,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0012,﻿church,﻿Augustine's,English,,,,,,,,,,42.335484,-71.030494,,,,﻿joh_flattely_001,﻿Rev.,﻿J. Flattely,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0012,﻿church,﻿Augustine's,English,,,,,,,,,,42.335484,-71.030494,,,,﻿t_mcnulty_001,﻿Rev.,﻿T. McNulty,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0167,﻿church,﻿Church of Immaculate Conception,English,﻿Building,﻿Stoughton,,,,﻿Stoughton,,﻿MA,,42.125477,-71.108525,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0054,﻿station,[Unnamed Institution],English,,,,,,﻿Canton,,﻿MA,,42.1578,-71.1456,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0235,﻿station,[Unnamed Institution],English,,,,,,﻿Milton,,﻿MA,,42.275011,-71.067846,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0245,﻿station,[Unnamed Institution],English,,,,,,﻿Dorchester,,﻿MA,,42.3081,-71.062,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0013,﻿church,﻿Church of the Holy Redeemer,English,﻿(E. B.),,,,,﻿Boston,﻿Boston,﻿MA,,42.371487,-71.040336,,,,﻿jam_fitton_001,﻿Rev.,﻿J. Fitton,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0013,﻿church,﻿Church of the Holy Redeemer,English,﻿(E. B.),,,,,﻿Boston,﻿Boston,﻿MA,,42.371487,-71.040336,,,,,﻿Rev.,﻿P. Healy,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0013,﻿church,﻿St. Nicholas,English,﻿(E. B.),,,,,﻿Boston,﻿Boston,﻿MA,,42.371487,-71.040336,,,,﻿jam_fitton_001,﻿Rev.,﻿J. Fitton,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0013,﻿church,﻿St. Nicholas,English,﻿(E. B.),,,,,﻿Boston,﻿Boston,﻿MA,,42.371487,-71.040336,,,,,﻿Rev.,﻿P. Healy,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0263,﻿church,﻿St. Nicholas,English,,,,,,,,,,,,,,,﻿jam_fitton_001,﻿Rev.,﻿J. Fitton,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0263,﻿church,﻿St. Nicholas,English,,,,,,,,,,,,,,,,﻿Rev.,﻿P. Healy,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0058,﻿church,﻿St. Rose,English,﻿new church building,,,,,﻿Chelsea,﻿Chelsea,﻿MA,,42.394432,-71.031958,,,,﻿pat_strain_001,﻿Rev.,﻿Patrick Strain,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0113,﻿church,[Unnamed Institution],English,﻿church destroyed by fire,,,,,﻿Lynn,﻿Lynn,﻿MA,,42.462989,-70.950702,﻿bos.ma.0058,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0125,﻿church,[Unnamed Institution],English,,,,,,﻿Nahant,,,,42.426563,-70.922279,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0125,﻿church,[Unnamed Institution],English,,,,,,﻿Saugus,,,,42.426563,-70.922279,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0125,﻿church,[Unnamed Institution],English,,,,,,﻿Nahant,﻿Nahant,﻿MA,,42.426563,-70.922279,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0155,﻿church,[Unnamed Institution],English,,,,,,﻿Saugus,﻿Saugus,﻿MA,,42.465142,-71.011047,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0152,﻿church,﻿Immaculate Conception,English,﻿Marblehead belongs to Salem,,,,,﻿Salem,﻿Salem,﻿MA,,42.519747,-70.895463,,,,﻿tho_h_shahan_001,﻿Rev.,﻿Thomas H. Shahan,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0152,﻿church,﻿Immaculate Conception,English,﻿Marblehead belongs to Salem,,,,,﻿Salem,﻿Salem,﻿MA,,42.519747,-70.895463,,,,﻿mic_hartney_001,﻿Rev.,﻿Michael Hartney,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0152,﻿church,﻿Immaculate Conception,English,﻿Marblehead belongs to Salem,,,,,﻿Salem,﻿Salem,﻿MA,,42.519747,-70.895463,,,,,﻿Rev.,﻿Victor Clerouin,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
@@ -54,21 +54,21 @@
 ﻿bos.ma.0102,﻿church,﻿St. Mary's,English,,,,,,﻿Lawrence,﻿Lawrence,﻿MA,,42.707035,-71.163114,,,,﻿jam_odonnell_001,﻿Rev.,﻿James O'Donnell,﻿O.S.A.,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0031,﻿church,﻿St. Augustine's,English,,,,,,﻿S. Andover,﻿Andover,﻿MA,,42.653327,-71.140937,﻿bos.ma.0102,﻿Attended from St. Mary's Lawrence,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0055,﻿church,﻿St. Mary's,English,,,,,,﻿Charlestown,﻿Charlestown,﻿MA,,42.373967,-71.061543,,,,﻿geo_a_hamilton_002,﻿Rev.,﻿George A. Hamilton,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0055,﻿station,﻿St. Mary's,English,,,,,,﻿W. Cambridge,﻿Charlestown,﻿MA,,42.373967,-71.061543,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0055,﻿station,﻿St. Mary's,English,,,,,,﻿Lexington,﻿Charlestown,﻿MA,,42.373967,-71.061543,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0264,﻿station,[Unnamed Institution],English,,,,,,﻿W. Cambridge,,,,,,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0107,﻿station,[Unnamed Institution],English,,,,,,﻿Lexington,,,,42.427318,-71.203666,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0052,﻿church,﻿St. John's,English,,,,,,﻿East Cambridge,﻿Cambridge,﻿MA,,42.368604,-71.077394,,,,﻿fra_x_branagan_001,﻿Rev.,﻿Francis X. Branagan,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0190,﻿church,﻿St. Charles Borromeo,English,,,,,,﻿Woburn,﻿Woburn,﻿MA,,42.476601,-71.150981,,,,﻿fra_x_branagan_001,﻿Rev.,﻿Francis X. Branagan,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0190,﻿church,﻿St. Charles Borromeo,English,﻿church lot bought,﻿Cambridgeport,,,,﻿Woburn,﻿Woburn,﻿MA,,42.476601,-71.150981,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0053,﻿church,[Unnamed Institution],English,﻿church lot bought,﻿Cambridgeport,,,,,,,,42.371418,-71.101989,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0114,﻿church,﻿Immaculate Conception,English,,,,,,﻿Malden,﻿Malden,﻿MA,,42.424765,-71.087473,,,,,﻿Rev.,﻿John Ryan,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0148,﻿church,﻿St. Mary's,English,,,,,,﻿South Reading,,,,42.50148,-71.075811,,,,,﻿Rev.,﻿John Ryan,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0148,﻿station,﻿St. Mary's,English,,,,,,﻿Medford,,,,42.50148,-71.075811,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0148,﻿station,﻿St. Mary's,English,,,,,,﻿Stoneham,,,,42.50148,-71.075811,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0118,﻿station,[Unnamed Institution],English,,,,,,﻿Medford,,,,42.41843,-71.106164,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0165,﻿station,[Unnamed Institution],English,,,,,,﻿Stoneham,,,,42.482806,-71.098689,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0183,﻿church,﻿St. Patrick's,English,,,,,,﻿Watertown,﻿Watertown,﻿MA,,42.367814,-71.189339,,,,,﻿Rev.,﻿Bernard Flood,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0179,﻿church,﻿St. Mary's,English,﻿new church,,,,,﻿Waltham,﻿Waltham,﻿MA,,42.379421,-71.237851,,,,,﻿Rev.,﻿Patrick Flood,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0109,﻿church,﻿St. Patrick's,English,,,,,,﻿Lowell,﻿Lowell,﻿MA,,42.645245,-71.317762,,,,,﻿Rev.,﻿John O'Brien,,,,,,,,1860,,,,,,,,﻿joh_obrien_001,﻿Rev.,﻿John O'Brien,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0109,﻿church,﻿St. Patrick's,English,,,,,,﻿Lowell,﻿Lowell,﻿MA,,42.645245,-71.317762,,,,,﻿Rev. Mr.,﻿O'Connor,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0108,﻿church,﻿St. Peter's,English,,,,,,﻿Lowell,﻿Lowell,﻿MA,,42.633425,-71.316172,,,,,﻿Rev.,﻿Peter Crudden,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0108,﻿church,﻿St. Mary's,English,,,,,,﻿Lowell,﻿Lowell,﻿MA,,42.633425,-71.316172,,,,,﻿Rev.,﻿James T. McDermott,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0110,﻿church,﻿St. Mary's,English,,,,,,﻿Lowell,﻿Lowell,﻿MA,,42.633425,-71.316172,,,,,﻿Rev.,﻿James T. McDermott,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0191,﻿church,﻿St. John's,English,,,,,,﻿Worcester,﻿Worcester,﻿MA,,42.244161,-71.829837,,,,,﻿Rev.,﻿John Boyce,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0191,﻿church,﻿St. John's,English,,,,,,﻿Worcester,﻿Worcester,﻿MA,,42.244161,-71.829837,,,,,﻿Rev.,﻿Patrick T. O'Reilly,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0192,﻿church,﻿St. Ann's,English,,,,,,﻿Worcester,﻿Worcester,﻿MA,,42.157506,-71.882202,,,,,﻿Rev.,﻿John J. Power,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
@@ -81,13 +81,13 @@
 ﻿bos.ma.0095,﻿church,﻿St. Malachy's,English,,,,,,﻿Hopkinton,﻿Hopkinton,﻿MA,,42.228695,-71.522565,﻿bos.ma.0122,,,﻿pat_cuddihy_001,﻿Rev.,﻿Patrick Cuddihy,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0168,﻿church,﻿St. George's,English,,,,,,﻿Saxonville,﻿Framingham,﻿MA,,42.326484,-71.399505,,,,﻿joh_walsh_002,﻿Rev.,﻿John Walsh,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0117,﻿church,﻿Immac. Conception,English,,,,,,﻿Marlboro,﻿Marlboro,﻿MA,,42.347628,-71.549974,﻿bos.ma.0168,,,﻿joh_walsh_002,﻿Rev.,﻿John Walsh,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0117,﻿church,﻿Immac. Conception,English,,﻿Farmingham,,,,﻿Marlboro,﻿Marlboro,﻿MA,,42.347628,-71.549974,,,,﻿joh_walsh_002,﻿Rev.,﻿John Walsh,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0251,﻿church,[Unnamed Institution],English,,,,,,﻿Farmingham,,,,,,,,,﻿joh_walsh_002,﻿Rev.,﻿John Walsh,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0043,﻿church,﻿St. Paul's,English,,,,,,﻿Blackstone,﻿Blackstone,﻿MA,,42.014854,-71.538262,,,,﻿edw_j_sheridan_001,﻿Rev.,﻿Edward J. Sheridan,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0175,﻿church,﻿St. Mary's,English,,,,,,﻿Uxbridge,﻿Uxbridge,﻿MA,,42.077999,-71.625014,﻿bos.ma.0043,,,﻿edw_j_sheridan_001,﻿Rev.,﻿Edward J. Sheridan,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0123,﻿church,﻿St. Bridget's,English,,,,,,﻿Milbury,﻿Millbury,﻿MA,,42.192072,-71.761522,﻿bos.ma.0192,"﻿Attended from St. Ann's, Worcester",,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0081,﻿church,[Unnamed Institution],English,﻿church not yet dedicated,,,,,﻿Grafton,﻿Grafton,﻿MA,,42.204838,-71.688938,﻿bos.ma.0192,"﻿Attended from St. Ann's, Worcester",,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0081,﻿church,[Unnamed Institution],English,﻿church not yet dedicated,﻿Westboro,,,,﻿Westboro,﻿Grafton,﻿MA,,42.204838,-71.688938,,﻿Attended from Blackstone,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0081,﻿church,[Unnamed Institution],English,﻿church not yet dedicated,﻿East Douglas,,,,﻿East Douglas,﻿Grafton,﻿MA,,42.204838,-71.688938,﻿bos.ma.0194,"﻿Attended from St. Ann's, Worcester",,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0185,﻿church,[Unnamed Institution],English,,,,,,﻿Westboro,,,,42.269182,-71.618462,,﻿Attended from Blackstone,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0070,﻿church,[Unnamed Institution],English,,﻿East Douglas,,,,﻿East Douglas,,,,42.054345,-71.739379,﻿bos.ma.0194,"﻿Attended from St. Ann's, Worcester",,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0104,﻿church,﻿St. Polycarp's,English,,,,,,﻿Leicester,﻿Leicester,﻿MA,,42.245926,-71.908684,﻿bos.ma.0197,﻿Attended from the College of the Holy Cross,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0162,﻿church,﻿St. Mary's,English,,,,,,﻿Spencer,﻿Spencer,﻿MA,,42.243968,-71.992287,﻿bos.ma.0197,﻿Attended from the College of the Holy Cross,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0184,﻿church,﻿St. Louis,English,,,,,,﻿Webster,﻿Webster,﻿MA,,42.049282,-71.87792,,,,﻿jam_quan_001,﻿Rev.,﻿James Quan,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
@@ -95,29 +95,29 @@
 ﻿bos.ma.0039,﻿church,﻿St. Joseph's,English,,,,,,﻿Barre,﻿Barre,﻿MA,,42.42139,-72.104682,,,,﻿jam_quan_001,﻿Rev.,﻿James Quan,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0161,﻿church,﻿St. Peter's,English,,,,,,﻿Southbridge,﻿Southbridge,﻿MA,,42.075107,-72.03339,,,,﻿jam_quan_001,﻿Rev.,﻿James Quan,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0049,﻿church,[Unnamed Institution],English,﻿church lot bought,,,,,﻿N. Brookfield,﻿North Brookfield,﻿MA,﻿MA,42.266667,-72.083333,,,,﻿jam_quan_001,﻿Rev.,﻿James Quan,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0049,﻿station,[Unnamed Institution],English,﻿church lot bought,,,,,﻿W. Brookfield,﻿North Brookfield,﻿MA,,42.266667,-72.083333,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0049,﻿station,[Unnamed Institution],English,﻿church lot bought,,,,,﻿S. Brookfield,﻿North Brookfield,﻿MA,,42.266667,-72.083333,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0254,﻿station,[Unnamed Institution],English,,,,,,﻿W. Brookfield,,﻿MA,,,,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0255,﻿station,[Unnamed Institution],English,,,,,,﻿S. Brookfield,,﻿MA,,,,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0182,﻿station,[Unnamed Institution],English,,,,,,﻿Warren,,﻿MA,,42.212542,-72.191185,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0045,﻿station,[Unnamed Institution],English,,,,,,﻿N. Braintree,,﻿MA,,42.207902,-71.004001,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0045,﻿station,[Unnamed Institution],English,,,,,,﻿N. Oxford,,﻿MA,,42.207902,-71.004001,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0045,﻿station,[Unnamed Institution],English,,,,,,﻿Tuftsville,,﻿MA,,42.207902,-71.004001,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0045,﻿church,﻿St. Joseph's,English,,,,,,﻿Roxbury,﻿Boston,﻿MA,,42.207902,-71.004001,,,,﻿pat_obeirne_001,﻿Rev.,﻿Patrick O'Beirne,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0137,﻿station,[Unnamed Institution],English,,,,,,﻿N. Oxford,﻿Oxford,﻿MA,,42.118686,-71.864123,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0256,﻿station,[Unnamed Institution],English,,,,,,﻿Tuftsville,,﻿MA,,,,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0265,﻿church,﻿St. Joseph's,English,,,,,,﻿Roxbury,﻿Boston,﻿MA,,,,,,,﻿pat_obeirne_001,﻿Rev.,﻿Patrick O'Beirne,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0066,﻿church,﻿St. Mary's,English,﻿destroyed by fire,,,,,﻿Dedham,﻿Dedham,﻿MA,,42.2485,-71.1772,,,,﻿pat_obeirne_001,﻿Rev.,﻿Patrick O'Beirne,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0050,﻿church,﻿Church of the Assumption,English,,,,,,﻿Brookline,﻿Brookline,﻿MA,,42.331764,-71.121163,,,,﻿jos_m_finotti_001,﻿Rev.,﻿Joseph M. Finotti,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0048,﻿church,﻿St. Columbia,English,,,,,,﻿Brighton,﻿Brighton,﻿MA,,42.348914,-71.160492,,,,﻿jos_m_finotti_001,﻿Rev.,﻿Joseph M. Finotti,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0048,﻿chapel,﻿Chapel of Our Lady of Refuge,English,,﻿Provincetown,,,,﻿Brighton,﻿Brighton,﻿MA,,42.348914,-71.160492,,,,﻿jos_m_finotti_001,﻿Rev.,﻿Joseph M. Finotti,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0144,﻿chapel,﻿Chapel of Our Lady of Refuge,English,,﻿Provincetown,,,,,,,,42.054714,-70.184601,,,,﻿jos_m_finotti_001,﻿Rev.,﻿Joseph M. Finotti,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0147,﻿church,﻿St. Mary's,English,,,,,,﻿Randolph,﻿Randolph,﻿MA,,42.168711,-71.032548,,,,﻿a_l_roche_001,﻿Rev.,﻿A. L. Roche,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0147,﻿church,﻿St. Mary's,English,,,,,,﻿Randolph,﻿Randolph,﻿MA,,42.168711,-71.032548,,,,﻿tho_osullivan_001,﻿Rev.,﻿Thomas O'Sullivan,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0146,﻿church,﻿St. Mary's,English,,,,,,﻿Quincy,﻿Quincy,﻿MA,,42.246294,-71.028784,,,,﻿a_l_roche_001,﻿Rev.,﻿A. L. Roche,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0146,﻿church,﻿St. Mary's,English,,,,,,﻿Quincy,﻿Quincy,﻿MA,,42.246294,-71.028784,,,,﻿tho_osullivan_001,﻿Rev.,﻿Thomas O'Sullivan,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0145,﻿church,﻿St. John's,English,,,,,,﻿Quincy,﻿Quincy,﻿MA,,42.244293,-71.001448,,,,﻿a_l_roche_001,﻿Rev.,﻿A. L. Roche,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0145,﻿station,﻿St. John's,English,,,,,,﻿Stoughton,﻿Quincy,﻿MA,,42.244293,-71.001448,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0145,﻿station,﻿St. John's,English,,,,,,﻿Cohasset,﻿Quincy,﻿MA,,42.244293,-71.001448,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0145,﻿station,﻿St. John's,English,,,,,,﻿Abington,﻿Quincy,﻿MA,,42.244293,-71.001448,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0145,﻿station,﻿St. John's,English,,,,,,﻿Weymouth,﻿Quincy,﻿MA,,42.244293,-71.001448,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0145,﻿station,﻿St. John's,English,﻿(church building),,,,,﻿Hingham,﻿Quincy,﻿MA,,42.244293,-71.001448,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0167,﻿station,[Unnamed Institution],English,﻿Building,﻿Stoughton,,,,﻿Stoughton,,﻿MA,,42.125477,-71.108525,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0062,﻿station,[Unnamed Institution],English,,,,,,﻿Cohasset,,,,42.241767,-70.803654,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0027,﻿station,[Unnamed Institution],English,,,,,,﻿Abington,,,,42.116312,-70.937129,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0187,﻿station,[Unnamed Institution],English,,,,,,﻿Weymouth,,,,42.218072,-70.941036,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0088,﻿station,[Unnamed Institution],English,﻿(church building),,,,,﻿Hingham,,,,42.231449,-70.885912,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0170,﻿church,﻿St. Mary's,English,,,,,,﻿Taunton,﻿Taunton,﻿MA,,41.906969,-71.09265,,,,﻿dan_hearne_001,﻿Rev.,﻿Daniel Hearne,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0170,﻿station,﻿St. Mary's,English,,,,,,﻿Squawbetty,﻿Taunton,﻿MA,,41.906969,-71.09265,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0169,﻿station,[Unnamed Institution],English,,,,,,﻿Squawbetty,﻿Raynham,,,41.948708,-71.073116,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0135,﻿station,[Unnamed Institution],English,,,,,,﻿Norton,﻿Norton,﻿MA,﻿MA,41.96677,-71.186996,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0121,﻿station,[Unnamed Institution],English,,,,,,﻿Middleboro',﻿Middleborogh,﻿MA,﻿MA,41.892994,-70.910771,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0069,﻿station,[Unnamed Institution],English,,,,,,﻿Dighton,﻿Dighton,﻿MA,﻿MA,41.843859,-71.156734,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
@@ -125,41 +125,41 @@
 ﻿bos.ma.0074,﻿church,﻿St. Mary's,English,,,,,,﻿Fall River,﻿Fall River,﻿MA,﻿MA,41.698991,-71.157545,,,,﻿edw_murphy_001,﻿Rev.,﻿Edward Murphy,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0129,﻿church,﻿St. Mary's,English,,,,,,﻿New Bedford,﻿New Bedford,﻿MA,﻿MA,41.636215,-70.934205,,,,﻿jos_p_tallon_001,﻿Rev.,﻿Joseph P. Tallon,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0126,﻿church,[Unnamed Institution],English,﻿church not dedicated,,,,,﻿Nantucket,﻿Nantucket,﻿MA,﻿MA,41.28394,-70.099989,﻿bos.ma.0129,﻿Attended from New Bedford,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0126,﻿station,[Unnamed Institution],English,﻿church not dedicated,﻿Martha's Vineyard,,,,﻿Nantucket,﻿Nantucket,﻿MA,,41.28394,-70.099989,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0173,﻿station,[Unnamed Institution],English,,﻿Martha's Vineyard,,,,,,,,41.455641,-70.60056,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0154,﻿church,﻿St. Peter's,English,,,,,,﻿Sandwich,﻿Sandwich,﻿MA,,41.750158,-70.508535,,,,﻿wil_moran_001,﻿Rev.,﻿Wm. Moran,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0154,﻿station,﻿St. Peter's,English,,﻿other stations on Cape Cod,,,,﻿Wareham,﻿Sandwich,﻿MA,,41.750158,-70.508535,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0154,﻿station,﻿St. Peter's,English,,﻿other stations on Cape Cod,,,,﻿Plymouth,﻿Sandwich,﻿MA,,41.750158,-70.508535,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0181,﻿station,[Unnamed Institution],English,,﻿other stations on Cape Cod,,,,﻿Wareham,,,,41.757061,-70.716833,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0143,﻿station,[Unnamed Institution],English,,﻿other stations on Cape Cod,,,,﻿Plymouth,,,,41.958446,-70.667262,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0046,﻿church,﻿St. Patrick's,English,,,,,,﻿N. Bridgewater,﻿North Bridgewater,﻿MA,,41.990352,-70.975054,,,,﻿tho_r_mcnulty_001,﻿Rev.,﻿Thomas McNulty,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0046,﻿church,﻿Immaculate Conception,English,,,,,,﻿Easton,﻿North Bridgewater,﻿MA,,41.990352,-70.975054,,,,﻿tho_r_mcnulty_001,﻿Rev.,﻿Thomas McNulty,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0071,﻿church,﻿Immaculate Conception,English,,,,,,﻿Easton,,,,42.024544,-71.128659,,,,﻿tho_r_mcnulty_001,﻿Rev.,﻿Thomas McNulty,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0047,﻿church,﻿St. Thomas Aquinas,English,,,,,,﻿S. Bridgewater,﻿South Bridgewater,﻿MA,,41.997624,-70.988202,,,,﻿tho_r_mcnulty_001,﻿Rev.,﻿Thomas McNulty,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0047,﻿station,﻿St. Thomas Aquinas,English,,﻿Foxboro',,,,﻿S. Bridgewater,﻿South Bridgewater,﻿MA,,41.997624,-70.988202,,﻿Attended by Rev. Michael X. Carroll,,,﻿Rev.,﻿Michael X. Carroll,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0047,﻿station,﻿St. Thomas Aquinas,English,,﻿Mansfield,,,,﻿S. Bridgewater,﻿South Bridgewater,﻿MA,,41.997624,-70.988202,,﻿Attended by Rev. Michael X. Carroll,,,﻿Rev.,﻿Michael X. Carroll,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0076,﻿station,[Unnamed Institution],English,,﻿Foxboro',,,,,,,,42.060746,-71.248171,,﻿Attended by Rev. Michael X. Carroll,,,﻿Rev.,﻿Michael X. Carroll,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0115,﻿station,[Unnamed Institution],English,,﻿Mansfield,,,,﻿Mansfield,﻿Mansfield,﻿MA,,42.033457,-71.219058,,﻿Attended by Rev. Michael X. Carroll,,,﻿Rev.,﻿Michael X. Carroll,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0060,﻿church,﻿Church of the Holy Name of Jesus,English,,,,,,﻿Chicopee,﻿Chicopee,﻿MA,,42.14642,-72.605581,,,,﻿wil_a_blenkinsop_001,﻿Rev.,﻿W. A. Blenkinsop,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0060,﻿church,﻿St. Matthew's,English,,,,,,﻿Chicopee,﻿Chicopee,﻿MA,,42.14642,-72.605581,,,,﻿wil_a_blenkinsop_001,﻿Rev.,﻿W. A. Blenkinsop,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0098,﻿church,﻿St. Matthew's,English,,,,,,﻿Chicopee,﻿Springfield,﻿MA,,42.138486,-72.60136,,,,﻿wil_a_blenkinsop_001,﻿Rev.,﻿W. A. Blenkinsop,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0180,﻿church,﻿St. William's,English,,,,,,﻿Ware,﻿Ware,﻿MA,,42.259846,-72.239857,,,,﻿wil_a_blenkinsop_001,﻿Rev.,﻿W. A. Blenkinsop,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0174,﻿church,﻿St. Ann's,English,,,,,,﻿Thorndyke,,﻿MA,,42.15841,-72.328687,,,,﻿wil_a_blenkinsop_001,﻿Rev.,﻿W. A. Blenkinsop,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0174,﻿station,﻿St. Ann's,English,,﻿Palmer,,,,﻿Thorndyke,,﻿MA,,42.15841,-72.328687,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0174,﻿station,﻿St. Ann's,English,,﻿Duckville,,,,﻿Thorndyke,,﻿MA,,42.15841,-72.328687,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0174,﻿station,﻿St. Ann's,English,,﻿Three Rivers,,,,﻿Thorndyke,,﻿MA,,42.15841,-72.328687,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0138,﻿station,[Unnamed Institution],English,,,,,,﻿Palmer,,,,42.15841,-72.328687,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0257,﻿station,[Unnamed Institution],English,,,,,,﻿Duckville,,,,,,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0258,﻿station,[Unnamed Institution],English,,,,,,﻿Three Rivers,,,,,,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0163,﻿church,﻿St. Benedict's,English,,,,,,﻿Springfield,﻿Springfield,﻿MA,,42.094454,-72.538942,,,,﻿mic_p_galligher_001,﻿Rev.,﻿Michael P. Gallagher,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0186,﻿church,﻿St. Mary's,English,,,,,,﻿Westfield,﻿Westfield,﻿MA,,42.12459,-72.746277,,,,﻿mic_p_galligher_001,﻿Rev.,﻿Michael P. Gallagher,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0092,﻿church,﻿St. Jerome's,English,,,,,,﻿Holyoke,﻿Holyoke,﻿MA,,42.209661,-72.608279,,,,﻿jam_f_sullivan_001,﻿Rev.,﻿James F. Sullivan,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0134,﻿church,﻿St. Mary's,English,,,,,,﻿Northampton,﻿Northampton,﻿MA,,42.337336,-72.652197,﻿bos.ma.0092,,,﻿jam_f_sullivan_001,﻿Rev.,﻿James F. Sullivan,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0134,﻿station,﻿St. Mary's,English,,﻿Greenfield,,,,﻿Northampton,﻿Northampton,﻿MA,,42.337336,-72.652197,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0134,﻿station,﻿St. Mary's,English,,﻿Amherst,,,,﻿Northampton,﻿Northampton,﻿MA,,42.337336,-72.652197,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0083,﻿station,[Unnamed Institution],English,,,,,,﻿Greenfield,,,,42.587915,-72.59941,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0034,﻿station,[Unnamed Institution],English,,,,,,﻿Amherst,,,,42.373222,-72.519854,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0141,﻿church,﻿St. Joseph's,English,,,,,,﻿Pittsfield,﻿Pittsfield,﻿MA,,42.454516,-73.250876,,,,﻿edw_purcell_001,﻿Rev.,﻿Edward Purcell,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0237,﻿church,﻿St. Francis,English,,,,,,﻿North-Adams,,﻿MA,,42.700384,-73.108262,,,,﻿edw_purcell_001,﻿Rev.,﻿Edward Purcell,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0103,﻿church,﻿St. Mary's,English,,,,,,﻿North Lee,﻿Lee,﻿MA,,42.307456,-73.24322,,,,﻿pet_egan_001,﻿Rev.,﻿Peter Egan,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0103,﻿station,﻿St. Mary's,English,,﻿North Becket,,,,﻿North Lee,﻿Lee,﻿MA,,42.307456,-73.24322,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0103,﻿station,﻿St. Mary's,English,,﻿Stockbridge,,,,﻿North Lee,﻿Lee,﻿MA,,42.307456,-73.24322,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0040,﻿station,[Unnamed Institution],English,,,,,,﻿North Becket,,,,42.33199,-73.082937,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0164,﻿station,[Unnamed Institution],English,,,,,,﻿Stockbridge,,,,42.287587,-73.320386,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0197,﻿college,﻿College of the Holy Cross,English,,,,,,﻿Worcester,﻿Worcester,﻿MA,,42.239239,-71.807961,,,,,﻿Rev.,﻿A. F. Ciampi,﻿S.J.,﻿President,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
 ﻿bos.ma.0197,﻿college,﻿College of the Holy Cross,English,,,,,,﻿Worcester,﻿Worcester,﻿MA,,42.239239,-71.807961,,,,,﻿Rev.,﻿Jas. Tehan,﻿S.J.,﻿Vice President,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0197,"﻿academy, free school",﻿Academy and Free School of Sisters of Notre Dame,English,,,,,,﻿Roxbury,﻿Worcester,﻿MA,,42.239239,-71.807961,,,,,,,,,,﻿student,﻿30 boarders,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0197,﻿school,﻿St. Mary's School,English,﻿Under the care of the Sisters of Notre Dame,,,,,﻿Boston,﻿Boston,﻿MA,,42.239239,-71.807961,,,,,,,,,,﻿student,﻿500 Pupils,﻿Sisters of Notre Dame,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0197,﻿school,﻿Academy and Free School,English,﻿Under the care of the Sisters of Notre Dame,,,,,﻿Lowell,﻿Boston,﻿MA,,42.239239,-71.807961,,,,,,,,,,﻿student,﻿300 Pupils,﻿Sisters of Notre Dame,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0197,﻿school,﻿Free School,English,﻿Under the care of the Sisters of Notre Dame,,,,,﻿Lawrence,﻿Boston,﻿MA,,42.239239,-71.807961,,,,,,,,,,﻿student,﻿300 Pupils,﻿Sisters of Notre Dame,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0197,﻿school,﻿Free School,English,﻿Under the care of the Sisters of Notre Dame,,,,,﻿E. Boston,﻿Boston,﻿MA,,42.239239,-71.807961,,,,,,,,,,﻿student,﻿450 Pupils,﻿Sisters of Notre Dame,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0197,﻿female orphan asylum,﻿Female Orphan Asylum,English,﻿Under the care of the Sisters of Notre Dame,,,,,﻿Boston,﻿Boston,﻿MA,,42.239239,-71.807961,,,,,﻿Sister,﻿Ann Alexis Shorb,,﻿Sister-servant,,﻿child,﻿200 orphan girls,﻿Sisters of Notre Dame,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0197,﻿female orphan asylum,﻿Female Orphan Asylum,English,﻿Under the care of the Sisters of Notre Dame,,,,,﻿Boston,﻿Boston,﻿MA,,42.239239,-71.807961,,,,,,,,,,﻿religious,﻿11 Sisters of Charity,﻿Sisters of Notre Dame,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0197,﻿female orphan asylum,﻿House of Angel Guardian,English,﻿Under the care of the Sisters of Notre Dame,,,,,﻿Boston,﻿Boston,﻿MA,,42.239239,-71.807961,,,,,﻿Rev.,﻿George F. Haskins,,,,﻿child,﻿140 boys,﻿Sisters of Notre Dame,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
-﻿bos.ma.0197,﻿college,﻿Boston College,English,﻿nearly completed,,,,,﻿Boston,﻿Boston,﻿MA,,42.239239,-71.807961,,,,,,,,,,﻿child,﻿140 boys,﻿Sisters of Notre Dame,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0265_02,"﻿academy, free school",﻿Academy and Free School of Sisters of Notre Dame,English,,,,,,﻿Roxbury,,﻿MA,,,,,,,,,,,,,﻿student,﻿30 boarders,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0002_02,﻿school,﻿St. Mary's School,English,﻿Under the care of the Sisters of Notre Dame,,,,,﻿Boston,﻿Boston,﻿MA,,42.365307,-71.057407,,,,,,,,,,﻿student,﻿500 Pupils,﻿Sisters of Notre Dame,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0201,﻿school,﻿Academy and Free School,English,,,,,,﻿Lowell,,﻿MA,,42.633425,-71.316172,,,,,,,,,,﻿student,﻿300 Pupils,﻿Sisters of Notre Dame,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0102_02,﻿school,﻿Free School,English,,,,,,﻿Lawrence,,﻿MA,,42.707035,-71.163114,,,,,,,,,,,,﻿Sisters of Notre Dame,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0227,﻿school,﻿Free School,English,,,,,,﻿E. Boston,,﻿MA,,42.380008,-71.025424,,,,,,,,,,﻿student,﻿450 Pupils,﻿Sisters of Notre Dame,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0211,﻿female orphan asylum,﻿Female Orphan Asylum,English,,,,,,﻿Boston,﻿Boston,﻿MA,,42.33834,-71.081867,,,,,﻿Sister,﻿Ann Alexis Shorb,,﻿Sister-servant,,﻿child,﻿200 orphan girls,﻿Sisters of Notre Dame,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0211,﻿female orphan asylum,﻿Female Orphan Asylum,English,,,,,,﻿Boston,﻿Boston,﻿MA,,42.33834,-71.081867,,,,,,,,,,﻿religious,﻿11 Sisters of Charity,﻿Sisters of Notre Dame,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0212,﻿house,﻿House of Angel Guardian,English,,,,,,﻿Boston,﻿Boston,﻿MA,,42.360083,-71.05888,,,,,﻿Rev.,﻿George F. Haskins,,,,﻿child,﻿140 boys,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston
+﻿bos.ma.0198,﻿college,﻿Boston College,English,﻿nearly completed,,,,,,,,,42.336818,-71.073175,,,,,,,,,,,,,,1860,,,,,,,,,,,﻿,﻿,﻿Boston,Boston

@@ -114,8 +114,8 @@
 ﻿chi.il.0069,﻿station,[Unnamed Institution],English,,,,,,﻿Lacon,,﻿IL,,,,﻿chi.il.9010,﻿visited from Lasalle,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
 ﻿alt.il.0091,﻿station,[Unnamed Institution],English,,,,﻿Monroe County,﻿St. Clair County,﻿Prairie Du Long Township,﻿Prairie Du Long Township,﻿IL,﻿IL,38.351944,-89.981389,,,,﻿amb_heim_901,﻿Rev.,﻿A. Heim,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
 ﻿alt.il.0053,﻿station,[Unnamed Institution],English,,﻿James' Mills,,﻿Monroe County,,,,﻿IL,﻿IL,38.286709,-90.34952,,,﻿visited by Rev. A. Heim,﻿amb_heim_901,﻿Rev.,﻿A. Heim,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
-﻿alt.il.0010,﻿station,[Unnamed Institution],English,,,,﻿St. Clair's County,,﻿Belleville,,﻿IL,,,,,,﻿visited by Rev. A. Heim,﻿amb_heim_901,﻿Rev.,﻿A. Heim,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
-﻿alt.il.0010,﻿station,[Unnamed Institution],English,,﻿New Design,,﻿St. Clair's County,,﻿Belleville,,﻿IL,,,,,,﻿visited by Rev. A. Heim,﻿amb_heim_901,﻿Rev.,﻿A. Heim,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
+﻿alt.il.0010,﻿station,[Unnamed Institution],English,,,,﻿St. Clair's County,,﻿Belleville,,﻿IL,,38.5267,-89.9855,,,﻿visited by Rev. A. Heim,﻿amb_heim_901,﻿Rev.,﻿A. Heim,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
+﻿alt.il.0010,﻿station,[Unnamed Institution],English,,﻿New Design,,﻿St. Clair's County,,﻿Belleville,,﻿IL,,38.5267,-89.9855,,,﻿visited by Rev. A. Heim,﻿amb_heim_901,﻿Rev.,﻿A. Heim,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
 ﻿alt.il.0092,﻿church,﻿St. Joseph,English,,,,﻿Randolph County,﻿Randolph County,﻿Prairie du Rocher,﻿Prairie du Rocher,﻿IL,﻿IL,38.079235,-90.093336,,,,﻿vit_van-cloostere_901,﻿Rev.,﻿Vitalis Van Cloostere,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
 ﻿alt.il.0083,﻿church,﻿St. Patrick's,English,,﻿O'Hara's Settlement,,﻿Randolph County,﻿Randolph County,,﻿Ruma,﻿IL,﻿IL,38.129478,-90.008774,,,﻿visited by Rev. Vitalis Van Cloostere,﻿vit_van-cloostere_901,﻿Rev.,﻿Vitalis Van Cloostere,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
 ﻿alt.il.9017,﻿church,﻿St. Hilary,English,,,,﻿Adams County,,﻿Quincy,,﻿IL,,,,,,,﻿hil_tucker_001,﻿Rev.,﻿H. Tucker,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
@@ -124,8 +124,8 @@
 ﻿alt.il.9000,﻿station,﻿St. John the Baptist,English,,,,﻿Sangamon County,,﻿Springfield,,﻿IL,,,,,,,﻿m_cercos_901,﻿Rev.,﻿M. Cercos,﻿C.M.,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
 ﻿chi.il.9019,﻿station,[Unnamed Institution],English,,,,,,﻿Postville,,﻿IL,,,,﻿alt.il.9000,﻿visited from Springfield,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
 ﻿alt.il.0126,﻿station,[Unnamed Institution],English,,,,,,﻿Taylorsville,,﻿IL,,,,﻿alt.il.9000,﻿visited from Springfield,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
-﻿alt.il.0116,﻿station,[Unnamed Institution],English,,,,﻿Shelby County,,﻿Shelbyville,,﻿IL,,,,﻿alt.il.9000,﻿visited from Springfield,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
-﻿alt.il.0057,﻿station,[Unnamed Institution],English,,,,﻿Morgan County,,﻿Jacksonville,,﻿IL,,,,﻿alt.il.9000,﻿visited from Springfield,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
+﻿alt.il.0116,﻿station,[Unnamed Institution],English,,,,﻿Shelby County,,﻿Shelbyville,,﻿IL,,39.4064,-88.7901,﻿alt.il.9000,﻿visited from Springfield,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
+﻿alt.il.0057,﻿station,[Unnamed Institution],English,,,,﻿Morgan County,,﻿Jacksonville,,﻿IL,,39.7346,-90.2213,﻿alt.il.9000,﻿visited from Springfield,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
 ﻿alt.il.9009,﻿station,[Unnamed Institution],English,,,,﻿Morgan County,,﻿Beardstown,,﻿IL,,38.376667,-88.058056,﻿alt.il.9000,﻿visited from Springfield,,,,,,,﻿of Lasalle,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
 ﻿alt.il.0133,﻿station,[Unnamed Institution],English,,,,,,﻿Virginia,,﻿IL,,39.951,-90.2075,﻿alt.il.9000,﻿visited from Springfield,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis
 ﻿alt.il.9018,﻿station,[Unnamed Institution],English,,,,,,﻿Jersey Prairie,,﻿IL,,,,﻿alt.il.9000,﻿visited from Springfield,,,,,,,,,,,,1843,,,,,﻿,﻿,﻿St. Louis,StLouis

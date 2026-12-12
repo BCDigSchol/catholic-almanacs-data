@@ -12,7 +12,7 @@
 ﻿har.ct.0004,﻿church,﻿St. Mary's,English,,,,,,﻿Providence,﻿Providence,﻿RI,,41.823989,-71.412834,,,,﻿joh_quinn_001,﻿Rev.,﻿John Quinn,﻿D.D.,,,,,,,1861,﻿,﻿,﻿Hartford,Hartford
 ﻿har.ct.0006,﻿church,﻿St. Bernard's,English,,,,,,﻿Providence,﻿Providence,﻿RI,,41.801501,-71.413247,,,,﻿ber_d_coit_001,﻿Rev.,﻿Bernard D. Coit,,,,,,,,1861,﻿,﻿,﻿Hartford,Hartford
 ﻿har.ct.0008,﻿chapel,﻿St. Catharine's Chapel,English,,,,,﻿Providence County,﻿Providence,﻿Providence,﻿RI,,41.821092,-71.414004,,,,﻿dan_mullen_001,﻿Rev.,﻿D. Mullen,,,,,,,,1861,﻿,﻿,﻿Hartford,Hartford
-﻿har.ct.0008,﻿chapel,﻿Our Lady of Mercy,English,,,,,﻿Providence County,﻿Providence,﻿Providence,﻿RI,,41.821092,-71.414004,,,,﻿hug_carmody_001,﻿Rev.,﻿Hugh Carmody,﻿D.D.,,,,,,,1861,﻿,﻿,﻿Hartford,Hartford
+﻿har.ct.0199,﻿chapel,﻿Our Lady of Mercy,English,,,,,,,,,,,,,,,﻿hug_carmody_001,﻿Rev.,﻿Hugh Carmody,﻿D.D.,,,,,,,1861,﻿,﻿,﻿Hartford,Hartford
 ﻿har.ct.0009,﻿church,[Unnamed Institution],English,,,,﻿Providence County,﻿Providence County,﻿Albion,﻿Albion,﻿RI,,41.9533,-71.458136,,﻿attended from Pascoag,﻿every month,,,,,,,,,,,1861,﻿,﻿,﻿Hartford,Hartford
 ﻿har.ct.0012,﻿church,﻿Immaculate Conception,English,,,,,﻿Bristol County,﻿Bristol,﻿Bristol,﻿RI,,41.671182,-71.270735,﻿har.ct.0033,﻿attended from Warren,﻿Mass every Sunday,,,,,,,,,,,1861,﻿,﻿,﻿Hartford,Hartford
 ﻿har.ct.0017,﻿church,﻿Our Lady of Mount Carmel,English,﻿Mass every Sunday.,,,,﻿Kent County,﻿Crompton,﻿Crompton,﻿RI,,41.68472,-71.51417,,,,﻿jam_p_gibson_001,﻿Rev.,﻿J.  Gibson,,,,,,,,1861,﻿,﻿,﻿Hartford,Hartford
@@ -23,8 +23,9 @@
 ﻿har.ct.0025,﻿church,﻿Our Lady of the Isle,English,,,,,﻿Newport County,﻿Newport,﻿Newport,﻿RI,,41.484199,-71.308439,,,,﻿wil_oreilly_001,﻿Very Rev.,﻿Wm. O'Reilly,﻿V.G.,,,,,,,1861,﻿,﻿,﻿Hartford,Hartford
 ﻿har.ct.0025,﻿church,﻿Our Lady of the Isle,English,,,,,﻿Newport County,﻿Newport,﻿Newport,﻿RI,,41.484199,-71.308439,,,,﻿p_creighton_002,﻿Rev.,﻿P. Creighton,,,,,,,,1861,﻿,﻿,﻿Hartford,Hartford
 ﻿har.ct.0026,﻿church,﻿Immaculate Conception,English,,,,,﻿Providence County,﻿Pawtucket,﻿Pawtucket,﻿RI,,41.878711,-71.382556,,,,﻿p_g_delaney_001,﻿Rev.,﻿P. Delany,,,,,,,,1861,﻿,﻿,﻿Hartford,Hartford
+﻿har.ct.0200,﻿church,﻿St. Bernard's,English,,,,,﻿Providence County,﻿Pascoag,﻿Burrilville,﻿RI,﻿RI,41.96745046,-71.67804544,,,,,﻿Rev.,﻿Wm. Duffy,,,,,,,,1861,﻿,﻿,﻿Hartford,Hartford
 ﻿har.ct.0027,﻿church,﻿SS. Peter and Paul,English,,,,,﻿Kent County,﻿Phoenixville,﻿West Warwick,﻿RI,,41.721302,-71.529526,,,,﻿m_a_wallace_001,﻿Rev.,﻿M. A. Wallace,﻿LL.D.,,,,,,,1861,﻿,﻿,﻿Hartford,Hartford
-﻿har.ct.0196,﻿church,[Unnamed Institution],English,﻿church building,,,,,﻿Valley Falls,﻿Valley Falls,,,,,﻿har.ct.0026,﻿attended from Pawtucket,,,,,,,,,,,,1861,﻿,﻿,﻿Hartford,Hartford
+﻿har.ct.0196,﻿religious institution,[Unnamed Institution],English,﻿church building,,,,,﻿Valley Falls,﻿Valley Falls,,,,,﻿har.ct.0026,﻿attended from Pawtucket,,,,,,,,,,,,1861,﻿,﻿,﻿Hartford,Hartford
 ﻿har.ct.0032,﻿church,﻿Imm. Conception,English,,,,,﻿Washington County,﻿Wakefield,﻿Wakefield,﻿RI,,41.438172,-71.501555,﻿har.ct.0125,﻿attended from Stonington,,,,,,,,,,,,1861,﻿,﻿,﻿Hartford,Hartford
 ﻿har.ct.0033,﻿church,﻿St. Mary's,English,﻿Mass every Sunday.,,,,﻿Bristol County,﻿Warren,﻿Warren,﻿RI,,41.730379,-71.282549,,,,﻿mic_mccallion_001,﻿Rev.,﻿Mich'l McCallion,,,,,,,,1861,﻿,﻿,﻿Hartford,Hartford
 ﻿har.ct.0035,﻿church,﻿St. Charles Borromeo's,English,,,,﻿Cumberland Co.,﻿Providence County,﻿Woonsocket,﻿Woonsocket,﻿RI,,42.008323,-71.513785,,,,﻿mic_mccabe_001,﻿Rev.,﻿Michael McCabe,,,,,,,,1861,﻿,﻿,﻿Hartford,Hartford
