@@ -1,12 +1,12 @@
 ﻿instID,church_type,instName,language,instNote,placeName,region,county_orig,county_reg,city_orig,city_reg,state_orig,state_reg,latitude,longitude,attendingInstID,attendingChurch,attendingChurchFrequency,persID,persTitle,persName,persSuffix,persRole,persNote,memberType,member,affiliated,order,year,attendingPersID,attendingChurchNote,diocese,diocese_reg
-,﻿cathedral,,English,,,,,,,,,,,,,,,﻿#REF!,﻿Rev.,﻿Thadeus J. Butler,﻿D.D.,,,,,,,1859,﻿,﻿,Chicago,Chicago
-,﻿cathedral,,English,,,,,,,,,,,,,,,,﻿Rev.,﻿J. McMullen,﻿D.D.,,,,,,,1859,﻿,﻿,Chicago,Chicago
-,﻿cathedral,,English,,,,,,,,,,,,,,,,﻿Rev.,﻿John Higginbotham,,,,,,,,1859,﻿,﻿,Chicago,Chicago
-,﻿cathedral,,English,,,,,,,,,,,,,,,,﻿Rev.,﻿J. Moran,,,,,,,,1859,﻿,﻿,Chicago,Chicago
-,﻿church,﻿St. Patrick's,English,,,,,,,,,,,,,,,,﻿Rev.,﻿Denis Dunn,,,,,,,,1859,﻿,﻿,Chicago,Chicago
-,﻿church,﻿St. Patrick's,English,,,,,,,,,,,,,,,,﻿Rev.,﻿John McGann,,,,,,,,1859,﻿,﻿,Chicago,Chicago
-,﻿church,"﻿Church of the ""Holy Name""",English,,,,,,,,,,,,,,,,﻿Rev.,﻿Michael Lyons,,,,,,,,1859,﻿,﻿,Chicago,Chicago
-,﻿church,"﻿Church of the ""Holy Name""",English,,,,,,,,,,,,,,,,﻿Rev.,﻿Wm. Edwards,,,,,,,,1859,﻿,﻿,Chicago,Chicago
-,﻿church,﻿St. Louis,English,,,,,,,,,,,,,,,,﻿Rev.,﻿J. Waldron,,,,,,,,1859,﻿,﻿,Chicago,Chicago
-,﻿church,﻿St. Bridget's,English,,,,,,,,,,,,,,,,﻿Rev.,﻿Thomas Kelly,,,,,,,,1859,﻿,﻿,Chicago,Chicago
-﻿chi.il.0005,﻿church,﻿St. Peter's,English,"﻿Residence, Clark Street. High Mass at 10; Vespers, 2 1/2",﻿Clark street,,,,﻿Chicago,﻿Chicago,﻿IL,,﻿41.872239,﻿-87.630605,,,,﻿#REF!,﻿Rev.,﻿Hermann Liermann,,,,,,,,1859,﻿,﻿,Chicago,Chicago
+﻿chi.il.0002,﻿cathedral,[Unnamed Institution],English,"﻿residence corner of Michigan avenue and Madison street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Wabash avenue and Madison street,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.881926,-87.626553,,,,﻿tha_j_butler_001,﻿Rev.,﻿Thadeus J. Butler,﻿D.D.,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0002,﻿cathedral,[Unnamed Institution],English,"﻿residence corner of Michigan avenue and Madison street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Wabash avenue and Madison street,,,,﻿Chicago,﻿Chicago,﻿IL,,41.881926,-87.626553,,,,﻿j_mcmullen_001,﻿Rev.,﻿J. McMullen,﻿D.D.,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0002,﻿cathedral,[Unnamed Institution],English,"﻿residence corner of Michigan avenue and Madison street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Wabash avenue and Madison street,,,,﻿Chicago,﻿Chicago,﻿IL,,41.881926,-87.626553,,,,﻿joh_higginbotham_001,﻿Rev.,﻿John Higginbotham,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0002,﻿cathedral,[Unnamed Institution],English,"﻿residence corner of Michigan avenue and Madison street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Wabash avenue and Madison street,,,,﻿Chicago,﻿Chicago,﻿IL,,41.881926,-87.626553,,,,﻿j_moran_001,﻿Rev.,﻿J. Moran,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0003,﻿church,﻿St. Patrick's,English,"﻿residence Desplain street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Desplain and Adams streets,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.879518,-87.644532,,,,﻿den_dunn_001,﻿Rev.,﻿Denis Dunn,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0003,﻿church,﻿St. Patrick's,English,"﻿residence Desplain street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Desplain and Adams streets,,,,﻿Chicago,﻿Chicago,﻿IL,,41.879518,-87.644532,,,,﻿joh_mcgann_001,﻿Rev.,﻿John McGann,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0001,﻿church,"﻿Church of the ""Holy Name""",English,"﻿residence Cass st.; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Wolcott and Superior sts.,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.896002,-87.627635,,,,﻿mic_lyons_001,﻿Rev.,﻿Michael Lyons,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0001,﻿church,"﻿Church of the ""Holy Name""",English,"﻿residence Cass st.; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Wolcott and Superior sts.,,,,﻿Chicago,﻿Chicago,﻿IL,,41.896002,-87.627635,,,,﻿wm_edwards_001,﻿Rev.,﻿Wm. Edwards,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0014,﻿church,﻿St. Louis,English,"﻿residence Bishop's house; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿Sherman street,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.872248,-87.632559,,,,﻿j_waldron_001,﻿Rev.,﻿J. Waldron,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0013,﻿church,﻿St. Bridget's,English,,﻿Bridgeport and Carville,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.843843,-87.617451,,,,﻿tho_kelly_002,﻿Rev.,﻿Thomas Kelly,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0005,﻿church,﻿St. Peter's,English,"﻿Residence, Clark Street. High Mass at 10; Vespers, 2 1/2",﻿Clark street,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.872239,-87.630605,,,,﻿her_liermann_001,﻿Rev.,﻿Hermann Liermann,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
