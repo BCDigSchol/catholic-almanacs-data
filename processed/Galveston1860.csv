@@ -1,7 +1,7 @@
 ﻿instID,church_type,instName,language,instNote,placeName,region,county_orig,county_reg,city_orig,city_reg,state_orig,state_reg,latitude,longitude,attendingInstID,attendingChurch,attendingChurchFrequency,persID,persTitle,persName,persSuffix,persRole,persNote,memberType,member,affiliated,order,year,attendingPersID,attendingChurchNote,diocese,diocese_reg
 ﻿gal.tx.0001,﻿cathedral,﻿St. Mary's Cathedral,English,,,,﻿Galveston County,﻿Galveston County,﻿Galveston,﻿Galveston,﻿TX,,29.304165,-94.790631,,,,﻿j_m_odin_001,﻿Rt. Rev.,﻿J. M. Odin,﻿D.D.,,,,,,,1860,﻿,﻿,﻿Galveston,Galveston
 ﻿gal.tx.0001,﻿cathedral,﻿St. Mary's Cathedral,English,,,,﻿Galveston County,﻿Galveston County,﻿Galveston,﻿Galveston,﻿TX,,29.304165,-94.790631,,,,﻿l_c_chambodut_001,﻿Very Rev.,﻿L. C. M. Chambodut,,,,,,,,1860,﻿,﻿,﻿Galveston,Galveston
-﻿gal.tx.0001,﻿cathedral,﻿St. Mary's Cathedral,English,,,,﻿Galveston County,﻿Galveston County,﻿Galveston,﻿Galveston,﻿TX,,29.304165,-94.790631,,,,﻿jos_anstaett_001,﻿Rev.,﻿Joseph Anstaett,,,,,,,,1860,﻿,﻿,﻿Galveston,Galveston
+﻿gal.tx.0001,﻿cathedral,﻿St. Mary's Cathedral,English,,,,﻿Galveston County,﻿Galveston County,﻿Galveston,﻿Galveston,﻿TX,,29.304165,-94.790631,,,,﻿j_anstaett_001,﻿Rev.,﻿Joseph Anstaett,,,,,,,,1860,﻿,﻿,﻿Galveston,Galveston
 ﻿gal.tx.0004,﻿church,[Unnamed Institution],English,,,,﻿Nacogdoches County,﻿Angelina County,﻿Angelina,,﻿TX,,31.525027,-94.65647,﻿gal.tx.0092,﻿Attended from Nacogdoches,,,,,,,,,,,,1860,﻿,﻿,﻿Galveston,Galveston
 ﻿gal.tx.0005,﻿church,[Unnamed Institution],English,,,,﻿Cameron County,﻿Cameron County,﻿Arenal,,﻿TX,,26.128497,-97.524724,﻿gal.tx.0023,﻿Attended from Brownsville,,,,,,,,,,,,1860,﻿,﻿,﻿Galveston,Galveston
 ﻿gal.tx.0006,﻿church,[Unnamed Institution],English,,,,﻿Victoria County,﻿Victoria County,﻿Arenosa,﻿Inez,﻿TX,,28.901559,-96.789399,﻿gal.tx.0149,﻿Attended from Victoria,,,,,,,,,,,,1860,﻿,﻿,﻿Galveston,Galveston
@@ -129,4 +129,4 @@
 ﻿gal.tx.0158,﻿convent,﻿Ursuline Convent,English,,,,,﻿Galveston County,﻿Galveston,﻿Galveston,﻿TX,,29.293224,-94.799717,,,,﻿st-pierre_gal.tx_001,﻿Mde.,﻿St. Pierre,,﻿Mother Superior,,,,,,1860,﻿,﻿,﻿Galveston,Galveston
 ﻿gal.tx.0159,﻿convent,﻿Ursuline Convent,English,,,,,﻿Bexar County,﻿San Antonio,﻿San Antonio,﻿TX,,29.425191,-98.494592,,,,﻿lulalie_gal.tx_001,﻿Mde.,﻿Lulalie,,﻿Mother Superior,,,,,,1860,﻿,﻿,﻿Galveston,Galveston
 ﻿gal.tx.0162,﻿convent,﻿Convent of the Ladies of the Incarnate Word,English,,,,,,﻿Brownsville,,﻿TX,,25.918439,-97.508273,,,,﻿m-clare_gal.tx_001,﻿Mde.,﻿Mary Clare,,﻿Mother Superior,,,,,,1860,﻿,﻿,﻿Galveston,Galveston
-﻿gal.tx.0180,﻿convent,﻿Ursuline Convent,English,,,,,,﻿Liberty,,﻿TX,,30.058631,-94.799625,,,,﻿ambrose_gal.tx_001,﻿Mde.,﻿Ambrose,,﻿Mother Superior,,,,,,1860,﻿,﻿,﻿Galveston,Galveston
+﻿gal.tx.0180,﻿convent,﻿Ursuline Convent,English,,,,,,﻿Liberty,,﻿TX,,30.058631,-94.799625,,,,﻿m-de-st_ambroise_gal.tx_001,﻿Mde.,﻿Ambrose,,﻿Mother Superior,,,,,,1860,﻿,﻿,﻿Galveston,Galveston

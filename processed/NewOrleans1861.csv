@@ -44,7 +44,7 @@
 ﻿new.la.0039,﻿church,﻿St. Mary's,English,,,,,,﻿Charenton,﻿Charenton,﻿LA,,29.881594,-91.525113,,,,﻿n_français_001,﻿Rev.,﻿N. Français,,,,,,,,1861,﻿,﻿,﻿New Orleans,NewOrleans
 ﻿new.la.0041,﻿church,[Unnamed Institution],English,﻿vacant.,,,﻿St. Tamany Parish,,﻿Covington,﻿Covington,﻿LA,,30.47547,-90.100911,,,,,,,,,,,,,,1861,﻿,﻿,﻿New Orleans,NewOrleans
 ﻿new.la.0044,﻿church,[Unnamed Institution],English,,,,﻿Ascension Parish,,﻿Donaldsonville,﻿Donaldsonville,﻿LA,,30.101032,-90.992877,,,,﻿a_andrieux_001,﻿Rev.,﻿H. Andrieux,﻿C.M.,,,,,,,1861,﻿,﻿,﻿New Orleans,NewOrleans
-﻿new.la.0044,﻿church,[Unnamed Institution],English,,,,﻿Ascension Parish,,﻿Donaldsonville,﻿Donaldsonville,﻿LA,,30.101032,-90.992877,,,,﻿c_boglioli_001,﻿Rev.,﻿Charles Boglioli,﻿C.M.,,,,,,,1861,﻿,﻿,﻿New Orleans,NewOrleans
+﻿new.la.0044,﻿church,[Unnamed Institution],English,,,,﻿Ascension Parish,,﻿Donaldsonville,﻿Donaldsonville,﻿LA,,30.101032,-90.992877,,,,﻿cha_boglioli_001,﻿Rev.,﻿Charles Boglioli,﻿C.M.,,,,,,,1861,﻿,﻿,﻿New Orleans,NewOrleans
 ﻿new.la.0045,﻿church,﻿St. Mary's,English,,,,﻿Point Coupee Parish,,﻿Fause Rivere,﻿Fausse Riviere,﻿LA,,30.610217,-91.598396,﻿new.la.0071,﻿attended from Pont Coupee,,,,,,,,,,,,1861,﻿,﻿,﻿New Orleans,NewOrleans
 ﻿new.la.0046,﻿church,﻿St. Anthony's,English,,,,,,﻿Franklin,﻿Franklin,﻿LA,,29.79604,-91.5015,﻿new.la.0065,﻿attended from Patterson,,,,,,,,,,,,1861,﻿,﻿,﻿New Orleans,NewOrleans
 ﻿new.la.0047,﻿church,﻿St. Charles',English,,,,﻿St. Charles' Parish,,﻿German Coast,﻿Destrehan,﻿LA,,29.964809,-90.374695,,,,﻿c_paret_001,﻿Rev.,﻿T. M. Paret,,,,,,,,1861,﻿,﻿,﻿New Orleans,NewOrleans
@@ -56,8 +56,8 @@
 ﻿new.la.0154,﻿church,﻿St. Henry's,﻿German,,,,,,﻿Jefferson City,,﻿LA,,29.94192579,-90.12464378,,,,﻿c_thomas_001,﻿Rev.,﻿C. Thomas,,,,,,,,1861,﻿,﻿,﻿New Orleans,NewOrleans
 ﻿new.la.0055,﻿church,[Unnamed Institution],English,﻿vacant,,,﻿East Feliciana Parish,,﻿Jackson,﻿Jackson,﻿LA,,30.837404,-91.217609,,,,,,,,,,,,,,1861,﻿,﻿,﻿New Orleans,NewOrleans
 ﻿new.la.0056,﻿church,﻿Assumption,English,,,,﻿Lafourche Parish,,,,﻿LA,,29.69523,-90.525782,,,,﻿h_maréchaux_001,﻿Rev.,﻿H. Maréchaux,,,,,,,,1861,﻿,﻿,﻿New Orleans,NewOrleans
-﻿new.la.0057,﻿church,﻿St. Mary's,English,,,,﻿Lafourche Parish,,,,﻿LA,,29.69523,-90.525782,,,,﻿a_beccard_001,﻿Rev.,﻿A. Beccard,,,,,,,,1861,﻿,﻿,﻿New Orleans,NewOrleans
-﻿new.la.0058,﻿church,﻿St. Andrew's,English,,,,﻿Lafourche Parish,,,,﻿LA,,29.646047,-90.539252,,,,﻿a_beccard_001,﻿Rev.,﻿A. Beccard,,,,,,,,1861,﻿,﻿,﻿New Orleans,NewOrleans
+﻿new.la.0057,﻿church,﻿St. Mary's,English,,,,﻿Lafourche Parish,,,,﻿LA,,29.69523,-90.525782,,,,﻿a_bécard_001,﻿Rev.,﻿A. Beccard,,,,,,,,1861,﻿,﻿,﻿New Orleans,NewOrleans
+﻿new.la.0058,﻿church,﻿St. Andrew's,English,,,,﻿Lafourche Parish,,,,﻿LA,,29.646047,-90.539252,,,,﻿a_bécard_001,﻿Rev.,﻿A. Beccard,,,,,,,,1861,﻿,﻿,﻿New Orleans,NewOrleans
 ﻿new.la.0059,﻿church,[Unnamed Institution],English,﻿vacant,,,,,﻿Madison,,﻿LA,,30.406248,-90.157311,,,,,,,,,,,,,,1861,﻿,﻿,﻿New Orleans,NewOrleans
 ﻿new.la.0147,﻿church,[Unnamed Institution],English,﻿vacant,,,,,﻿Bonfouca,﻿Bonfouca,﻿LA,,30.271129,-89.84305,,,,,,,,,,,,,,1861,﻿,﻿,﻿New Orleans,NewOrleans
 ﻿new.la.0061,﻿church,﻿St. Peter's,English,,,,,,﻿New Iberia,﻿New Iberia,﻿LA,,30.003537,-91.818728,,,,﻿jos_outerderick_001,﻿Rev.,﻿T. Outerderick,,,,,,,,1861,﻿,﻿,﻿New Orleans,NewOrleans

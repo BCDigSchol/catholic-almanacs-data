@@ -67,7 +67,7 @@
 ﻿bal.md.0109,﻿church,﻿St. Peter's,English,,,,﻿Washington County,,﻿Hancock,﻿Hancock,﻿MD,,39.700002,-78.186379,﻿bal.md.0108,﻿Attended from Hagerstown,,,,,,,,,,,,1858,﻿,﻿,﻿Baltimore,Baltimore
 ﻿bal.md.0079,﻿church,﻿St. Ignatius,English,,﻿Hickory P.O.,,﻿Harford County,,,﻿Hickory,﻿MD,,39.583896,-76.363728,,,﻿1st and 3rd Sundays,﻿jac_walter_001,﻿Rev.,﻿Jacob Walter,,,,,,,,1858,﻿,﻿,﻿Baltimore,Baltimore
 ﻿bal.md.0080,﻿church,﻿St. Patrick's,English,,,,﻿Harford County,,﻿Havre de Grace,﻿Havre de Grace,﻿MD,,39.549279,-76.091617,﻿bal.md.0014,,﻿2nd Sunday,﻿j_foley_002,﻿Rev.,﻿J. Foley,,,﻿of Baltimore,,,,,1858,﻿,﻿,﻿Baltimore,Baltimore
-﻿bal.md.0099,﻿chapel,﻿Lady's Chapel,English,,,,﻿St. Mary's County,,,,﻿MD,,38.442165,-76.743977,﻿bal.md.0098,﻿Attended from Newtown by Rev. C. Bague S.J.,,﻿c_bague_001,﻿Rev.,﻿C. Bague,﻿S.J.,,,,,,,1858,﻿,﻿,﻿Baltimore,Baltimore
+﻿bal.md.0099,﻿chapel,﻿Lady's Chapel,English,,,,﻿St. Mary's County,,,,﻿MD,,38.442165,-76.743977,﻿bal.md.0098,﻿Attended from Newtown by Rev. C. Bague S.J.,,﻿cha_bague_001,﻿Rev.,﻿C. Bague,﻿S.J.,,,,,,,1858,﻿,﻿,﻿Baltimore,Baltimore
 ﻿bal.md.0097,﻿church,﻿St. Aloysius,English,,,,﻿St. Mary's County,,﻿Leonardtown,﻿Leonardtown,﻿MD,,38.291238,-76.635794,﻿bal.md.0098,﻿Attended from Newtown by Rev. James Moore S.J.,,﻿jam_moore_002,﻿Rev.,﻿James Moore,﻿S.J.,,,,,,,1858,﻿,﻿,﻿Baltimore,Baltimore
 ﻿bal.md.0105,﻿church,﻿St. Mary's,English,,,,﻿Prince George's County,,﻿Laurel Factory,﻿Laurel,﻿MD,,39.099275,-76.848306,﻿bal.md.0107,﻿Attended from Whitemarsh,﻿twice a month,,,,,,,,,,,1858,﻿,﻿,﻿Baltimore,Baltimore
 ﻿bal.md.0052,﻿church,﻿St. Joseph's,English,,,,﻿Baltimore County,,﻿Little Texas,,﻿MD,,39.463717,-76.643582,,,,﻿p_dalton_003,﻿Rev.,﻿P. Dalton,,,,,,,,1858,﻿,﻿,﻿Baltimore,Baltimore
@@ -164,7 +164,7 @@
 ﻿bal.md.0154,﻿college,﻿Georgetown College,English,,,,,,﻿Georgetown,,﻿DC,,38.908915,-77.072346,,,,﻿alo_roccofort_001,﻿Rev.,﻿Aloysius Roccofort,﻿S.J.,,,,,,,1858,﻿,﻿,﻿Baltimore,Baltimore
 ﻿bal.md.0154,﻿college,﻿Georgetown College,English,,,,,,﻿Georgetown,,﻿DC,,38.908915,-77.072346,,,,﻿e_w_e welch _001,﻿Rev.,﻿Edward H. Welch,﻿S.J.,,,,,,,1858,﻿,﻿,﻿Baltimore,Baltimore
 ﻿bal.md.0154,﻿college,﻿Georgetown College,English,,,,,,﻿Georgetown,,﻿DC,,38.908915,-77.072346,,,,﻿jam_clark_001,﻿Rev.,﻿James Clark,﻿S.J.,,,,,,,1858,﻿,﻿,﻿Baltimore,Baltimore
-﻿bal.md.0154,﻿college,﻿Georgetown College,English,,,,,,﻿Georgetown,,﻿DC,,38.908915,-77.072346,,,,﻿j_a_j aschwanden _001,﻿Rev.,﻿Joseph Aschwanden,﻿S.J.,,,,,,,1858,﻿,﻿,﻿Baltimore,Baltimore
+﻿bal.md.0154,﻿college,﻿Georgetown College,English,,,,,,﻿Georgetown,,﻿DC,,38.908915,-77.072346,,,,﻿jos_aschwanden_001,﻿Rev.,﻿Joseph Aschwanden,﻿S.J.,,,,,,,1858,﻿,﻿,﻿Baltimore,Baltimore
 ﻿bal.md.0154,﻿college,﻿Georgetown College,English,,,,,,﻿Georgetown,,﻿DC,,38.908915,-77.072346,,,,﻿j_duverney_001,﻿Rev.,﻿Louis J. Duvernay,﻿S.J.,,,,,,,1858,﻿,﻿,﻿Baltimore,Baltimore
 ﻿bal.md.0154,﻿college,﻿Georgetown College,English,,,,,,﻿Georgetown,,﻿DC,,38.908915,-77.072346,,,,﻿jos_callaghan_001,﻿Rev.,﻿Joseph Callaghan,﻿S.J.,,,,,,,1858,﻿,﻿,﻿Baltimore,Baltimore
 ﻿bal.md.0154,﻿college,﻿Georgetown College,English,,,,,,﻿Georgetown,,﻿DC,,38.908915,-77.072346,,,,﻿sam_barbar_001,﻿Rev.,﻿Samuel Barbar,﻿S.J.,,,,,,,1858,﻿,﻿,﻿Baltimore,Baltimore
@@ -184,7 +184,7 @@
 ﻿bal.md.0156,﻿college,﻿Loyola College,English,,,,,,﻿Baltimore,﻿Baltimore,﻿MD,,39.347674,-76.617237,,,,﻿ant_van-den-heuvel_001,﻿Rev.,﻿Anthony Van den Heuvel,﻿S.J.,,,,,,,1858,﻿,﻿,﻿Baltimore,Baltimore
 ﻿bal.md.0156,﻿college,﻿Loyola College,English,,,,,,﻿Baltimore,﻿Baltimore,﻿MD,,39.347674,-76.617237,,,,﻿cha_f_king_001,﻿Rev.,﻿Charles King,﻿S.J.,,,,,,,1858,﻿,﻿,﻿Baltimore,Baltimore
 ﻿bal.md.0156,﻿college,﻿Loyola College,English,,,,,,﻿Baltimore,﻿Baltimore,﻿MD,,39.347674,-76.617237,,,,﻿jam_tehan_001,﻿Rev.,﻿James Tehan,﻿S.J.,,,,,,,1858,﻿,﻿,﻿Baltimore,Baltimore
-﻿bal.md.0262_01,﻿school,﻿St. Joseph's Academy,English,,﻿Saratoga and Sharp streets,,,,﻿Baltimore,﻿Baltimore,﻿MD,,39.292817,-76.615819,,,,﻿aphraates_bal.md_001,﻿Brother,﻿Aphraates,,﻿Director,,,,﻿Brothers of the Christian Schools,,1858,﻿,﻿,﻿Baltimore,Baltimore
+﻿bal.md.0262_01,﻿school,﻿St. Joseph's Academy,English,,﻿Saratoga and Sharp streets,,,,﻿Baltimore,﻿Baltimore,﻿MD,,39.292817,-76.615819,,,,﻿aphrates_bal.md_001,﻿Brother,﻿Aphraates,,﻿Director,,,,﻿Brothers of the Christian Schools,,1858,﻿,﻿,﻿Baltimore,Baltimore
 ﻿bal.md.0139,﻿convent,﻿Carmelite Convent,English,,﻿62 Aisquith street,,,,﻿Baltimore,﻿Baltimore,﻿MD,,39.305333,-76.602235,,,,﻿theresa_j_sewall_bal.md_001,﻿Mother,﻿Theresa J. Sewall,,﻿Superior,,,,,,1858,﻿,﻿,﻿Baltimore,Baltimore
 ﻿bal.md.0140,﻿convent,﻿Convent of the Visitation,English,,﻿Fayette street,,,,﻿Georgetown,﻿Georgetown,﻿DC,,38.9089,-77.069401,,,,﻿m-perpetua_mitchell_bal.md_001,﻿Mother,﻿Mary Perpetua Mitchell,,,,,,,,1858,﻿,﻿,﻿Baltimore,Baltimore
 ﻿bal.md.0140_02,﻿academy,﻿Academy of the Visitation,English,,﻿Fayette street,,,,﻿Georgetown,﻿Georgetown,﻿DC,,38.9089,-77.069401,,,,,,,,,,,,,,1858,﻿,﻿,﻿Baltimore,Baltimore
