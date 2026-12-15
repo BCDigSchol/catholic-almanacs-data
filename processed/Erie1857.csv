@@ -1,0 +1,29 @@
+﻿instID,church_type,instName,language,instNote,placeName,region,county_orig,county_reg,city_orig,city_reg,state_orig,state_reg,latitude,longitude,attendingInstID,attendingChurch,attendingChurchFrequency,persID,persTitle,persName,persSuffix,persRole,persNote,memberType,member,affiliated,order,year,attendingPersID,attendingChurchNote,diocese,diocese_reg
+﻿erie.pa.0001,﻿cathedral,﻿St. Patrick's,English,,,,﻿Erie County,,﻿City of Erie,﻿Erie,﻿PA,,42.132666,-80.083745,,,,﻿jos_m_young_001,﻿Rt. Rev.,﻿J. M. Young,,,,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0001,﻿cathedral,﻿St. Patrick's,English,,,,﻿Erie County,,﻿City of Erie,﻿Erie,﻿PA,,42.132666,-80.083745,,,,,﻿Rev.,﻿Jer. O'Connor,,,,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0002,﻿church,﻿St. Mary's,English,,,,﻿Erie County,,﻿City of Erie,﻿Erie,﻿PA,,42.128843,-80.076118,,,,﻿fra_j_hartman_001,﻿Very Rev.,﻿J. F. Hartman,,,,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0002,﻿church,﻿St. Francis,English,,,,﻿Erie County,,﻿M'Kean,﻿Erie,﻿PA,,42.128843,-80.076118,,﻿Attended from Erie,﻿monthly,,,,,,,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0002,﻿church,﻿St. Francis,English,﻿church building,,,﻿Erie County,,﻿Girard,﻿Erie,﻿PA,,42.128843,-80.076118,,﻿Attended from Erie,﻿monthly,,,,,,,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0002,﻿church,﻿St. Francis,English,﻿church building,,,﻿Erie County,,﻿Union Mills,﻿Erie,﻿PA,,42.128843,-80.076118,,﻿Attended by Rev. J. Sheridan,﻿monthly,,﻿Rev.,﻿J. Sheridan,,,,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0048,﻿church,﻿St. Agatha's,English,,,,﻿Crawford County,,﻿Meadville,﻿Meadville,﻿PA,,41.635165,-80.150752,,,,﻿a_reck_001,﻿Rev.,﻿A. Reck,,,,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0146,﻿church,﻿St. Hypolytus,English,,,,﻿Crawford County,,﻿Frenchton,,﻿PA,,,,,,,﻿m_a_de-la-rocque_001,﻿Rev.,﻿M. A. De La Roque,,,"﻿Meadville, Post Office",,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0147,﻿church,﻿SS. Peter and Paul,English,,,,﻿Crawford County,,﻿Frenchton,,﻿PA,,,,,,,﻿m_a_de-la-rocque_001,﻿Rev.,﻿M. A. De La Roque,,,"﻿Meadville, Post Office",,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0023,﻿church,﻿St. Phillip Beniti,English,,,,﻿Crawford County,,﻿Cussewago,﻿Crossingville,﻿PA,,41.829778,-80.238949,,,,﻿kie_obranigan_001,﻿Rev.,﻿Kieran O'Branigan,,,"﻿Crossingville, P. O.",,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0149,﻿church,﻿St. Mary's,English,,,,﻿Crawford County,,﻿Maguire's Summit,,﻿PA,,,,,﻿Attended from West Greenville,﻿monthly,,,,,,,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0019,﻿church,[Unnamed Institution],English,,,,﻿Crawford County,,﻿Conneautville,,﻿PA,,41.757833,-80.367842,,﻿Attended from West Greenville,﻿monthly,,,,,,,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0026,﻿church,﻿Immaculate Heart of Mary,English,,,,﻿Crawford County,,﻿Rome,,﻿PA,,41.666139,-80.276733,,,,,﻿Rev.,﻿J. F. Sheridan,,,,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0136,﻿church,﻿St. Stephen's,English,,,,﻿Crawford County,,﻿Oil Creek,,﻿PA,,41.652224,-79.64824,,,,,﻿Rev.,﻿J. F. Sheridan,,,,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0080,﻿church,﻿St. Joseph's,English,,,,﻿Warren County,,﻿Warren,﻿Warren,﻿PA,,41.843949,-79.145044,,,,,﻿Rev.,﻿J. F. Sheridan,,,﻿and occasionally by a German priest,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0137,﻿church,[Unnamed Institution],English,﻿a new church,,,﻿Venango County,,﻿Neilsburg,,﻿PA,,,,,,,,,,,,,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0029,﻿station,[Unnamed Institution],English,,,,﻿Venango County,,﻿Franklin,﻿Franklin,﻿PA,,41.397836,-79.831444,,﻿Attended by Rev. J. F. Sheridan,﻿monthly,,,,,,,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0022,﻿station,[Unnamed Institution],English,,,,﻿Venango County,,﻿Cranberry,﻿Cranberry Township,﻿PA,,41.389661,-79.829674,,﻿Attended by Rev. L. Paulowsky,﻿monthly,,,,,,,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0049,﻿church,[Unnamed Institution],English,﻿a church to be built,,,﻿Mercer County,,﻿Mercer,,﻿PA,,41.227003,-80.239785,,,,,,,,,,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0151,﻿church,﻿St. Raphael's,English,,﻿3 miles from Mercer,,﻿Mercer County,,,,﻿PA,,,,,,,,﻿Rev.,﻿Arthur M'Connell,,,﻿of West Greenville,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0038,﻿church,﻿St. Michael's,English,,,,﻿Mercer County,,﻿West Greenville,﻿Greenville,﻿PA,,41.404499,-80.391178,,,,,﻿Rev.,﻿Arthur M'Connell,,,,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0038,﻿church,﻿St. Michael's,English,,,,﻿Mercer County,,﻿West Greenville,﻿Greenville,﻿PA,,41.404499,-80.391178,,,,,﻿Rev.,﻿Ignatius Reiser,,,,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0068,﻿church,[Unnamed Institution],English,﻿a church to be built,,,﻿Mercer County,,﻿Sharon,﻿Sharon,﻿PA,,41.233112,-80.493403,﻿erie.pa.0038,﻿Attended from West Greenville,,,,,,,,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0152,﻿church,﻿St. Aloysius,English,,,,﻿McKean County,﻿McKean County,﻿Smethport,,﻿PA,,,,,,,,﻿Rev.,﻿John D. Coady,,,﻿Sartwell P. O.,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0150,﻿church,﻿St. Mary's,English,,,,﻿McKean County,﻿McKean County,﻿Newell Creek,,﻿PA,,,,,,,﻿joh_l_madigan_001,﻿Rev.,﻿John L. Madigan,,,﻿Sartwell P. O.,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0035,﻿church,﻿St. Mary's,English,,,,﻿Potter County,,﻿Genesee,﻿Genesee Township,﻿PA,,41.969579,-77.905318,﻿erie.pa.0150,﻿Attended from Newell Creek,,,,,,,,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0138,﻿station,[Unnamed Institution],English,,,,﻿Potter County,,﻿Coudersport,,﻿PA,,41.773889,-78.018611,﻿erie.pa.0150,﻿Attended from Newell Creek,,,,,,,,,,,,1857,﻿,﻿,﻿Erie,Erie
+﻿erie.pa.0013,﻿church,﻿Immaculate Conception,English,,,,﻿Clarion County,,﻿Clarion,,﻿PA,,41.213385,-79.381244,,,,,﻿Rev.,﻿Leopold Paulowsky,,,,,,,,1857,﻿,﻿,﻿Erie,Erie
