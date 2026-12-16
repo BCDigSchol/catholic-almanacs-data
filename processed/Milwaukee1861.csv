@@ -66,7 +66,7 @@
 ﻿mil.wi.0083,﻿church,﻿St. Nicholas,English,,,,﻿Ozaukee County,﻿Ozaukee County,﻿Fredonia,﻿Fredonia,﻿WI,,43.470555,-87.950646,,,,﻿m_haslbauer_001,﻿Rev.,﻿M. Haslbauer,,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿mil.wi.0084,﻿church,﻿Mother of Dolors,English,,,,﻿Ozaukee County,﻿Ozaukee County,﻿Fredonia,﻿Fredonia,﻿WI,,42.670842,-89.209004,,﻿Attended by Rev. M. Haslbauer,,﻿m_haslbauer_001,﻿Rev.,﻿M. Haslbauer,,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿mil.wi.0075,﻿church,﻿St. Louis,English,,,,﻿Fond du Lac County,﻿Fond du Lac County,﻿Fond du Lac,﻿Fond du Lac,﻿WI,,43.771582,-88.449415,,,,﻿j_c_perrodin_001,﻿Rev.,﻿J. C. Perrodin,,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
-﻿mil.wi.0080,﻿church,﻿St. Virgillus,English,,,,﻿Fond du Lac County,﻿Fond du Lac County,﻿Forresttown,﻿Forest,﻿WI,,43.757996,-88.226643,,﻿Attended by the Fathers of Calvary,,,,,,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
+﻿mil.wi.0080,﻿church,﻿St. Virgillus,English,,,,﻿Fond du Lac County,﻿Fond du Lac County,﻿Forresttown,﻿Forest,﻿WI,,43.757996,-88.226643,﻿mil.wi.0257,﻿Attended by the Fathers of Calvary,,,,,,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿gre.wi.0016,﻿church,﻿St. Anne's,English,,,,﻿Manitowoc County,﻿Manitowoc County,﻿French Creek,﻿Kossuth,﻿WI,,44.206988,-87.756651,,﻿Attended by Rev. M. Peiffer,,﻿m_peiffer_001,﻿Rev.,﻿M. Peiffer,,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿gre.wi.0010,﻿church,﻿St. Nicholas,English,,,,﻿Outagamie County,﻿Outagamie County,﻿Freedom,﻿Freedom,﻿WI,,44.386111,-88.288056,,,,﻿e_spierings_001,﻿Rev.,﻿E. Spierings,,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿mil.wi.0074,﻿church,﻿Holy Mother of Consolation,English,,,,﻿Dane County,﻿Dane County,﻿Fitchburg,﻿Fitchburg,﻿WI,,42.951169,-89.402893,,,,﻿p_murphy_004,﻿Rev.,﻿P. Murphy,,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
@@ -126,8 +126,8 @@
 ﻿mil.wi.0443,﻿church,﻿St. Anthony's,English,,,,﻿Waukesha County,﻿Waukesha County,﻿Menomonee,﻿Menomonee Falls,﻿WI,,43.152473,-88.079399,,,,﻿m_weiss_001,﻿Rev.,﻿M. Weiss,,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿mil.wi.0135,﻿church,﻿St. Mary's,English,,,,﻿Dodge County,﻿Dodge County,﻿Mayville,﻿Mayville,﻿WI,,43.492936,-88.540727,,﻿Attended from Teresa,,,,,,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿mil.wi.0444,﻿church,﻿St. Francis Regis,English,,,,﻿Sheboygan County,﻿Sheboygan County,﻿Mitchel,﻿Mitchell,﻿WI,,43.670556,-88.105,,﻿Attended by Rev. P. F. Pettit,,﻿p_f_petit_001,﻿Rev.,﻿P. F. Pettit,,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
-﻿mil.wi.0132,﻿church,﻿Calvary,English,,,,﻿Fond du Lac County,﻿Fond du Lac County,﻿Marshfield,﻿Marshfield,﻿WI,,43.8721,-88.187668,,,,﻿fra_haas_001,﻿Very Rev.,﻿G. Haas,﻿O.S.F.,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
-﻿mil.wi.0132,﻿church,﻿Calvary,English,,,,﻿Fond du Lac County,﻿Fond du Lac County,﻿Marshfield,﻿Marshfield,﻿WI,,43.8721,-88.187668,,,,﻿bon_frey_001,﻿Rev.,﻿B. Frey,﻿O.S.F.,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
+﻿mil.wi.0257_02,﻿church,﻿Calvary,English,,,,﻿Fond du Lac County,﻿Fond du Lac County,﻿Marshfield,﻿Mt. Calvary,﻿WI,,44.103333,-88.689444,,,,﻿fra_haas_001,﻿Very Rev.,﻿G. Haas,﻿O.S.F.,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
+﻿mil.wi.0257_02,﻿church,﻿Calvary,English,,,,﻿Fond du Lac County,﻿Fond du Lac County,﻿Marshfield,﻿Mt. Calvary,﻿WI,,44.103333,-88.689444,,,,﻿bon_frey_001,﻿Rev.,﻿B. Frey,﻿O.S.F.,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿mil.wi.0130,﻿church,﻿St. Boniface,English,,,,﻿Manitowoc County,﻿Manitowoc County,﻿Manitowoc,﻿Manitowoc,﻿WI,,44.088606,-87.657584,,,,﻿mic_peiffer_001,﻿Rev.,﻿Michael Peiffer,,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿mil.wi.0354,﻿church,﻿Holy Maternity,English,,,,﻿Manitowoc County,,﻿Manitowoc Rapids,,﻿WI,,44.099167,-87.700833,,,,﻿mic_peiffer_001,﻿Rev.,﻿Michael Peiffer,,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿gre.wi.0020,﻿church,﻿St. Patrick's,English,,,,﻿Manitowoc County,﻿Manitowoc County,﻿Maple Grove,﻿Maple Grove,﻿WI,,44.188884,-87.923628,,,,﻿mic_peiffer_001,﻿Rev.,﻿Michael Peiffer,,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
@@ -203,7 +203,7 @@
 ﻿gre.wi.0031,﻿church,﻿St. Paul's,English,,,,﻿Portage County,﻿Portage County,﻿Stephens' Point,﻿Stevens Point,﻿WI,,44.527046,-89.553282,,,,﻿joh_polak_001,﻿Rev.,﻿John Polak,,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿mil.wi.0372,﻿church,﻿St. Catherine's,English,,,,﻿Calumet County,,﻿Stockbridge,,﻿WI,,44.06,-88.282778,,﻿Attended by Rev. M. McMahon,,﻿m_mcmahon_001,﻿Rev.,﻿M. McMahon,,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿mil.wi.0198,﻿church,﻿St. Joseph's,English,,,,﻿Dane County,﻿Dane County,﻿Sun Prairie,﻿Sun Prairie,﻿WI,,43.267928,-89.153749,,,,﻿f_cammenzind_001,﻿Rev.,﻿F. Cammenzind,,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
-﻿mil.wi.0200,﻿church,﻿St. John Baptist,English,,,,﻿Calumet County,﻿Fond du Lac County,﻿Taycheidah,﻿Taycheeda,﻿WI,,43.808879,-88.395106,,﻿Attended by Fathers of Mt. Calvary,,,,,,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
+﻿mil.wi.0200,﻿church,﻿St. John Baptist,English,,,,﻿Calumet County,﻿Fond du Lac County,﻿Taycheidah,﻿Taycheeda,﻿WI,,43.808879,-88.395106,﻿mil.wi.0257,﻿Attended by Fathers of Mt. Calvary,,,,,,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿mil.wi.0202,﻿church,﻿St. Theresa's,English,,,,﻿Dodge County,﻿Dodge County,﻿Teresa,﻿Theresa,﻿WI,,43.518107,-88.453215,,,,﻿j_pickel_001,﻿Rev.,﻿J. Pickler,,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿mil.wi.0463,﻿church,﻿St. Edward's,English,,,,﻿Pierce County,,﻿Trumbell,,﻿WI,,44.731558,-92.579873,,﻿Attended by Rev. J. B. Smeddink,,﻿j_b_smeddink_001,﻿Rev.,﻿J. B. Smeddink,,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿gre.wi.0032,﻿church,﻿St. Luke's,English,,,,﻿Manitowoc County,﻿Manitowoc County,﻿Two Rivers,﻿Two Rivers,﻿WI,,44.149952,-87.567108,,,,﻿s_sanner_001,﻿Rev.,﻿S. Sanner,,,,,,,,1861,﻿,﻿,﻿Milwaukee,Milwaukee
