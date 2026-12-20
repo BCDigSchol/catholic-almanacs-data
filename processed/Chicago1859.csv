@@ -1,28 +1,28 @@
 ﻿instID,church_type,instName,language,instNote,placeName,region,county_orig,county_reg,city_orig,city_reg,state_orig,state_reg,latitude,longitude,attendingInstID,attendingChurch,attendingChurchFrequency,persID,persTitle,persName,persSuffix,persRole,persNote,memberType,member,affiliated,order,year,attendingPersID,attendingChurchNote,diocese,diocese_reg
-﻿chi.il.0002,﻿cathedral,[Unnamed Institution],English,"﻿residence corner of Michigan avenue and Madison street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Wabash avenue and Madison street,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.881926,-87.626553,,,,﻿tha_j_butler_001,﻿Rev.,﻿Thadeus J. Butler,﻿D.D.,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0002,﻿cathedral,[Unnamed Institution],English,"﻿residence corner of Michigan avenue and Madison street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Wabash avenue and Madison street,,,,﻿Chicago,﻿Chicago,﻿IL,,41.881926,-87.626553,,,,﻿j_mcmullen_001,﻿Rev.,﻿J. McMullen,﻿D.D.,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0002,﻿cathedral,[Unnamed Institution],English,"﻿residence corner of Michigan avenue and Madison street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Wabash avenue and Madison street,,,,﻿Chicago,﻿Chicago,﻿IL,,41.881926,-87.626553,,,,﻿joh_higginbotham_001,﻿Rev.,﻿John Higginbotham,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0002,﻿cathedral,[Unnamed Institution],English,"﻿residence corner of Michigan avenue and Madison street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Wabash avenue and Madison street,,,,﻿Chicago,﻿Chicago,﻿IL,,41.881926,-87.626553,,,,﻿j_moran_001,﻿Rev.,﻿J. Moran,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0003,﻿church,﻿St. Patrick's,English,"﻿residence Desplain street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Desplain and Adams streets,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.879518,-87.644532,,,,﻿den_dunn_001,﻿Rev.,﻿Denis Dunn,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0003,﻿church,﻿St. Patrick's,English,"﻿residence Desplain street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Desplain and Adams streets,,,,﻿Chicago,﻿Chicago,﻿IL,,41.879518,-87.644532,,,,﻿joh_mcgann_001,﻿Rev.,﻿John McGann,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0001,﻿church,"﻿Church of the ""Holy Name""",English,"﻿residence Cass st.; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Wolcott and Superior sts.,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.896002,-87.627635,,,,﻿mic_lyons_001,﻿Rev.,﻿Michael Lyons,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0001,﻿church,"﻿Church of the ""Holy Name""",English,"﻿residence Cass st.; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Wolcott and Superior sts.,,,,﻿Chicago,﻿Chicago,﻿IL,,41.896002,-87.627635,,,,﻿wm_edwards_001,﻿Rev.,﻿Wm. Edwards,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0002,﻿cathedral,[Unnamed Institution],English,"﻿residence corner of Michigan avenue and Madison street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Wabash avenue and Madison street,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.881926,-87.626553,,,,,﻿Rev.,﻿Thadeus J. Butler,﻿D.D.,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0002,﻿cathedral,[Unnamed Institution],English,"﻿residence corner of Michigan avenue and Madison street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Wabash avenue and Madison street,,,,﻿Chicago,﻿Chicago,﻿IL,,41.881926,-87.626553,,,,,﻿Rev.,﻿J. McMullen,﻿D.D.,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0002,﻿cathedral,[Unnamed Institution],English,"﻿residence corner of Michigan avenue and Madison street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Wabash avenue and Madison street,,,,﻿Chicago,﻿Chicago,﻿IL,,41.881926,-87.626553,,,,,﻿Rev.,﻿John Higginbotham,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0002,﻿cathedral,[Unnamed Institution],English,"﻿residence corner of Michigan avenue and Madison street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Wabash avenue and Madison street,,,,﻿Chicago,﻿Chicago,﻿IL,,41.881926,-87.626553,,,,,﻿Rev.,﻿J. Moran,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0003,﻿church,﻿St. Patrick's,English,"﻿residence Desplain street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Desplain and Adams streets,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.879518,-87.644532,,,,,﻿Rev.,﻿Denis Dunn,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0003,﻿church,﻿St. Patrick's,English,"﻿residence Desplain street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Desplain and Adams streets,,,,﻿Chicago,﻿Chicago,﻿IL,,41.879518,-87.644532,,,,,﻿Rev.,﻿John McGann,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0001,﻿church,"﻿Church of the ""Holy Name""",English,"﻿residence Cass st.; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Wolcott and Superior sts.,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.896002,-87.627635,,,,,﻿Rev.,﻿Michael Lyons,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0001,﻿church,"﻿Church of the ""Holy Name""",English,"﻿residence Cass st.; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Wolcott and Superior sts.,,,,﻿Chicago,﻿Chicago,﻿IL,,41.896002,-87.627635,,,,,﻿Rev.,﻿Wm. Edwards,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0014,﻿church,﻿St. Louis,English,"﻿residence Bishop's house; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿Sherman street,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.872248,-87.632559,,,,﻿could be joh_waldron_001?,﻿Rev.,﻿J. Waldron,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0013,﻿church,﻿St. Bridget's,English,,﻿Bridgeport and Carville,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.843843,-87.617451,,,,﻿tho_kelly_002,﻿Rev.,﻿Thomas Kelly,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0005,﻿church,﻿St. Peter's,English,"﻿residence Clark Street; High Mass at 10 A.M., Vespers 2 1/2 P.M.",﻿Clark street,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.872239,-87.630605,,,,﻿her_liermann_001,﻿Rev.,﻿Hermann Liermann,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0013,﻿church,﻿St. Bridget's,English,,﻿Bridgeport and Carville,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.843843,-87.617451,,,,,﻿Rev.,﻿Thomas Kelly,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0005,﻿church,﻿St. Peter's,English,"﻿residence Clark Street; High Mass at 10 A.M., Vespers 2 1/2 P.M.",﻿Clark street,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.872239,-87.630605,,,,,﻿Rev.,﻿Hermann Liermann,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0008,﻿church,﻿St. Joseph's,English,"﻿residence St. Mary's University; High Mass 10 A.M., Vespers 2 1/2 P.M.",﻿corner of Cass street and Chicago avenue,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.896712,-87.625557,,,,﻿j_b_force_001,﻿Rev.,﻿B. J. Force,﻿C.S.C.,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0007,﻿church,﻿St. Michael's,English,"﻿residence North avenue; High Mass 10 A.M., Vespers 2 1/2 P.M.",﻿North avenue,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.91214,-87.640934,,,,﻿jos_zoegel_002,﻿Rev.,﻿Joseph Zoegel,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0011,﻿church,﻿St. Frances Assissium,English,"﻿residence Mather street; High Mass 10 A.M., Vespers 2 1/2 P.M.",﻿corner of Mather and Clinton streets,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.866846,-87.647791,,,,﻿g_h_ostlangenburg_001,﻿Rev.,﻿G. H. Ostlangenburg,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0004,﻿church,"﻿""Holy Family""",English,"﻿residence Eleventh street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Twelfth and May streets,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.866586,-87.655052,,,,﻿arn_damen_001,﻿Rev.,﻿Arnold Damen,﻿S.J.,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0004,﻿church,"﻿""Holy Family""",English,"﻿residence Eleventh street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Twelfth and May streets,,,,﻿Chicago,﻿Chicago,﻿IL,,41.866586,-87.655052,,,,﻿c_h_truyens_001,﻿Rev.,﻿C. H. Truyens,﻿S.J.,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0004,﻿church,"﻿""Holy Family""",English,"﻿residence Eleventh street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Twelfth and May streets,,,,﻿Chicago,﻿Chicago,﻿IL,,41.866586,-87.655052,,,,﻿j_m_beshor_001,﻿Rev.,﻿J. M. Beshor,﻿S.J.,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0027,﻿church,[Unnamed Institution],English,,,,﻿Lee Co.,,﻿Amboy,,﻿IL,﻿IL,41.713287,-89.328133,,,,﻿vah_vahey _001,﻿Rev.,﻿Vahey,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0029,﻿church,[Unnamed Institution],English,,,,﻿Kane Co.,,﻿Aurora,,,﻿IL,41.760585,-88.320071,,,,﻿lou_c_louis carteyfels _001,﻿Rev.,﻿Louis Carteyfels,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0007,﻿church,﻿St. Michael's,English,"﻿residence North avenue; High Mass 10 A.M., Vespers 2 1/2 P.M.",﻿North avenue,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.91214,-87.640934,,,,,﻿Rev.,﻿Joseph Zoegel,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0011,﻿church,﻿St. Frances Assissium,English,"﻿residence Mather street; High Mass 10 A.M., Vespers 2 1/2 P.M.",﻿corner of Mather and Clinton streets,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.866846,-87.647791,,,,,﻿Rev.,﻿G. H. Ostlangenburg,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0004,﻿church,"﻿""Holy Family""",English,"﻿residence Eleventh street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Twelfth and May streets,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,41.866586,-87.655052,,,,,﻿Rev.,﻿Arnold Damen,﻿S.J.,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0004,﻿church,"﻿""Holy Family""",English,"﻿residence Eleventh street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Twelfth and May streets,,,,﻿Chicago,﻿Chicago,﻿IL,,41.866586,-87.655052,,,,,﻿Rev.,﻿C. H. Truyens,﻿S.J.,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0004,﻿church,"﻿""Holy Family""",English,"﻿residence Eleventh street; High Mass 10 1/2 A.M., Vespers 3 P.M.",﻿corner of Twelfth and May streets,,,,﻿Chicago,﻿Chicago,﻿IL,,41.866586,-87.655052,,,,,﻿Rev.,﻿J. M. Beshor,﻿S.J.,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0027,﻿church,[Unnamed Institution],English,,,,﻿Lee Co.,,﻿Amboy,,﻿IL,﻿IL,41.713287,-89.328133,,,,,﻿Rev.,﻿Vahey,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0029,﻿church,[Unnamed Institution],English,,,,﻿Kane Co.,,﻿Aurora,,,﻿IL,41.760585,-88.320071,,,,,﻿Rev.,﻿Louis Carteyfels,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0123,﻿church,﻿St. Mary's,English,,,,﻿Kane Co.,,﻿Barrens,,﻿IL,﻿IL,42.08205,-88.370096,,﻿attended from Elgin,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0374,﻿church,[Unnamed Institution],English,,,,﻿Woodford Co.,,﻿Black Partridge,,﻿IL,﻿IL,40.79487,-89.46304,,﻿attended from Peoria,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0031,﻿church,[Unnamed Institution],English,,,,﻿McLean Co.,,﻿Bloomington,,﻿IL,﻿IL,40.48525,-88.994229,,,,﻿pat_sherry_002,﻿Rev.,﻿Patrick Sherry,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0032,﻿church,[Unnamed Institution],English,,,,﻿Kaukakee Co.,,﻿Bourbonnais Grove,,﻿IL,﻿IL,41.156489,-87.876276,,,,﻿a_mailloux_001,﻿Rev.,﻿A. Mailloux,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0032,﻿church,[Unnamed Institution],English,,,,﻿Kaukakee Co.,,﻿Bourbonnais Grove,,﻿IL,,41.156489,-87.876276,,,,﻿la-point_001,﻿Rev. Mr.,﻿La Point,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0031,﻿church,[Unnamed Institution],English,,,,﻿McLean Co.,,﻿Bloomington,,﻿IL,﻿IL,40.48525,-88.994229,,,,,﻿Rev.,﻿Patrick Sherry,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0032,﻿church,[Unnamed Institution],English,,,,﻿Kaukakee Co.,,﻿Bourbonnais Grove,,﻿IL,﻿IL,41.156489,-87.876276,,,,,﻿Rev.,﻿A. Mailloux,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0032,﻿church,[Unnamed Institution],English,,,,﻿Kaukakee Co.,,﻿Bourbonnais Grove,,﻿IL,,41.156489,-87.876276,,,,,﻿Rev. Mr.,﻿La Point,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0414,﻿church,﻿St. Joseph's,English,,,,﻿Peoria Co.,,﻿Brimfield,,﻿IL,﻿IL,41.350278,-88.839444,,﻿attended from Peoria,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0391,﻿church,[Unnamed Institution],English,,,,﻿Boone Co.,,﻿Belvidere,,﻿IL,﻿IL,,,,﻿attended from Rockford,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0125,﻿church,[Unnamed Institution],English,,,,,,﻿Batavia,,﻿IL,﻿IL,41.850295,-88.30291,,﻿attended from Aurora,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
@@ -31,76 +31,76 @@
 ﻿chi.il.0394,﻿church,[Unnamed Institution],English,,,,,,﻿Canton,,﻿IL,﻿IL,,,,﻿attended from Macomb,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0141,﻿church,﻿St. Joseph's,English,,,,﻿McHenry Co.,,﻿Crystal Lake,,﻿IL,﻿IL,42.248426,-88.403976,,﻿attended from McHenry,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0416,﻿church,[Unnamed Institution],English,,,,﻿Dewitt Co.,,﻿Clinton,,﻿IL,﻿IL,,,,﻿attended from Lincoln,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0041,﻿church,[Unnamed Institution],English,,,,﻿Lee Co.,,﻿Dixon,,﻿IL,﻿IL,41.837361,-89.483878,,,,﻿t_kennedy_002,﻿Rev.,﻿T. Kennedy,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0041,﻿church,[Unnamed Institution],English,,,,﻿Lee Co.,,﻿Dixon,,﻿IL,﻿IL,41.837361,-89.483878,,,,,﻿Rev.,﻿T. Kennedy,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0417,﻿church,[Unnamed Institution],English,,,,﻿Grundy Co.,,﻿Dresden,,﻿IL,﻿IL,,,,﻿attended from Morris,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0380,﻿church,[Unnamed Institution],English,,,,﻿Vermillion Co.,,﻿Danville,,﻿IL,﻿IL,40.120824,-87.621286,,﻿attended from Urbana,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0425,﻿church,[Unnamed Institution],English,,,,﻿Joe Daviess Co.,,﻿Dunleith,,﻿IL,﻿IL,42.478333,-90.613333,,,,﻿j_b_geraghty_002,﻿Rev.,﻿J. B. Geraghty,﻿O.S.D.,,﻿Sinsinnawa Mound,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0418,﻿church,﻿St. John Baptist,English,,,,﻿McHenry Co.,,﻿Dutchtown,,﻿IL,﻿IL,40.692778,-89.590556,,,,﻿p_j_carolus_001,﻿Rev.,﻿P. J. Carolus,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0145,﻿church,﻿St. Ann's,English,,,,﻿Lake Co.,,﻿Dwyer's Settlement,,﻿IL,﻿IL,42.288255,-87.857961,,,,﻿mic_forde_001,﻿Rev.,﻿Michael Forde,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0419,﻿church,[Unnamed Institution],English,,,,﻿La Salle Co.,,﻿Eagletown,,﻿IL,﻿IL,,,,,,﻿wil_herbert_001,﻿Rev.,﻿William Herbert,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0045,﻿church,﻿Immaculate Conception,English,,,,﻿Kane Co.,,﻿Elgin,,﻿IL,﻿IL,42.035274,-88.275628,,,,﻿mic_carroll_001,﻿Rev.,﻿Michael Carroll,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0425,﻿church,[Unnamed Institution],English,,,,﻿Joe Daviess Co.,,﻿Dunleith,,﻿IL,﻿IL,42.478333,-90.613333,,,,,﻿Rev.,﻿J. B. Geraghty,﻿O.S.D.,,﻿Sinsinnawa Mound,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0418,﻿church,﻿St. John Baptist,English,,,,﻿McHenry Co.,,﻿Dutchtown,,﻿IL,﻿IL,40.692778,-89.590556,,,,,﻿Rev.,﻿P. J. Carolus,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0145,﻿church,﻿St. Ann's,English,,,,﻿Lake Co.,,﻿Dwyer's Settlement,,﻿IL,﻿IL,42.288255,-87.857961,,,,,﻿Rev.,﻿Michael Forde,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0419,﻿church,[Unnamed Institution],English,,,,﻿La Salle Co.,,﻿Eagletown,,﻿IL,﻿IL,,,,,,,﻿Rev.,﻿William Herbert,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0045,﻿church,﻿Immaculate Conception,English,,,,﻿Kane Co.,,﻿Elgin,,﻿IL,﻿IL,42.035274,-88.275628,,,,,﻿Rev.,﻿Michael Carroll,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0420,﻿church,[Unnamed Institution],English,,,,﻿Joe Daviess Co.,,﻿Elizabeth,,﻿IL,﻿IL,,,,﻿attended from Galena,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0155,﻿church,[Unnamed Institution],English,,,,﻿Hancock Co.,,﻿Fountain Green,,﻿IL,﻿IL,40.483002,-90.968704,,﻿attended from Nauvoo,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0049,﻿church,﻿St. Mary's,English,,,,﻿Stevenson Co.,,﻿Freeport,,﻿IL,﻿IL,42.292533,-89.615769,,,,﻿fer_kalvalage_001,﻿Rev.,﻿Ferdinand Kalvalage,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0049,﻿church,﻿St. Mary's,English,,,,﻿Stevenson Co.,,﻿Freeport,,﻿IL,﻿IL,42.292533,-89.615769,,,,,﻿Rev.,﻿Ferdinand Kalvalage,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0395,﻿church,[Unnamed Institution],English,,,,﻿Whiteside Co.,,﻿Fulton,,﻿IL,﻿IL,41.8725,-90.157778,,﻿attended from Dixon,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0052,﻿church,﻿St. Mary's,﻿German,,,,﻿Joe Daviess Co.,,﻿Galena,,﻿IL,﻿IL,42.415314,-90.430437,,,,﻿joh_larkin_002,﻿Rev.,﻿John Larkin,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0052,﻿church,﻿St. Mary's,﻿German,,,,﻿Joe Daviess Co.,,﻿Galena,,﻿IL,,42.415314,-90.430437,,,,﻿pet_corcoran_001,﻿Rev.,﻿Peter Corcoran,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0052,﻿church,﻿St. Mary's,﻿German,,,,﻿Joe Daviess Co.,,﻿Galena,,﻿IL,﻿IL,42.415314,-90.430437,,,,,﻿Rev.,﻿John Larkin,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0052,﻿church,﻿St. Mary's,﻿German,,,,﻿Joe Daviess Co.,,﻿Galena,,﻿IL,,42.415314,-90.430437,,,,,﻿Rev.,﻿Peter Corcoran,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0052,﻿church,﻿St. Mary's,﻿German,,,,﻿Joe Daviess Co.,,﻿Galena,,﻿IL,,42.415314,-90.430437,,,,﻿mr_herderer_001,﻿Rev. Mr.,﻿Herderer,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0054,﻿church,[Unnamed Institution],English,,,,﻿Knox Co.,,﻿Galesburg,,﻿IL,﻿IL,40.93661,-90.376258,,,,﻿j_oneill_001,﻿Rev.,﻿J. O'Neill,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0056,﻿church,[Unnamed Institution],English,,,,﻿Cook Co.,,﻿Gross Point,,﻿IL,﻿IL,42.079354,-87.721917,,,,﻿ant_kopp_001,﻿Rev.,﻿Anthony Kopp,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0054,﻿church,[Unnamed Institution],English,,,,﻿Knox Co.,,﻿Galesburg,,﻿IL,﻿IL,40.93661,-90.376258,,,,,﻿Rev.,﻿J. O'Neill,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0056,﻿church,[Unnamed Institution],English,,,,﻿Cook Co.,,﻿Gross Point,,﻿IL,﻿IL,42.079354,-87.721917,,,,,﻿Rev.,﻿Anthony Kopp,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0349,﻿church,[Unnamed Institution],English,,,,﻿Rock Island Co.,,﻿Hampton,,﻿IL,﻿IL,41.555556,-90.404722,,,,﻿joh_g_allemann_001,﻿Rev.,﻿J. A. Allemann,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0058,﻿church,[Unnamed Institution],English,,,,﻿McHenry Co.,,﻿Hartland,,﻿IL,﻿IL,42.378193,-88.490353,,﻿attended from McHenry,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0381,﻿church,[Unnamed Institution],English,,,,﻿Putnam Co.,,﻿Hennepin,,﻿IL,﻿IL,41.24691,-89.33956,,﻿attended from Henry,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0061,﻿church,[Unnamed Institution],English,,,,﻿Marshall Co.,,﻿Henry,,﻿IL,﻿IL,41.111425,-89.356478,,,,﻿tho_ogara_001,﻿Rev.,﻿Thomas O'Gara,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0061,﻿church,[Unnamed Institution],English,,,,﻿Marshall Co.,,﻿Henry,,﻿IL,﻿IL,41.111425,-89.356478,,,,,﻿Rev.,﻿Thomas O'Gara,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0169,﻿church,[Unnamed Institution],English,,,,﻿La Salle Co.,,﻿Homer,,﻿IL,﻿IL,41.467555,-89.083377,,﻿attended from Mendota,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0170,﻿church,[Unnamed Institution],English,,,,﻿Stephenson Co.,,﻿Irish Grove,,﻿IL,﻿IL,42.379997,-89.407746,,,,﻿m_mclaughlin_001,﻿Rev.,﻿M. McLaughlin,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0170,﻿church,[Unnamed Institution],English,,,,﻿Stephenson Co.,,﻿Irish Grove,,﻿IL,﻿IL,42.379997,-89.407746,,,,,﻿Rev.,﻿M. McLaughlin,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0063,﻿church,﻿St. George's,English,,,,﻿Will Co.,,﻿Joliet,,﻿IL,﻿IL,41.521507,-88.099072,,,,﻿pat_farrelly_002,﻿Rev.,﻿P. Farrelly,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0064,﻿church,﻿St. John Baptist,﻿German,,,,﻿Will Co.,,﻿Joliet,,﻿IL,﻿IL,41.531198,-88.089028,,,,﻿j_rauch_001,﻿Rev.,﻿J. Rauch,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0064,﻿church,﻿St. John Baptist,﻿German,,,,﻿Will Co.,,﻿Joliet,,﻿IL,﻿IL,41.531198,-88.089028,,,,,﻿Rev.,﻿J. Rauch,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0441,﻿church,[Unnamed Institution],English,,,,﻿Henry Co.,,﻿Kewanee,,﻿IL,﻿IL,,,,﻿attended from Henry,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0376,﻿church,[Unnamed Institution],English,,,,﻿Peoria Co.,,﻿Kickapoo,,﻿IL,﻿IL,40.788392,-89.749891,,﻿attended from Peoria by Rev. J. B. Merl,,﻿j_b_merl_004,﻿Rev.,﻿J. B. Merl,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0376,﻿church,[Unnamed Institution],English,,,,﻿Peoria Co.,,﻿Kickapoo,,﻿IL,﻿IL,40.788392,-89.749891,,﻿attended from Peoria by Rev. J. B. Merl,,,﻿Rev.,﻿J. B. Merl,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0069,﻿church,[Unnamed Institution],English,,,,﻿Marshall Co.,,﻿Lacon,,﻿IL,﻿IL,41.027496,-89.405777,,﻿attended from Henry,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0071,﻿church,﻿St. Patrick's,English,,,,﻿La Salle Co.,,﻿La Salle,,﻿IL,﻿IL,41.331781,-89.095748,,,,﻿mar_anthony_001,﻿Rev.,﻿Mark Anthony,﻿C.M.,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0071,﻿church,﻿St. Patrick's,English,,,,﻿La Salle Co.,,﻿La Salle,,﻿IL,,41.331781,-89.095748,,,,﻿mic_oreilly_005,﻿Rev.,﻿Michael O'Reilly,﻿C.M.,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0071,﻿church,﻿St. Patrick's,English,,,,﻿La Salle Co.,,﻿La Salle,,﻿IL,,41.331781,-89.095748,,,,﻿j_moré_001,﻿Rev.,﻿J. Moré,﻿C.M.,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0377,﻿church,[Unnamed Institution],English,,,,﻿Iroquois Co.,,﻿L'Erable,,﻿IL,﻿IL,40.902698,-87.846695,,,,﻿brissard_001,﻿Rev. Mr.,﻿Brissard,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0073,﻿church,[Unnamed Institution],English,,,,﻿Logan Co.,,﻿Lincoln,,﻿IL,﻿IL,40.154571,-89.367972,,,,﻿p_maher_001,﻿Rev.,﻿P. Maher,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0075,﻿church,﻿St. Denis,English,,,,﻿Will Co.,,﻿Lockport,,﻿IL,﻿IL,41.585151,-88.056978,,,,﻿mic_hurley_001,﻿Rev.,﻿Michael Hurley,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0079,﻿church,﻿St. Bridget's,English,,,,﻿McHenry Co.,,﻿McHenry,,﻿IL,﻿IL,42.383105,-88.242148,,,,﻿mr_seger_001,﻿Rev.,﻿Mr. Seger,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0071,﻿church,﻿St. Patrick's,English,,,,﻿La Salle Co.,,﻿La Salle,,﻿IL,﻿IL,41.331781,-89.095748,,,,,﻿Rev.,﻿Mark Anthony,﻿C.M.,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0071,﻿church,﻿St. Patrick's,English,,,,﻿La Salle Co.,,﻿La Salle,,﻿IL,,41.331781,-89.095748,,,,,﻿Rev.,﻿Michael O'Reilly,﻿C.M.,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0071,﻿church,﻿St. Patrick's,English,,,,﻿La Salle Co.,,﻿La Salle,,﻿IL,,41.331781,-89.095748,,,,,﻿Rev.,﻿J. Moré,﻿C.M.,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0377,﻿church,[Unnamed Institution],English,,,,﻿Iroquois Co.,,﻿L'Erable,,﻿IL,﻿IL,40.902698,-87.846695,,,,,﻿Rev. Mr.,﻿Brissard,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0073,﻿church,[Unnamed Institution],English,,,,﻿Logan Co.,,﻿Lincoln,,﻿IL,﻿IL,40.154571,-89.367972,,,,,﻿Rev.,﻿P. Maher,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0075,﻿church,﻿St. Denis,English,,,,﻿Will Co.,,﻿Lockport,,﻿IL,﻿IL,41.585151,-88.056978,,,,,﻿Rev.,﻿Michael Hurley,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0079,﻿church,﻿St. Bridget's,English,,,,﻿McHenry Co.,,﻿McHenry,,﻿IL,﻿IL,42.383105,-88.242148,,,,,﻿Rev.,﻿Mr. Seger,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0077,﻿church,[Unnamed Institution],English,,,,﻿McDonough Co.,,﻿Macomb,,﻿IL,﻿IL,40.458629,-90.675562,,﻿attended from Nauvoo,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0338,﻿church,[Unnamed Institution],English,,,,﻿Lake Co.,,﻿Meehan's Settlement,,﻿IL,﻿IL,42.214941,-87.873655,,,,﻿mic_forde_001,﻿Rev.,﻿Michael Forde,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0338,﻿church,[Unnamed Institution],English,,,,﻿Lake Co.,,﻿Meehan's Settlement,,﻿IL,﻿IL,42.214941,-87.873655,,,,,﻿Rev.,﻿Michael Forde,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0080,﻿church,[Unnamed Institution],English,,,,﻿La Salle Co.,,﻿Mendota,,﻿IL,﻿IL,41.547255,-89.117585,,,,﻿p_j_murphy_002,﻿Rev.,﻿P. J. Murphy,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0353,﻿church,[Unnamed Institution],English,,,,﻿Lake Co.,,﻿Mile Creek,,﻿IL,﻿IL,42.430556,-87.997778,,﻿attended from Waukegan,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0193,﻿church,﻿St. Stephen's,English,,,,﻿Du Page Co.,,﻿Milton,,﻿IL,﻿IL,41.899085,-88.110931,,﻿attended from Aurora,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0086,﻿church,[Unnamed Institution],English,,,,﻿Grundy Co.,,﻿Morris,,﻿IL,﻿IL,41.360467,-88.418999,,,,﻿pat_terry_001,﻿Rev.,﻿Patrick Terry,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0086,﻿church,[Unnamed Institution],English,,,,﻿Grundy Co.,,﻿Morris,,﻿IL,,41.360467,-88.418999,,,,﻿j_ahern_001,﻿Rev.,﻿J. Ahern,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0196,﻿church,﻿St. John's,English,,,,﻿Lake Co.,,﻿Murray's Settlement,,﻿IL,﻿IL,42.372284,-88.501741,,,,﻿mic_forde_001,﻿Rev.,﻿Michael Forde,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0087,﻿church,[Unnamed Institution],English,,,,﻿Du Page Co.,,﻿Naperville,,﻿IL,﻿IL,41.775276,-88.144817,,,,﻿p_j_carolus_001,﻿Rev.,﻿P. J. Carolus,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0088,﻿church,﻿St. Patrick's,English,,,,﻿Hancock Co.,,﻿Nauvoo,,﻿IL,﻿IL,40.551834,-91.384728,,,,﻿c_shilling_001,﻿Rev.,﻿C. Shilling,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0422,﻿church,[Unnamed Institution],English,,,,﻿Stephenson Co.,,﻿New Dublin,,﻿IL,﻿IL,,,,,,﻿m_mclaughlin_001,﻿Rev.,﻿M. McLaughlin,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0090,﻿church,[Unnamed Institution],English,,,,﻿Cook Co.,,﻿New Strasburg,,﻿IL,﻿IL,41.488128,-87.576807,,,,﻿j_mailmann_001,﻿Rev.,﻿J. Mailmann,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0198,﻿church,﻿St. Henry's,English,,,,﻿Cook Co.,,﻿New Triers,,﻿IL,﻿IL,40.633125,-89.398528,,,,﻿ant_kopp_001,﻿Rev.,﻿Anthony Kopp,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0091,﻿church,﻿St. Columba's,English,,,,﻿La Salle Co.,,﻿Ottawa,,﻿IL,﻿IL,41.345589,-88.842577,,,,﻿b_mcgorrisk_001,﻿Rev.,﻿B. McGorrisk,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0086,﻿church,[Unnamed Institution],English,,,,﻿Grundy Co.,,﻿Morris,,﻿IL,﻿IL,41.360467,-88.418999,,,,,﻿Rev.,﻿Patrick Terry,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0086,﻿church,[Unnamed Institution],English,,,,﻿Grundy Co.,,﻿Morris,,﻿IL,,41.360467,-88.418999,,,,,﻿Rev.,﻿J. Ahern,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0196,﻿church,﻿St. John's,English,,,,﻿Lake Co.,,﻿Murray's Settlement,,﻿IL,﻿IL,42.372284,-88.501741,,,,,﻿Rev.,﻿Michael Forde,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0087,﻿church,[Unnamed Institution],English,,,,﻿Du Page Co.,,﻿Naperville,,﻿IL,﻿IL,41.775276,-88.144817,,,,,﻿Rev.,﻿P. J. Carolus,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0088,﻿church,﻿St. Patrick's,English,,,,﻿Hancock Co.,,﻿Nauvoo,,﻿IL,﻿IL,40.551834,-91.384728,,,,,﻿Rev.,﻿C. Shilling,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0422,﻿church,[Unnamed Institution],English,,,,﻿Stephenson Co.,,﻿New Dublin,,﻿IL,﻿IL,,,,,,,﻿Rev.,﻿M. McLaughlin,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0090,﻿church,[Unnamed Institution],English,,,,﻿Cook Co.,,﻿New Strasburg,,﻿IL,﻿IL,41.488128,-87.576807,,,,,﻿Rev.,﻿J. Mailmann,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0198,﻿church,﻿St. Henry's,English,,,,﻿Cook Co.,,﻿New Triers,,﻿IL,﻿IL,40.633125,-89.398528,,,,,﻿Rev.,﻿Anthony Kopp,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0091,﻿church,﻿St. Columba's,English,,,,﻿La Salle Co.,,﻿Ottawa,,﻿IL,﻿IL,41.345589,-88.842577,,,,,﻿Rev.,﻿B. McGorrisk,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0201,﻿church,[Unnamed Institution],English,,,,﻿Henderson Co.,,﻿Oquakwa,,﻿IL,﻿IL,40.936718,-90.95362,,﻿attended from Burlington,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0424,﻿church,[Unnamed Institution],English,,,,﻿Kendall Co.,,﻿Oswego,,﻿IL,﻿IL,,,,﻿attended from Aurora,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0425,﻿church,﻿St. Charles,English,,,,﻿Lee Co.,,﻿Palestine Grove,,﻿IL,﻿IL,42.478333,-90.613333,,﻿attended from Amboy,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0093,﻿church,﻿St. Mary's,English,,,,﻿Peoria Co.,,﻿Peoria,,﻿IL,﻿IL,40.694837,-89.584525,,,,﻿mat_dillon_001,﻿Rev.,﻿Matthew Dillon,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0093,﻿church,﻿St. Mary's,English,,,,﻿Peoria Co.,,﻿Peoria,,﻿IL,,40.694837,-89.584525,,,,﻿mic_donohue_001,﻿Rev.,﻿Michael Donohue,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0093,﻿church,﻿St. Mary's,English,,,,﻿Peoria Co.,,﻿Peoria,,﻿IL,,40.694837,-89.584525,,,,﻿joh_tierny_001,﻿Rev.,﻿John Tierny,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0094,﻿church,[Unnamed Institution],﻿German,,,,﻿Peoria Co.,,﻿Peoria,,﻿IL,﻿IL,40.689067,-89.604392,,,,﻿j_b_merl_004,﻿Rev.,﻿J .B. Merl,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0093,﻿church,﻿St. Mary's,English,,,,﻿Peoria Co.,,﻿Peoria,,﻿IL,﻿IL,40.694837,-89.584525,,,,,﻿Rev.,﻿Matthew Dillon,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0093,﻿church,﻿St. Mary's,English,,,,﻿Peoria Co.,,﻿Peoria,,﻿IL,,40.694837,-89.584525,,,,,﻿Rev.,﻿Michael Donohue,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0093,﻿church,﻿St. Mary's,English,,,,﻿Peoria Co.,,﻿Peoria,,﻿IL,,40.694837,-89.584525,,,,,﻿Rev.,﻿John Tierny,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0094,﻿church,[Unnamed Institution],﻿German,,,,﻿Peoria Co.,,﻿Peoria,,﻿IL,﻿IL,40.689067,-89.604392,,,,,﻿Rev.,﻿J .B. Merl,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0094,﻿church,[Unnamed Institution],﻿German,,,,﻿La Salle Co.,,﻿Peru,,﻿IL,﻿IL,40.689067,-89.604392,,﻿attended from La Salle,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0383,﻿church,[Unnamed Institution],English,,,,﻿Lee Co.,,﻿Perkins' Grove,,﻿IL,﻿IL,41.599664,-89.304626,,﻿attended from Mendota,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0426,﻿church,[Unnamed Institution],English,,,,﻿Cook Co.,,﻿Ridgeville,,﻿IL,﻿IL,,,,﻿attended from New Triers,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0427,﻿church,[Unnamed Institution],English,,,,﻿Cook Co.,,﻿Richtown,,﻿IL,﻿IL,,,,﻿attended from New Strasburg,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0103,﻿church,﻿St. James',English,,,,﻿Winnebago Co.,,﻿Rockford,,﻿IL,﻿IL,42.271242,-89.085029,,,,﻿j_boulger_001,﻿Rev.,﻿Thomas J. Boulger,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0104,﻿church,﻿St. James',English,,,,﻿Rock Island Co.,,﻿Rock Island,,﻿IL,﻿IL,41.50861,-90.568896,,,,﻿j_p_donelan_001,﻿Rev.,﻿J. P. Donelan,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0104,﻿church,﻿St. James',English,,,,﻿Rock Island Co.,,﻿Rock Island,,﻿IL,,41.50861,-90.568896,,,,﻿j_g_allemann_001,﻿Rev.,﻿J. G. Allemann,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0104,﻿church,﻿St. James',English,,,,﻿Rock Island Co.,,﻿Rock Island,,﻿IL,﻿IL,41.50861,-90.568896,,,,,﻿Rev.,﻿J. P. Donelan,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0104,﻿church,﻿St. James',English,,,,﻿Rock Island Co.,,﻿Rock Island,,﻿IL,,41.50861,-90.568896,,,,,﻿Rev.,﻿J. G. Allemann,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0213,﻿church,[Unnamed Institution],English,,,,,,﻿Sagganah and Summit,,﻿IL,﻿IL,41.787177,-87.812422,,﻿attended from Lockport,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0218,﻿church,﻿St. Augustine,English,,,,﻿Fulton Co.,,﻿St. Augustine,,﻿IL,﻿IL,40.716689,-90.411239,,﻿attended from Galesburg,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0109,﻿church,﻿St. Patrick's,English,,,,﻿Kane Co.,,﻿St. Charles,,﻿IL,﻿IL,41.914073,-88.318451,,,,﻿p_odwyer_001,﻿Rev.,﻿P. O'Dwyer,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0109,﻿church,﻿St. Patrick's,English,,,,﻿Kane Co.,,﻿St. Charles,,﻿IL,﻿IL,41.914073,-88.318451,,,,,﻿Rev.,﻿P. O'Dwyer,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0224,﻿church,[Unnamed Institution],English,,,,﻿Will Co.,,﻿Twelve Miles Grove,,﻿IL,﻿IL,41.351533,-87.959594,,﻿attended from Wilmington,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0428,﻿church,[Unnamed Institution],English,,,,﻿Champaign Co.,,﻿Urbana,,﻿IL,﻿IL,,,,,,﻿wil_lambert_002,﻿Rev.,﻿William Lambert,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0428,﻿church,[Unnamed Institution],English,,,,﻿Champaign Co.,,﻿Urbana,,﻿IL,﻿IL,,,,,,,﻿Rev.,﻿William Lambert,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0226,﻿church,[Unnamed Institution],English,,,,﻿Joe Daviess Co.,,﻿Vinegar Hill,,﻿IL,﻿IL,42.500434,-90.426383,,﻿attended from Sinsinnawa Mound,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0113,﻿church,﻿St. Bernard's,English,,,,﻿Lake Co.,,﻿Waukegan,,﻿IL,﻿IL,42.358208,-87.832673,,,,﻿hen_coyle_002,﻿Rev.,﻿Henry Coyle,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0113,﻿church,﻿St. Bernard's,English,,,,﻿Lake Co.,,﻿Waukegan,,﻿IL,﻿IL,42.358208,-87.832673,,,,,﻿Rev.,﻿Henry Coyle,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0386,﻿church,[Unnamed Institution],English,,,,﻿Hancock Co.,,﻿Warsaw,,﻿IL,﻿IL,40.361667,-91.420556,,﻿attended from Rock Island,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0115,﻿church,﻿St. Rose of Lima,English,,,,﻿Will Co.,,﻿Wilmington,,﻿IL,﻿IL,41.304076,-88.143401,,,,﻿jon_ingoldsby_001,﻿Rev.,﻿John Ingoldsby,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0058,﻿church,﻿St. Mary's,English,,,,﻿McHenry Co.,,﻿Woodstock,,﻿IL,﻿IL,42.378193,-88.490353,,﻿attended from Henry,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
