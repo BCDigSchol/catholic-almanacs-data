@@ -104,10 +104,16 @@
 ﻿chi.il.0386,﻿church,[Unnamed Institution],English,,,,﻿Hancock Co.,,﻿Warsaw,,﻿IL,﻿IL,40.361667,-91.420556,,﻿attended from Rock Island,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0115,﻿church,﻿St. Rose of Lima,English,,,,﻿Will Co.,,﻿Wilmington,,﻿IL,﻿IL,41.304076,-88.143401,,,,﻿jon_ingoldsby_001,﻿Rev.,﻿John Ingoldsby,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0058,﻿church,﻿St. Mary's,English,,,,﻿McHenry Co.,,﻿Woodstock,,﻿IL,﻿IL,42.378193,-88.490353,,﻿attended from Henry,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0368,﻿university,﻿University of St. Mary's of the Lake,English,,,,,,﻿Chicago,,﻿IL,﻿IL,41.896601,-87.62705,,,,,,﻿-,,﻿President,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0368,﻿university,﻿University of St. Mary's of the Lake,English,,,,,,﻿Chicago,,﻿IL,﻿IL,41.896601,-87.62705,,,,,,﻿___,,﻿President,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0368,﻿university,﻿University of St. Mary's of the Lake,English,,,,,,﻿Chicago,,﻿IL,,41.896601,-87.62705,,,,﻿n_gillespie_003,﻿Rev.,﻿N. Gillespie,﻿C.S.C.,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0429,﻿parochial school,﻿Parochial Schools for Boys,English,,,,,,,,,,,,,,,,,,,,,,,,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0400,"﻿convent, academy",﻿Convent and Academy of St. Francis Xavier,English,,,,,,,﻿Chicago,﻿IL,﻿IL,,,,,,﻿francis_de-sales_chi.il_001,﻿Mother,﻿Francis de Sales,,﻿Superior,,﻿religious,﻿Religious 20,﻿Sisters of Mercy,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0400,"﻿convent, academy",﻿Convent and Academy of St. Francis Xavier,English,,,,,,,﻿Chicago,﻿IL,,,,,,,﻿m-euphrasia_chi.il_001,﻿Sister,﻿Mary Euphrasia,,﻿Directress,,﻿student,﻿Pupils 80,﻿Sisters of Mercy,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0429,﻿parochial school,"﻿Parochial Schools, for boys",English,,,,,,,,﻿IL,﻿IL,,,,,,,,,,,,﻿religious,﻿Brothers 10,﻿Brothers of the Holy Cross,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0429,﻿parochial school,"﻿Parochial Schools, for boys",English,,,,,,,,﻿IL,,,,,,,,,,,,,﻿student,﻿Pupils 740,﻿Brothers of the Holy Cross,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0400,"﻿convent, academy",﻿Convent and Academy of St. Francis Xavier,English,,,,,,,,﻿IL,﻿IL,,,,,,﻿francis_de-sales_chi.il_001,﻿Mother,﻿Francis de Sales,,﻿Superior,,﻿religious,﻿Religious 20,﻿Sisters of Mercy,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0400,"﻿convent, academy",﻿Convent and Academy of St. Francis Xavier,English,,,,,,,,﻿IL,,,,,,,﻿m-euphrasia_chi.il_001,﻿Sister,﻿Mary Euphrasia,,﻿Directress,,﻿student,﻿Pupils 80,﻿Sisters of Mercy,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0430,﻿academy,﻿St. Agatha's Academy,English,,,,,,﻿Chicago,,﻿IL,﻿IL,,,,,,﻿m-stanislaus_chi.il_001,﻿Mother,﻿Mary Stanislaus,,﻿Superior,,﻿religious,﻿Religious 21,﻿Sisters of Mercy,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0430,﻿academy,﻿St. Agatha's Academy,English,,,,,,﻿Chicago,,﻿IL,,,,,,,,,,,,,﻿student,﻿Pupils 40,﻿Sisters of Mercy,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0430,﻿convent,﻿Convent and Academy of the Sacred Heart,English,,,,,,﻿Chicago,,﻿IL,﻿IL,,,,,,﻿mj_gallway_chi.il_001,﻿Madame,﻿M.J. Gallway,,﻿Superior,,﻿religious,﻿Religious 9,﻿Sisters of Mercy,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0430,﻿school,﻿St. Paul's Select School,English,,,,,,﻿Chicago,,﻿IL,﻿IL,,,,,,﻿paula_chi.il_001,﻿Sister,﻿Paula,,﻿Directress,,﻿religious,﻿Religious 3,﻿Sisters of Mercy,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0430,﻿school,﻿St. Paul's Select School,English,,,,,,﻿Chicago,,﻿IL,,,,,,,,,,,,,﻿student,﻿Pupils 45,﻿Sisters of Mercy,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0430,﻿school,﻿St. Mary's Free School,English,,,,,,﻿Chicago,,﻿IL,﻿IL,,,,,,﻿m-gonzaga_chi.il_001,﻿Sister,﻿Mary Gonzaga,,﻿Directress,,﻿student,﻿Pupils 350,﻿Sisters of Mercy,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0430,﻿school,﻿St. Angela's Select School,English,,,,,,﻿Chicago,,﻿IL,﻿IL,,,,,,﻿m-angela_chi.il_001,﻿Sister,﻿Mary Angela,,﻿Directress,,﻿student,﻿Pupils 50,﻿Sisters of Mercy,,1859,﻿,﻿,﻿Chicago,Chicago
