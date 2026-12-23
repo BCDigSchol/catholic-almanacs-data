@@ -119,9 +119,9 @@
 ﻿chi.il.0433,﻿school,﻿St. Angela's Select School,English,,,,,,,,﻿IL,﻿IL,,,,,,﻿m-angela_chi.il_001,﻿Sister,﻿Mary Angela,,﻿Directress,,﻿student,﻿Pupils 50,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.0410,﻿school,﻿Parochial Free School,English,,,,,,﻿Chicago,﻿Chicago,﻿IL,﻿IL,,,,,,,,,,,,﻿religious,﻿Religious 22,﻿Sisters of the Holy Cross,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.0410,﻿school,﻿Parochial Free School,English,,,,,,﻿Chicago,﻿Chicago,﻿IL,,,,,,,,,,,,,﻿student,﻿Pupils 380,﻿Sisters of the Holy Cross,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0437,﻿asylum,﻿St. Joseph's Orphan Asylum,English,,,,,,,,﻿IL,﻿IL,,,,,,,﻿Sister,﻿Mary Ursuline,,﻿Superior,,﻿religious,﻿Religious 8,﻿Sisters of Mercy,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0437,﻿asylum,﻿St. Joseph's Orphan Asylum,English,,,,,,,,﻿IL,﻿IL,,,,,,﻿m-ursuline_chi.0410_001,﻿Sister,﻿Mary Ursuline,,﻿Superior,,﻿religious,﻿Religious 8,﻿Sisters of Mercy,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0437,﻿asylum,﻿St. Joseph's Orphan Asylum,English,,,,,,,,﻿IL,,,,,,,,,,,,,﻿child,﻿Orphans 54,﻿Sisters of Mercy,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0423,﻿asylum,﻿St. Mary's Female Orphan Asylum,English,,,,,,,,,,,,,,,,﻿Sister,﻿Mary Louisa,,﻿Superior,,﻿religious,﻿Religious 5,﻿Sisters of Mercy,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0423,﻿asylum,﻿St. Mary's Female Orphan Asylum,English,,,,,,,,,,,,,,,﻿m-louisa_chi.il_001,﻿Sister,﻿Mary Louisa,,﻿Superior,,﻿religious,﻿Religious 5,﻿Sisters of Mercy,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0423,﻿asylum,﻿St. Mary's Female Orphan Asylum,English,,,,,,,,,,,,,,,,,,,,,﻿child,﻿Orphans 43,﻿Sisters of Mercy,,1859,﻿,﻿,﻿Chicago,Chicago
-﻿chi.il.0330,﻿hospital,﻿Mercy Hospital,English,,,,,,,,﻿IL,﻿IL,41.845722,-87.61886,,,,,﻿Sister,﻿Mary Alphonsus,,﻿Superior,,﻿religious,﻿Sisters 10,,,1859,﻿,﻿,﻿Chicago,Chicago
+﻿chi.il.0330,﻿hospital,﻿Mercy Hospital,English,,,,,,,,﻿IL,﻿IL,41.845722,-87.61886,,,,﻿m-alphonsus_chi.il_001,﻿Sister,﻿Mary Alphonsus,,﻿Superior,,﻿religious,﻿Sisters 10,,,1859,﻿,﻿,﻿Chicago,Chicago
 ﻿chi.il.0330,﻿hospital,﻿Mercy Hospital,English,,,,,,,,﻿IL,,41.845722,-87.61886,,,,,,,,,,﻿patient,﻿Patients 50,,,1859,﻿,﻿,﻿Chicago,Chicago
