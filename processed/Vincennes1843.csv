@@ -4,9 +4,9 @@
 ﻿vin.in.0001,﻿cathedral,﻿Cathderal of St. Frances Xavier,English,,,,﻿Knox County,,﻿Vincennes,,﻿IN,,38.679024,-87.53415,,,,﻿mic_e_e_shaw_901,﻿Rev.,﻿Michael Shawe,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0115,﻿church,[Unnamed Institution],English,,﻿Queret's Prairie,,﻿Knox County,,,,﻿IN,,,,﻿vin.in.0001,"﻿attended every other Sunday from Vincennes, by the Rev. John Baptist Chassè",,﻿joh_corbe_901,﻿Rev.,﻿John Corbe,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9063,﻿church,﻿Ste. Gèneviève,English,,﻿Faux-Chenal,,﻿Knox County,,,,﻿IN,,,,,,﻿visited every other Sunday by Rev. Lewis Ducoudray,﻿lew_ducoudray_901,﻿Rev.,﻿Lewis Ducoudray,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0022,﻿church,[Unnamed Institution],English,,,,﻿Knox County,,﻿Carlisle,,﻿IN,,,,﻿vin.in.0001,﻿sometimes attended from Vincennes,,,,,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0022,﻿church,[Unnamed Institution],English,,,,﻿Knox County,,﻿Carlisle,,﻿IN,,38.963,-87.3997,﻿vin.in.0001,﻿sometimes attended from Vincennes,,,,,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9026,﻿church,[Unnamed Institution],English,,,,﻿Knox County,,﻿Shaker's Prairie,,﻿IN,,,,﻿vin.in.0001,﻿sometimes attended from Vincennes,,,,,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿vin.in.0171,﻿church,[Unnamed Institution],English,,,,﻿Davies County,,﻿Washington,,﻿IN,,,,,,,﻿sim_salumiere_901,﻿Rev.,﻿Simon Salumière,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿vin.in.0171,﻿church,[Unnamed Institution],English,,,,﻿Davies County,,﻿Washington,,﻿IN,,38.658611,-87.159167,,,,﻿sim_salumiere_901,﻿Rev.,﻿Simon Salumière,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0145,﻿church,﻿St. Mary's,English,,,,﻿Davies County,,,,﻿IN,,,,,,,﻿n_lefranc_901,﻿Rev.,﻿N. Lefranc,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0090,﻿church,﻿St. Peter's,English,,,,﻿Davies County,,,﻿Montgomery,﻿IN,,38.66456,-87.046859,,,,﻿l_sorin_901,﻿Rev.,﻿L. Sorin,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0152,﻿church,﻿St. Patrick's,English,,,,﻿Davies County,,,,,,,,﻿vin.in.0171,﻿attended from Washington,,,,,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
@@ -30,8 +30,8 @@
 ﻿vin.in.0094,﻿church,[Unnamed Institution],English,,,,﻿Jefferson County,,﻿Vernon,,﻿IN,,,,,,﻿visited once a month by Rev. Lewis Muller,﻿lou_muller_901,﻿Rev.,﻿Lewis Muller,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0125,﻿station,[Unnamed Institution],English,,,,﻿Jefferson County,,﻿Scipio,,﻿IN,,,,,,﻿visited once a month by Rev. Lewis Muller,﻿lou_muller_901,﻿Rev.,﻿Lewis Muller,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9065,﻿station,[Unnamed Institution],English,,,,﻿Jefferson County,,﻿Rokford,,﻿IN,,,,,,﻿visited once a month by Rev. Lewis Muller,﻿lou_muller_901,﻿Rev.,﻿Lewis Muller,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿vin.in.9011,﻿church,[Unnamed Institution],English,,,,﻿Floyd County,,﻿New Albany,,﻿IN,,,,,,,﻿lou_t_neyron_901,﻿Rev.,﻿Louis Neyron,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿vin.in.0217,﻿church,﻿Assumption,English,,,,﻿Floyd County,,﻿the Knobs,﻿Floyds Knobs,﻿IN,,,,,,,﻿lou_t_neyron_901,﻿Rev.,﻿Louis Neyron,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿vin.in.9011,﻿church,[Unnamed Institution],English,,,,﻿Floyd County,,﻿New Albany,,﻿IN,,38.309167,-85.823333,,,,﻿lou_t_neyron_901,﻿Rev.,﻿Louis Neyron,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿vin.in.0217,﻿church,﻿Assumption,English,,,,﻿Floyd County,,﻿the Knobs,﻿Floyds Knobs,﻿IN,,38.324167,-85.873889,,,,﻿lou_t_neyron_901,﻿Rev.,﻿Louis Neyron,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.9006,﻿church,[Unnamed Institution],English,,,,﻿Floyd County,,﻿Jeffersonville,,﻿IN,,,,,,﻿visited occasionally by Rev. Louis Neyron,﻿lou_t_neyron_901,﻿Rev.,﻿Louis Neyron,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9066,﻿station,[Unnamed Institution],English,,,,﻿Floyd County,,﻿Clarke,,﻿IN,,,,,,﻿visited occasionally by Rev. Louis Neyron,﻿lou_t_neyron_901,﻿Rev.,﻿Louis Neyron,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9033,﻿church,[Unnamed Institution],English,,,,﻿Floyd County,,﻿Charlestown,,﻿IN,,,,,,﻿visited occasionally by Rev. Louis Neyron,﻿lou_t_neyron_901,﻿Rev.,﻿Louis Neyron,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
@@ -39,8 +39,8 @@
 ﻿vin.in.9039,﻿church,[Unnamed Institution],English,,,,﻿Floyd County,,﻿Corydon,,﻿IN,,,,,,﻿visited occasionally by Rev. Louis Neyron,﻿lou_t_neyron_901,﻿Rev.,﻿Louis Neyron,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9043,﻿church,﻿St. John's,English,,,,﻿Dearborn County,,,,﻿IN,,,,,,,﻿jos_ferneding_001,﻿Rev.,﻿Joseph Ferneding,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9043,﻿church,﻿St. John's,English,,,,﻿Dearborn County,,,,﻿IN,,,,,,,﻿mic_ororke_901,﻿Rev.,﻿Michael O'Rorke,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿vin.in.0100,﻿church,﻿St. Paul's,English,,,,﻿Dearborn County,,,,﻿IN,,,,,,,﻿jos_ferneding_001,﻿Rev.,﻿Joseph Ferneding,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿vin.in.0100,﻿church,﻿St. Paul's,English,,,,﻿Dearborn County,,,,﻿IN,,,,,,,﻿mic_ororke_901,﻿Rev.,﻿Michael O'Rorke,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿vin.in.0100,﻿church,﻿St. Paul's,English,,,,﻿Dearborn County,,,,﻿IN,,39.234335,-84.999105,,,,﻿jos_ferneding_001,﻿Rev.,﻿Joseph Ferneding,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿vin.in.0100,﻿church,﻿St. Paul's,English,,,,﻿Dearborn County,,,,﻿IN,,39.234335,-84.999105,,,,﻿mic_ororke_901,﻿Rev.,﻿Michael O'Rorke,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0075,﻿church,[Unnamed Institution],English,,,,﻿Dearborn County,,﻿Laurenceburg,,﻿IN,,,,,,﻿visited by Rev. Joseph Ferneding and Rev. Michael O'Rorke,﻿jos_ferneding_001,﻿Rev.,﻿Joseph Ferneding,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0075,﻿church,[Unnamed Institution],English,,,,﻿Dearborn County,,﻿Laurenceburg,,﻿IN,,,,,,﻿visited by Rev. Joseph Ferneding and Rev. Michael O'Rorke,﻿mic_ororke_901,﻿Rev.,﻿Michael O'Rorke,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0119,﻿church,[Unnamed Institution],English,,,,﻿Dearborn County,,﻿Richmond,,﻿IN,,,,,,﻿visited by Rev. Joseph Ferneding and Rev. Michael O'Rorke,﻿jos_ferneding_001,﻿Rev.,﻿Joseph Ferneding,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
@@ -51,48 +51,48 @@
 ﻿vin.in.0096,﻿church,[Unnamed Institution],English,,,,﻿Dearborn County,,﻿Napolean,,﻿IN,,,,,,﻿visited by Rev. Joseph Ferneding and Rev. Michael O'Rorke,﻿mic_ororke_901,﻿Rev.,﻿Michael O'Rorke,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9044,﻿church,[Unnamed Institution],English,,﻿Blue Creeks,,﻿Ripley County,,,,﻿IN,,,,,,,﻿con_schniederjans_901,﻿Rev.,﻿Conrad Schniederjans,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9045,﻿church,[Unnamed Institution],English,,﻿Salt Creeks,,﻿Rush County,,,,﻿IN,,,,,,,﻿con_schniederjans_901,﻿Rev.,﻿Conrad Schniederjans,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿vin.in.0127,﻿church,﻿St. Vincent's,English,,,,﻿Shelby County,,﻿Shelbyville,,﻿IN,,,,,,,﻿vin_baquelin_901,﻿Rev.,﻿Vincent Baquelin,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿vin.in.0064,﻿church,[Unnamed Institution],English,,,,,,﻿Indianapolis,,﻿IN,,,,,,,﻿vin_baquelin_901,﻿Rev.,﻿Vincent Baquelin,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿vin.in.0127,﻿church,﻿St. Vincent's,English,,,,﻿Shelby County,,﻿Shelbyville,,﻿IN,,39.516667,-85.759722,,,,﻿vin_baquelin_901,﻿Rev.,﻿Vincent Baquelin,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿vin.in.0064,﻿church,[Unnamed Institution],English,,,,,,﻿Indianapolis,,﻿IN,,39.768611,-86.158056,,,,﻿vin_baquelin_901,﻿Rev.,﻿Vincent Baquelin,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0030,﻿church,[Unnamed Institution],English,,,,﻿Jefferson County,,﻿Columbus,,﻿IN,,,,,,﻿visited by Rev. Vincent Baquelin,﻿vin_baquelin_901,﻿Rev.,﻿Vincent Baquelin,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0081,﻿church,﻿St. Vincent of Paul,English,,,,﻿Cass County,,﻿Logansport,,﻿IN,,40.752475,-86.375266,,,,﻿aug_m_martin_001,﻿Rev.,﻿Aug. Martin,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0035,﻿church,[Unnamed Institution],English,,,,﻿Cass County,,﻿Delphy,,﻿IN,,,,,,﻿attended by Rev. Aug. Martin,﻿aug_m_martin_001,﻿Rev.,﻿Aug. Martin,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0109,﻿church,[Unnamed Institution],English,,,,﻿Miami County,,﻿Peru,,﻿IN,,,,,,,﻿m_j_clarke_001,﻿Rev.,﻿Michael Clarke,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0081,﻿church,﻿St. Vincent of Paul,English,,,,﻿Cass County,,﻿Logansport,,﻿IN,,40.7525,-86.3753,,,,﻿aug_m_martin_001,﻿Rev.,﻿Aug. Martin,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0035,﻿church,[Unnamed Institution],English,,,,﻿Cass County,,﻿Delphy,,﻿IN,,40.5875,-86.675,,,﻿attended by Rev. Aug. Martin,﻿aug_m_martin_001,﻿Rev.,﻿Aug. Martin,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0109,﻿church,[Unnamed Institution],English,,,,﻿Miami County,,﻿Peru,,﻿IN,,40.7578,-86.0717,,,,﻿m_j_clarke_001,﻿Rev.,﻿Michael Clarke,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.0079,﻿church,[Unnamed Institution],English,,,,﻿Miami County,,﻿Legros,,﻿IN,,,,,,,﻿m_j_clarke_001,﻿Rev.,﻿Michael Clarke,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿vin.in.9014,﻿church,[Unnamed Institution],English,,,,﻿Miami County,,﻿Wabashtown,,﻿IN,,,,,,,﻿m_j_clarke_001,﻿Rev.,﻿Michael Clarke,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0001,﻿church,﻿St. Augustus,English,,,,﻿Allen County,,﻿Fort Wayne,,﻿IN,,41.080556,-85.139167,,,,﻿jul_benoit_001,﻿Rev.,﻿Julian Benoit,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿for.in.0001,﻿church,﻿St. Augustus,English,,,,﻿Allen County,,﻿Fort Wayne,,﻿IN,,41.080556,-85.139167,,,,﻿jos_rudolf_901,﻿Rev.,﻿Joseph Rudolf,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿vin.in.9007,﻿church,[Unnamed Institution],English,,,,﻿Allen County,,﻿Huntingdon,,﻿IN,,,,,,﻿visited by Rev. Julian Benoit and Rev. Joseph Rudolf,﻿jul_benoit_001,﻿Rev.,﻿Julian Benoit,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿vin.in.9007,﻿church,[Unnamed Institution],English,,,,﻿Allen County,,﻿Huntingdon,,﻿IN,,,,,,﻿visited by Rev. Julian Benoit and Rev. Joseph Rudolf,﻿jos_rudolf_901,﻿Rev.,﻿Joseph Rudolf,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿vin.in.9014,﻿church,[Unnamed Institution],English,,,,﻿Miami County,,﻿Wabashtown,,﻿IN,,40.800833,-85.827222,,,,﻿m_j_clarke_001,﻿Rev.,﻿Michael Clarke,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0001,﻿church,﻿St. Augustus,English,,,,﻿Allen County,,﻿Fort Wayne,,﻿IN,,41.0806,-85.1392,,,,﻿jul_benoit_001,﻿Rev.,﻿Julian Benoit,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿for.in.0001,﻿church,﻿St. Augustus,English,,,,﻿Allen County,,﻿Fort Wayne,,﻿IN,,41.0806,-85.1392,,,,﻿jos_rudolf_901,﻿Rev.,﻿Joseph Rudolf,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿vin.in.9007,﻿church,[Unnamed Institution],English,,,,﻿Allen County,,﻿Huntingdon,,﻿IN,,40.880556,-85.506389,,,﻿visited by Rev. Julian Benoit and Rev. Joseph Rudolf,﻿jul_benoit_001,﻿Rev.,﻿Julian Benoit,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿vin.in.9007,﻿church,[Unnamed Institution],English,,,,﻿Allen County,,﻿Huntingdon,,﻿IN,,40.880556,-85.506389,,,﻿visited by Rev. Julian Benoit and Rev. Joseph Rudolf,﻿jos_rudolf_901,﻿Rev.,﻿Joseph Rudolf,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9067,﻿station,[Unnamed Institution],English,,﻿german settlement,,﻿Allen County,,,,﻿IN,,,,,,﻿visited by Rev. Julian Benoit and Rev. Joseph Rudolf,﻿jul_benoit_001,﻿Rev.,﻿Julian Benoit,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9067,﻿station,[Unnamed Institution],English,,﻿german settlement,,﻿Allen County,,,,﻿IN,,,,,,﻿visited by Rev. Julian Benoit and Rev. Joseph Rudolf,﻿jos_rudolf_901,﻿Rev.,﻿Joseph Rudolf,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9068,﻿station,[Unnamed Institution],English,,﻿german settlement,,﻿Allen County,,,,﻿IN,,,,,,﻿visited by Rev. Julian Benoit and Rev. Joseph Rudolf,﻿jul_benoit_001,﻿Rev.,﻿Julian Benoit,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9068,﻿station,[Unnamed Institution],English,,﻿german settlement,,﻿Allen County,,,,﻿IN,,,,,,﻿visited by Rev. Julian Benoit and Rev. Joseph Rudolf,﻿jos_rudolf_901,﻿Rev.,﻿Joseph Rudolf,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿for.in.9008,﻿church,[Unnamed Institution],English,,,,﻿St. Joseph's County,,﻿Southbend,﻿South Bend,﻿IN,,,,,,﻿occasionally visited by Rev. F. J. Fischer,﻿fra_j_fischer_901,﻿Rev.,﻿F. J. Fischer,,,﻿of Chicago,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿vin.in.0164,﻿church,﻿St. Joseph,English,,,,﻿Vigo County,,﻿Terrehaute,﻿Terre Haute,﻿IN,,,,,,,﻿lou_s_m_buteux_001,﻿Rev.,﻿Stanislaus Buteux,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿vin.in.0164,﻿church,﻿St. Joseph,English,,,,﻿Vigo County,,﻿Terrehaute,﻿Terre Haute,﻿IN,,,,,,,﻿a_parret_901,﻿Rev.,﻿Anthony Parret,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿vin.in.0164,﻿church,﻿St. Joseph,English,,,,﻿Vigo County,,﻿Terrehaute,﻿Terre Haute,﻿IN,,39.479722,-87.375,,,,﻿lou_s_m_buteux_001,﻿Rev.,﻿Stanislaus Buteux,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿vin.in.0164,﻿church,﻿St. Joseph,English,,,,﻿Vigo County,,﻿Terrehaute,﻿Terre Haute,﻿IN,,39.479722,-87.375,,,,﻿a_parret_901,﻿Rev.,﻿Anthony Parret,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9051,﻿church,﻿St. Mary's in the woods,English,,,,﻿Vigo County,,,,﻿IN,,,,,,﻿attended by Rev. Stanislaus Buteux and Rev. Anthony Parret,﻿lou_s_m_buteux_001,﻿Rev.,﻿Stanislaus Buteux,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9051,﻿church,﻿St. Mary's in the woods,English,,,,﻿Vigo County,,,,﻿IN,,,,,,﻿attended by Rev. Stanislaus Buteux and Rev. Anthony Parret,﻿a_parret_901,﻿Rev.,﻿Anthony Parret,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0089,﻿church,[Unnamed Institution],English,,,,﻿Vigo County,,﻿Montezuma,,﻿IN,,,,,,﻿visited occasionally by Rev. Stanislaus Buteux and Rev. Anthony Parret,﻿lou_s_m_buteux_001,﻿Rev.,﻿Stanislaus Buteux,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0089,﻿church,[Unnamed Institution],English,,,,﻿Vigo County,,﻿Montezuma,,﻿IN,,,,,,﻿visited occasionally by Rev. Stanislaus Buteux and Rev. Anthony Parret,﻿a_parret_901,﻿Rev.,﻿Anthony Parret,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9052,﻿church,[Unnamed Institution],English,,,,﻿Vigo County,,﻿Clinton,,﻿IN,,,,,,﻿visited occasionally by Rev. Stanislaus Buteux and Rev. Anthony Parret,﻿lou_s_m_buteux_001,﻿Rev.,﻿Stanislaus Buteux,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9052,﻿church,[Unnamed Institution],English,,,,﻿Vigo County,,﻿Clinton,,﻿IN,,,,,,﻿visited occasionally by Rev. Stanislaus Buteux and Rev. Anthony Parret,﻿a_parret_901,﻿Rev.,﻿Anthony Parret,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿vin.in.9024,﻿church,[Unnamed Institution],English,,,,﻿Vigo County,,﻿Merom,,﻿IN,,,,,,﻿visited occasionally by Rev. Stanislaus Buteux and Rev. Anthony Parret,﻿lou_s_m_buteux_001,﻿Rev.,﻿Stanislaus Buteux,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿vin.in.9024,﻿church,[Unnamed Institution],English,,,,﻿Vigo County,,﻿Merom,,﻿IN,,,,,,﻿visited occasionally by Rev. Stanislaus Buteux and Rev. Anthony Parret,﻿a_parret_901,﻿Rev.,﻿Anthony Parret,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿chi.il.0002,﻿church,[Unnamed Institution],English,﻿Temperance Societies have been established at Juliet and Chicago; that in Juliet number 700,,,﻿Cook County,,﻿Chicago,,﻿IL,,,,,,,﻿mau_de-st-palais_001,﻿Rev.,﻿Maurice De St. Palais,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿chi.il.0002,﻿church,[Unnamed Institution],English,﻿Temperance Societies have been established at Juliet and Chicago; that in Juliet number 700,,,﻿Cook County,,﻿Chicago,,﻿IL,,,,,,,﻿fra_j_fischer_901,﻿Rev.,﻿Francis J. Fischer,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿vin.in.9024,﻿church,[Unnamed Institution],English,,,,﻿Vigo County,,﻿Merom,,﻿IN,,39.056944,-87.566667,,,﻿visited occasionally by Rev. Stanislaus Buteux and Rev. Anthony Parret,﻿lou_s_m_buteux_001,﻿Rev.,﻿Stanislaus Buteux,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿vin.in.9024,﻿church,[Unnamed Institution],English,,,,﻿Vigo County,,﻿Merom,,﻿IN,,39.056944,-87.566667,,,﻿visited occasionally by Rev. Stanislaus Buteux and Rev. Anthony Parret,﻿a_parret_901,﻿Rev.,﻿Anthony Parret,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿chi.il.0002,﻿church,[Unnamed Institution],English,﻿Temperance Societies have been established at Juliet and Chicago; that in Juliet number 700,,,﻿Cook County,,﻿Chicago,,﻿IL,,39.611146,-87.696137,,,,﻿mau_de-st-palais_001,﻿Rev.,﻿Maurice De St. Palais,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿chi.il.0002,﻿church,[Unnamed Institution],English,﻿Temperance Societies have been established at Juliet and Chicago; that in Juliet number 700,,,﻿Cook County,,﻿Chicago,,﻿IL,,39.611146,-87.696137,,,,﻿fra_j_fischer_901,﻿Rev.,﻿Francis J. Fischer,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9054,﻿church,[Unnamed Institution],English,,﻿Little Fork,,,,,,﻿IL,,,,,,,﻿joh_gueguen_001,﻿Rev.,﻿John Guéguen,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿chi.il.0063,﻿church,﻿St. Patrick's,English,﻿Temperance Societies have been established at Juliet and Chicago; that in Juliet number 700,,,﻿Will County,,﻿Juliet,,﻿IL,,,,,,,﻿h_dupontavice_001,﻿Rev.,﻿Hippolytus Du Pontavice,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿chi.il.9020,﻿station,[Unnamed Institution],English,,,,,,﻿Dusden,,﻿IL,,,,,,﻿attended by Rev. Hippolytus Du Pontavice,﻿h_dupontavice_001,﻿Rev.,﻿Hippolytus Du Pontavice,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿chi.il.9021,﻿station,[Unnamed Institution],English,,,,,,﻿Corkstown,,﻿IL,,,,,,﻿attended by Rev. Hippolytus Du Pontavice,﻿h_dupontavice_001,﻿Rev.,﻿Hippolytus Du Pontavice,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿alt.il.0087,﻿church,﻿St. Aloysius,English,,,﻿North arm of the Grand Prarie,﻿Edgar County,,,,﻿IL,,,,,,﻿[visited] every third Sunday by Rev. Stanislaus Buteux,﻿lou_s_m_buteux_001,﻿Rev.,﻿Stanislaus Buteux,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿alt.il.0087,﻿church,﻿St. Aloysius,English,,,﻿North arm of the Grand Prarie,﻿Edgar County,,,,﻿IL,,39.625,-87.6917,,,﻿[visited] every third Sunday by Rev. Stanislaus Buteux,﻿lou_s_m_buteux_001,﻿Rev.,﻿Stanislaus Buteux,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9056,﻿church,[Unnamed Institution],English,,,,,,﻿Darwin,,﻿IL,,,,,,﻿attended by Rev. Stanislaus Buteux,﻿lou_s_m_buteux_001,﻿Rev.,﻿Stanislaus Buteux,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9061,﻿church,[Unnamed Institution],English,,,,,,﻿York,,﻿IL,,,,,,﻿attended by Rev. Stanislaus Buteux,﻿lou_s_m_buteux_001,﻿Rev.,﻿Stanislaus Buteux,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿vin.in.9057,﻿church,[Unnamed Institution],English,,,,﻿Effingham County,,﻿Teutopolis,,﻿IL,,,,,,,﻿n_masquelet_901,﻿Rev.,﻿L. Masquelet,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿vin.in.9057,﻿church,[Unnamed Institution],English,,,,﻿Effingham County,,﻿Teutopolis,,﻿IL,,39.074,-88.293,,,,﻿n_masquelet_901,﻿Rev.,﻿L. Masquelet,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿alt.il.0109,﻿church,﻿St. Mary's,English,,,,﻿Jasper County,,﻿Picquet Colony,,﻿IL,,,,,,,﻿n_masquelet_901,﻿Rev.,﻿L. Masquelet,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿alt.il.0103,﻿church,[Unnamed Institution],English,,,,﻿Lawrence County,,﻿St. Francisville,﻿St. Francisville,﻿IL,,,,,,,﻿lew_ducoudray_901,﻿Rev.,﻿Lewis Ducoudray,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿alt.il.0295,﻿church,[Unnamed Institution],English,,,,,﻿Wabash County,﻿Coffee,﻿Mt. Carmel,﻿IL,,,,,,﻿visited by Rev. Lewis Ducoudray,﻿lew_ducoudray_901,﻿Rev.,﻿Lewis Ducoudray,,,,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿alt.il.0090,﻿station,[Unnamed Institution],English,,,,﻿Gallatin County,,,,﻿IL,,,,,,,﻿eli_j_durbin_001,﻿Rev.,﻿Elisha Durbin,,,﻿of Kentucky,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
-﻿alt.il.0115,﻿church,[Unnamed Institution],English,,,,,,﻿Shawneetown,﻿Shawneetown,﻿IL,,,,,,,﻿eli_j_durbin_001,﻿Rev.,﻿Elisha Durbin,,,﻿of Kentucky,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
+﻿alt.il.0115,﻿church,[Unnamed Institution],English,,,,,,﻿Shawneetown,﻿Shawneetown,﻿IL,,38.0909,-88.1586,,,,﻿eli_j_durbin_001,﻿Rev.,﻿Elisha Durbin,,,﻿of Kentucky,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9062,﻿church,[Unnamed Institution],English,,,,,,﻿Carnia,,﻿IL,,,,,,,﻿eli_j_durbin_001,﻿Rev.,﻿Elisha Durbin,,,﻿of Kentucky,,,,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.0242,﻿seminary,﻿Theological Seminary,English,,,,,,﻿Vincennes,,﻿IN,,,,,,,﻿ste_chartier_901,﻿Rev.,﻿Stephen Chartier,,,,﻿student,"﻿17 ecclesiastical students, 4 of whom attend the class of Divinity, and three of whom are employed in the college",﻿Society of Eudists,,1843,﻿,﻿,﻿Vincennes,Vincennes
 ﻿vin.in.9037,﻿college,﻿St. Gabriel's College,English,,,,,,﻿Vincennes,,﻿IN,,,,,,,﻿joh_pet_bellier_901,﻿Rev.,﻿J. Peter Bellier,,"﻿President, Professor of Hebrew and higher Mathematics",,﻿student,﻿50 pupils,,,1843,﻿,﻿,﻿Vincennes,Vincennes
