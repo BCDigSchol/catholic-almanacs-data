@@ -45,7 +45,7 @@
 ﻿gre.wi.0008,﻿church,﻿St. Maximilian's,English,,,,﻿Calumet County,﻿Calumet County,﻿Chilton,﻿Chilton,﻿WI,,44.028936,-88.166224,,,,﻿j_mcmahon_003,﻿Rev.,﻿J. McMahon,,,,,,,,1859,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿mil.wi.0047,﻿church,﻿St. Isidore's,English,,,,﻿Dodge County,﻿Dodge County,﻿Clyman,﻿Clyman,﻿WI,,43.308947,-88.718006,﻿mil.wi.0209,﻿Attended by Rev. F. Uhlmeyer,,﻿f_uhlemeyer_001,﻿Rev.,﻿F. Uhlmeyer,,,,,,,,1859,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿lac.wi.0007,﻿church,﻿St. Mary's,English,,,,﻿Chippewa County,﻿Chippewa County,﻿Chippewa,﻿Chippewa Falls,﻿WI,,44.936905,-91.392935,﻿lac.wi.0013,﻿Attended by Rev. N. Mignault,,﻿n_mignault_002,﻿Rev.,﻿N. Mignault,,,,,,,,1859,﻿,﻿,﻿Milwaukee,Milwaukee
-﻿mil.wi.0334,﻿church,﻿Holy Family,English,,,,﻿Manitowoc County,,﻿Cooperstown,,﻿WI,,44.312778,-87.774444,,﻿Attended by Rev. J. Maly,,﻿j_maly_002,﻿Rev.,﻿J. Maly,,,,,,,,1859,﻿,﻿,﻿Milwaukee,Milwaukee
+﻿mil.wi.0334,﻿church,﻿Holy Family,English,,,,﻿Manitowoc County,,﻿Cooperstown,,﻿WI,,44.312778,-87.774444,,﻿Attended by Rev. J. Maly,,﻿jos_maly_002,﻿Rev.,﻿J. Maly,,,,,,,,1859,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿mil.wi.0051,﻿church,﻿St. Mary's,English,,,,﻿Dane County,﻿Dane County,﻿Cross Plains,﻿Cross Plains,﻿WI,,43.495559,-89.310633,,,,﻿s_seif_001,﻿Rev.,﻿S. Seif,,,,,,,,1859,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿lac.wi.0094,﻿church,﻿All Saints,English,,,,﻿Sauk County,,﻿Delona,,﻿WI,,43.595825,-89.934587,,,,﻿p_montague_002,﻿Rev.,﻿P. Montague,,,,,,,,1859,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿mil.wi.0056,﻿church,﻿St. Andrew's,English,,,,﻿Walworth County,﻿Walworth County,﻿Delavan,﻿Delavan,﻿WI,,42.637216,-88.639119,,,,﻿h_brennan_001,﻿Rev.,﻿H. Brennan,,,,,,,,1859,﻿,﻿,﻿Milwaukee,Milwaukee
@@ -122,10 +122,10 @@
 ﻿mil.wi.0257_02,﻿church,﻿Calvary,English,,,,﻿Fond du Lac County,﻿Fond du Lac County,﻿Marshfield,﻿Marshfield,﻿WI,,44.103333,-88.689444,,,,﻿bon_frey_001,﻿Rev.,﻿B. Frey,﻿O.S.F.,,,,,,,1859,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿mil.wi.0257_02,﻿church,﻿Calvary,English,,,,﻿Fond du Lac County,﻿Fond du Lac County,﻿Marshfield,﻿Marshfield,﻿WI,,44.103333,-88.689444,,,,﻿a_zuber_001,﻿Rev.,﻿Anth. Zuber,﻿O.S.F.,,,,,,,1859,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿mil.wi.0130,﻿church,﻿St. Boniface's,English,,,,﻿Manitowoc County,﻿Manitowoc County,﻿Manitowoc,﻿Manitowoc,﻿WI,,44.088606,-87.657584,,,,﻿mat_gernbauer_001,﻿Rev.,﻿Math. Gernbauer,,,,,,,,1859,﻿,﻿,﻿Milwaukee,Milwaukee
-﻿mil.wi.0354,﻿church,﻿Holy Maternity,English,,,,﻿Manitowoc County,,﻿Manitowoc Rapids,,﻿WI,,44.099167,-87.700833,,,,﻿j_maly_002,﻿Rev.,﻿J. Maly,,,,,,,,1859,﻿,﻿,﻿Milwaukee,Milwaukee
-﻿gre.wi.0020,﻿church,﻿St. Patrick's,English,,,,﻿Manitowoc County,﻿Manitowoc County,﻿Maple Grove,﻿Maple Grove,﻿WI,,44.188884,-87.923628,,,,﻿j_maly_002,﻿Rev.,﻿J. Maly,,,,,,,,1859,﻿,﻿,﻿Milwaukee,Milwaukee
+﻿mil.wi.0354,﻿church,﻿Holy Maternity,English,,,,﻿Manitowoc County,,﻿Manitowoc Rapids,,﻿WI,,44.099167,-87.700833,,,,﻿jos_maly_002,﻿Rev.,﻿J. Maly,,,,,,,,1859,﻿,﻿,﻿Milwaukee,Milwaukee
+﻿gre.wi.0020,﻿church,﻿St. Patrick's,English,,,,﻿Manitowoc County,﻿Manitowoc County,﻿Maple Grove,﻿Maple Grove,﻿WI,,44.188884,-87.923628,,,,﻿jos_maly_002,﻿Rev.,﻿J. Maly,,,,,,,,1859,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿lac.wi.0017,﻿church,﻿St. Benedict's,English,﻿vacant,,,﻿Marathon County,﻿Marathon County,﻿Marathon,﻿Marathon,﻿WI,,44.930472,-89.84021,,,,,,,,,,,,,,1859,﻿,﻿,﻿Milwaukee,Milwaukee
-﻿mil.wi.0136,﻿church,﻿St. Isidore's,English,,,,﻿Manitowoc County,﻿Manitowoc County,﻿Memeetown,﻿Meeme,﻿WI,,43.920549,-87.831478,,,,﻿j_maly_002,﻿Rev.,﻿J. Maly,,,,,,,,1859,﻿,﻿,﻿Milwaukee,Milwaukee
+﻿mil.wi.0136,﻿church,﻿St. Isidore's,English,,,,﻿Manitowoc County,﻿Manitowoc County,﻿Memeetown,﻿Meeme,﻿WI,,43.920549,-87.831478,,,,﻿jos_maly_002,﻿Rev.,﻿J. Maly,,,,,,,,1859,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿mil.wi.0355,﻿church,﻿Inv. of Holy Cross,English,,,,﻿Manitowoc County,,﻿Mihiot,,﻿WI,,44.233215,-87.6395,﻿gre.wi.0032,﻿Attended by Rev. J. C. Perrodin,,﻿j_c_perrodin_001,﻿Rev.,﻿J. C. Perrodin,,,,,,,,1859,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿mil.wi.0128,﻿church,﻿St. Raphael's,English,,,,﻿Dane County,﻿Dane County,﻿Madison,﻿Madison,﻿WI,,43.072394,-89.386004,,,,﻿g_riordan_001,﻿Rev.,﻿G. Riordan,,,,,,,,1859,﻿,﻿,﻿Milwaukee,Milwaukee
 ﻿mil.wi.0140,﻿church,﻿St. John Baptist,English,,,,﻿Grant County,﻿Iowa County,﻿Mifflin,﻿Miffin,﻿WI,,42.871105,-90.354015,﻿mil.wi.0173,﻿Attended by Rev. M. W. Gibson,,﻿m_w_gibson_001,﻿Rev.,﻿M. W. Gibson,,,,,,,,1859,﻿,﻿,﻿Milwaukee,Milwaukee
