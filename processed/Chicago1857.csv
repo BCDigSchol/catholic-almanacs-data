@@ -1,26 +1,26 @@
 ﻿instID,church_type,instName,language,instNote,placeName,region,county_orig,county_reg,city_orig,city_reg,state_orig,state_reg,latitude,longitude,attendingInstID,attendingChurch,attendingChurchFrequency,persID,persTitle,persName,persSuffix,persRole,persNote,memberType,member,affiliated,order,year,attendingPersID,attendingChurchNote,diocese,diocese_reg
-,﻿cathedral,,English,,,,,,,,,﻿IL,,,,,,,﻿Rt. Rev.,﻿A. O'Regan,﻿D.D.,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿cathedral,,English,,,,,,,,,,,,,,,,﻿Rev.,﻿J. Larkin,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿cathedral,,English,,,,,,,,,,,,,,,,﻿Rev.,﻿P. Sherry,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿cathedral,,English,,,,,,,,,,,,,,,,﻿Rev.,﻿J. Tiernan,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿St. Patrick's,English,,,,,,,,,﻿IL,,,,,,,﻿Rev.,﻿D. Dunn,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿cathedral,,English,,,,,,,,,﻿IL,,,,,,﻿a_oregan_001,﻿Rt. Rev.,﻿A. O'Regan,﻿D.D.,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿cathedral,,English,,,,,,,,,,,,,,,﻿j_larkin_002,﻿Rev.,﻿J. Larkin,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿cathedral,,English,,,,,,,,,,,,,,,﻿p_sherry_002,﻿Rev.,﻿P. Sherry,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿cathedral,,English,,,,,,,,,,,,,,,﻿j_tiernan_002,﻿Rev.,﻿J. Tiernan,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿St. Patrick's,English,,,,,,,,,﻿IL,,,,,,﻿d_dunn_001,﻿Rev.,﻿D. Dunn,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
 ,﻿church,﻿St. Patrick's,English,,,,,,,,,,,,,,,,﻿Rev.,﻿___. Kenny,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
 ,﻿church,﻿St. Patrick's,English,,,,,,,,,,,,,,,,﻿Rev.,﻿___. Gaffney,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿Holy Name,English,,,,,,,,,﻿IL,,,,,,,﻿Rev.,﻿M. Dillon,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿Holy Name,English,,,,,,,,,﻿IL,,,,,,﻿m_dillon_001,﻿Rev.,﻿M. Dillon,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
 ,﻿church,﻿Holy Name,English,,,,,,,,,,,,,,,,﻿Rev.,﻿___. Herbert,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿St. Louis,English,,,,,,,,,﻿IL,,,,,,,﻿Rev.,﻿John Waldron,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿St. Louis,English,,,,,,,,,﻿IL,,,,,,,﻿Rev. Mr.,﻿Kelly,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿St. Peter's,English,,,,,,,,,﻿IL,,,,,,,﻿Rev.,﻿G.J. Ostalngenberg,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿St. Louis,English,,,,,,,,,﻿IL,,,,,,﻿joh_waldron_001,﻿Rev.,﻿John Waldron,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿St. Louis,English,,,,,,,,,﻿IL,,,,,,﻿kelly_003,﻿Rev. Mr.,﻿Kelly,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿St. Peter's,English,,,,,,,,,﻿IL,,,,,,﻿gj_ostalngenberg_001,﻿Rev.,﻿G.J. Ostalngenberg,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
 ,﻿church,﻿St. Joseph's,English,,,,,,,,,﻿IL,,,,,,,﻿Rev.,﻿___. Waager,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿St. Michael's,English,,,,,,,,,﻿IL,,,,,,,﻿Rev.,﻿J. Zoegel,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿St. Francis Assissium,English,,,,,,,,,﻿IL,,,,,,,﻿Rev.,﻿M. Weikamp,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿St. Francis Assissium,English,,,,,,,,,﻿IL,,,,,,,﻿Rev.,﻿Charles T. Zucker,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿St. Michael's,English,,,,,,,,,﻿IL,,,,,,﻿j_zoegel_001,﻿Rev.,﻿J. Zoegel,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿St. Francis Assissium,English,,,,,,,,,﻿IL,,,,,,﻿m_weikamp_001,﻿Rev.,﻿M. Weikamp,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿St. Francis Assissium,English,,,,,,,,,﻿IL,,,,,,﻿cha_t_zucker_001,﻿Rev.,﻿Charles T. Zucker,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
 ,﻿church,﻿St. Mary's,English,,,,,,,,,﻿IL,,,,﻿attended from Elgin,,,,,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
 ,﻿church,﻿St. Anne,English,,,,,,,,,﻿IL,,,,,,,,,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
 ,﻿church,﻿St. Mary's,English,,,,,,,,,﻿IL,,,,﻿attended from Peoria,,,,,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿St. Mary's,English,,,,,,,,,﻿IL,,,,,,,﻿Rev.,﻿Michael Cahill,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿St. Mary's,English,,,,,,,,,﻿IL,,,,,,﻿mic_cahill_001,﻿Rev.,﻿Michael Cahill,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
 ,﻿church,﻿St. Mary's,English,,,,,,,,,,,,,,,,﻿Rev.,﻿___ Hurley,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿Maternity of B.V.M.,English,,,,,,,,,﻿IL,,,,,,,﻿Rev.,﻿L. Carteyfels,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿Maternity of B.V.M.,English,,,,,,,,,﻿IL,,,,,,﻿l_carteyfels_001,﻿Rev.,﻿L. Carteyfels,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
 ,﻿church,﻿St. Joseph,English,,,,,,,,,﻿IL,,,,﻿attended from Peoria,,,,,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
 ,﻿church,﻿St. Joseph,English,,,,,,,,,﻿IL,,,,﻿attended every other Sunday from Rockford,,,,,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
 ,﻿church,﻿St. Joseph,English,,,,,,,,,﻿IL,,,,﻿attended from Aurora,,,,,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
@@ -29,24 +29,24 @@
 ,﻿church,﻿St. Patrick's,English,,,,,,,,,﻿IL,,,,﻿monthly from Macomb,,,,,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
 ,﻿church,﻿St. Joseph's,English,,,,,,,,,﻿IL,,,,﻿once a month from Hartland,,,,,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
 ,﻿church,﻿St. Joseph's,English,,,,,,,,,﻿IL,,,,﻿monthly from Bloomington,,,,,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿St. Joseph's,English,,,,,,,,,﻿IL,,,,,,,﻿Rev.,﻿Kennedy,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿St. Joseph's,English,,,,,,,,,﻿IL,,,,,,﻿kennedy_001,﻿Rev.,﻿Kennedy,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
 ,﻿church,﻿St. Anthony,English,,,,,,,,,﻿IL,,,,﻿once a month from Morris,,,,,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
 ,﻿church,﻿St. Anthony,English,,,,,,,,,﻿IL,,,,﻿every two months from Baldwinsville,,,,,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿St. Ann's,English,,,,,,,,,﻿IL,,,,,,,﻿Rev.,﻿Mr. Edwards,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿St. John the Baptist,English,,,,,,,,,﻿IL,,,,﻿every other Sunday,,,﻿Rev.,﻿P.J. Carolus,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿Immaculate Conception,English,,,,,,,,,﻿IL,,,,,,,﻿Rev.,﻿James Gallagher,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿St. Ann's,English,,,,,,,,,﻿IL,,,,,,﻿mr_edwards_001,﻿Rev.,﻿Mr. Edwards,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿St. John the Baptist,English,,,,,,,,,﻿IL,,,,﻿every other Sunday,,﻿pj_carolus_001,﻿Rev.,﻿P.J. Carolus,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿Immaculate Conception,English,,,,,,,,,﻿IL,,,,,,﻿jam_gallagher_001,﻿Rev.,﻿James Gallagher,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
 ,﻿church,﻿Immaculate Conception,English,,,,,,,,,﻿IL,,,,﻿visited occasionally from Galena,,,,,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
 ,﻿church,﻿Immaculate Conception,English,,,,,,,,,﻿IL,,,,﻿visited occasionally from Chicago,,,,,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
 ,﻿church,﻿St. Simon,English,,,,,,,,,﻿IL,,,,﻿attended from Nauvoo,,,,,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿St. Mary,English,,,,,,,,,﻿IL,,,,,,,﻿Rev.,﻿Mr. Kalvalage,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿St. Mary,English,,,,,,,,,﻿IL,,,,,,﻿mr_kalvalage_001,﻿Rev.,﻿Mr. Kalvalage,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
 ,﻿church,﻿St. Mary,English,,,,,,,,,﻿IL,,,,﻿attended from Dixon,,,,,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿St. Michael's,English,,,,,,,,,﻿IL,,,,,,,﻿Rev.,﻿P.J. McElhearn,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿St. Michael's,English,,,,,,,,,,,,,,,,﻿Rev.,﻿James Fitzgibbons,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿St. Michael's,English,,,,,,,,,﻿IL,,,,,,﻿pj_mcelhearn_001,﻿Rev.,﻿P.J. McElhearn,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿St. Michael's,English,,,,,,,,,,,,,,,﻿jam_fitzgibbons_002,﻿Rev.,﻿James Fitzgibbons,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
 ,﻿church,﻿St. Mary's,English,,,,,,,,,﻿IL,,,,﻿attended from St. Michael's,,,,,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿St. Mary's,English,,,,,,,,,﻿IL,,,,,,,﻿Rev.,﻿Herderer,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿St. Mary's,English,,,,,,,,,﻿IL,,,,,,﻿herderer_001,﻿Rev.,﻿Herderer,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
 ,﻿church,﻿St. Mary's,English,,,,,,,,,﻿IL,,,,﻿once a month from Macomb,,,,,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿St. Anthony,English,,,,,,,,,﻿IL,,,,,,,﻿Rev.,﻿Pat. Hampston,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿St. Anthony,English,,,,,,,,,,,,,,,,﻿Rev.,﻿Morou,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿St. Anthony,English,,,,,,,,,﻿IL,,,,,,,﻿Rev.,﻿O'Gara,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿St. Anthony,English,,,,,,,,,﻿IL,,,,,,,﻿Rev.,﻿J.G. Alleman,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
-,﻿church,﻿St. Anthony,English,,,,,,,,,﻿IL,,,,,,,﻿Rev.,﻿O'Gara,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿St. Anthony,English,,,,,,,,,﻿IL,,,,,,﻿pat_hampston_001,﻿Rev.,﻿Pat. Hampston,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿St. Anthony,English,,,,,,,,,,,,,,,﻿morou_001,﻿Rev.,﻿Morou,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿St. Anthony,English,,,,,,,,,﻿IL,,,,,,﻿ogara_001,﻿Rev.,﻿O'Gara,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿St. Anthony,English,,,,,,,,,﻿IL,,,,,,﻿jg_alleman_001,﻿Rev.,﻿J.G. Alleman,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
+,﻿church,﻿St. Anthony,English,,,,,,,,,﻿IL,,,,,,﻿ogara_001,﻿Rev.,﻿O'Gara,,,,,,,,1857,﻿,﻿,﻿Chicago,Chicago
